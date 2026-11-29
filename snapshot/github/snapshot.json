@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-11-28T11:21:43.299Z",
+  "lastSuccessAt": "2026-11-29T11:29:35.527Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -73,6 +73,71 @@
     },
     "projects": [
       {
+        "key": "music-timetraveler",
+        "id": "jetzlstorfer-music-timetraveler",
+        "name": "music-timetraveler",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/music-timetraveler",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/music-timetraveler",
+        "sourceUrl": "https://github.com/jetzlstorfer/music-timetraveler",
+        "title": "Music Time Traveler",
+        "subtitle": null,
+        "description": "Find the very first time you listened to any song — powered by your Spotify Extended Streaming History (recommended), your Last.fm scrobbles, or both.",
+        "summary": null,
+        "homepage": "https://musictimetraveler.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 268184,
+            "share": 0.677417073343235
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 112512,
+            "share": 0.28419872086326575
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 14497,
+            "share": 0.03661857274206096
+          }
+        ],
+        "createdAt": "2026-04-04T18:05:55Z",
+        "pushedAt": "2026-11-29T07:24:10Z",
+        "commitCount": 240,
+        "lastCommitAt": "2026-11-29T07:24:01Z",
+        "activeAt": "2026-11-29T07:24:01Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-music-timetraveler.webp",
+          "width": 1233,
+          "height": 879,
+          "alt": "Music Time Traveler app screenshot",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/music-timetraveler/main/docs/images/music-time-traveler.png"
+        },
+        "tags": [
+          "live",
+          "music",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 4
+      },
+      {
         "key": "splitty",
         "id": "jetzlstorfer-splitty",
         "name": "splitty",
@@ -134,71 +199,6 @@
         "source": "own",
         "recent": true,
         "run": 1
-      },
-      {
-        "key": "music-timetraveler",
-        "id": "jetzlstorfer-music-timetraveler",
-        "name": "music-timetraveler",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/music-timetraveler",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/music-timetraveler",
-        "sourceUrl": "https://github.com/jetzlstorfer/music-timetraveler",
-        "title": "Music Time Traveler",
-        "subtitle": null,
-        "description": "Find the very first time you listened to any song — powered by your Spotify Extended Streaming History (recommended), your Last.fm scrobbles, or both.",
-        "summary": null,
-        "homepage": "https://musictimetraveler.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 268184,
-            "share": 0.677417073343235
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 112512,
-            "share": 0.28419872086326575
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 14497,
-            "share": 0.03661857274206096
-          }
-        ],
-        "createdAt": "2026-04-04T18:05:55Z",
-        "pushedAt": "2026-11-22T06:06:23Z",
-        "commitCount": 238,
-        "lastCommitAt": "2026-11-22T06:06:14Z",
-        "activeAt": "2026-11-22T06:06:14Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-music-timetraveler.webp",
-          "width": 1233,
-          "height": 879,
-          "alt": "Music Time Traveler app screenshot",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/music-timetraveler/main/docs/images/music-time-traveler.png"
-        },
-        "tags": [
-          "live",
-          "music",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 4
       },
       {
         "key": "CloudNativeLinz/cloudnativelinz.github.io",
@@ -1763,6 +1763,11 @@
       }
     ],
     "ownerAvatars": {
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
+        "width": 240,
+        "height": 240
+      },
       "technologieplauscherl": {
         "file": "src/assets/fetched/owners/technologieplauscherl.webp",
         "width": 240,
@@ -1772,14 +1777,19 @@
         "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
-      },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
-        "width": 240,
-        "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "cf72975dfde1ede8e753bdac1ebc516c7453a94d",
+        "sha": "cf72975",
+        "headline": "build(deps): bump ruff from 0.17.5 to 0.17.6 in the pip group",
+        "date": "2026-11-29T07:24:01Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/cf72975dfde1ede8e753bdac1ebc516c7453a94d",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": 83
+      },
       {
         "oid": "473257ad9ef7c62f942523323f0fae7b4acc22c1",
         "sha": "473257a",
@@ -1909,49 +1919,11 @@
         "repo": "plattentests-go",
         "repoId": "jetzlstorfer-plattentests-go",
         "pr": 357
-      },
-      {
-        "oid": "527453a56d9dbf2f7fb36dc9637001d4553d1f8d",
-        "sha": "527453a",
-        "headline": "Rename November meetup edition",
-        "date": "2026-11-17T05:42:37Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/527453a56d9dbf2f7fb36dc9637001d4553d1f8d",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": 238
       }
     ],
     "calendar": {
-      "total": 2311,
+      "total": 2312,
       "days": [
-        {
-          "date": "2025-11-23",
-          "count": 0
-        },
-        {
-          "date": "2025-11-24",
-          "count": 1
-        },
-        {
-          "date": "2025-11-25",
-          "count": 4
-        },
-        {
-          "date": "2025-11-26",
-          "count": 3
-        },
-        {
-          "date": "2025-11-27",
-          "count": 2
-        },
-        {
-          "date": "2025-11-28",
-          "count": 3
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0
-        },
         {
           "date": "2025-11-30",
           "count": 0
@@ -3407,6 +3379,10 @@
         {
           "date": "2026-11-28",
           "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 1
         }
       ],
       "source": "github.com public profile"
