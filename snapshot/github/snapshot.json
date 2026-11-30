@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-11-29T11:29:35.527Z",
+  "lastSuccessAt": "2026-11-30T12:56:34.089Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -73,6 +73,69 @@
     },
     "projects": [
       {
+        "key": "splitty",
+        "id": "jetzlstorfer-splitty",
+        "name": "splitty",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/splitty",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/splitty",
+        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
+        "title": "splitty",
+        "subtitle": null,
+        "description": "Split expenses with your spouse 💸",
+        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
+        "homepage": "https://splitty.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 964693,
+            "share": 0.9195951349851912
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 51474,
+            "share": 0.04906767228354278
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 30047,
+            "share": 0.028642350489637678
+          }
+        ],
+        "createdAt": "2026-10-16T05:31:57Z",
+        "pushedAt": "2026-11-30T12:53:23Z",
+        "commitCount": 302,
+        "lastCommitAt": "2026-11-30T12:50:58Z",
+        "activeAt": "2026-11-30T12:50:58Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
+          "width": 786,
+          "height": 1702,
+          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 1
+      },
+      {
         "key": "music-timetraveler",
         "id": "jetzlstorfer-music-timetraveler",
         "name": "music-timetraveler",
@@ -136,69 +199,6 @@
         "source": "own",
         "recent": true,
         "run": 4
-      },
-      {
-        "key": "splitty",
-        "id": "jetzlstorfer-splitty",
-        "name": "splitty",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/splitty",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/splitty",
-        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
-        "title": "splitty",
-        "subtitle": null,
-        "description": "Split expenses with your spouse 💸",
-        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
-        "homepage": "https://splitty.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 964693,
-            "share": 0.9195951349851912
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 51474,
-            "share": 0.04906767228354278
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 30047,
-            "share": 0.028642350489637678
-          }
-        ],
-        "createdAt": "2026-10-16T05:31:57Z",
-        "pushedAt": "2026-11-27T16:43:06Z",
-        "commitCount": 296,
-        "lastCommitAt": "2026-11-27T16:43:06Z",
-        "activeAt": "2026-11-27T16:43:06Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
-          "width": 786,
-          "height": 1702,
-          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 1
       },
       {
         "key": "CloudNativeLinz/cloudnativelinz.github.io",
@@ -1781,6 +1781,66 @@
     },
     "ledger": [
       {
+        "oid": "d5be98fb682f2db6fc0795e205dd877a0387cdf7",
+        "sha": "d5be98f",
+        "headline": "Improve on-device receipt scanning with PaddleOCR tiny",
+        "date": "2026-11-30T12:50:58Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/d5be98fb682f2db6fc0795e205dd877a0387cdf7",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 125
+      },
+      {
+        "oid": "ed6fe1de4df83e7e880b6593f52214ed35aa84b1",
+        "sha": "ed6fe1d",
+        "headline": "Read zero in label words as O and drop OCR debug output",
+        "date": "2026-11-30T12:42:23Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/ed6fe1de4df83e7e880b6593f52214ed35aa84b1",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "bf07205227a272b363b43dcae500961fbb531b20",
+        "sha": "bf07205",
+        "headline": "Debug raw OCR",
+        "date": "2026-11-30T12:34:02Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/bf07205227a272b363b43dcae500961fbb531b20",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "d13cbdaf212e5984c8495237859860ac20aee277",
+        "sha": "d13cbda",
+        "headline": "Debug variants",
+        "date": "2026-11-30T12:26:10Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/d13cbdaf212e5984c8495237859860ac20aee277",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "7069cad7ea45dafc2c5aa2ad2f3deda711555f8c",
+        "sha": "7069cad",
+        "headline": "Debug receipt e2e CI failure",
+        "date": "2026-11-30T11:36:23Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/7069cad7ea45dafc2c5aa2ad2f3deda711555f8c",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "fb7e94923da6f7aa67abecfef59421e813d19282",
+        "sha": "fb7e949",
+        "headline": "Use PaddleOCR tiny for on-device receipt scanning",
+        "date": "2026-11-30T10:47:46Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/fb7e94923da6f7aa67abecfef59421e813d19282",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
         "oid": "cf72975dfde1ede8e753bdac1ebc516c7453a94d",
         "sha": "cf72975",
         "headline": "build(deps): bump ruff from 0.17.5 to 0.17.6 in the pip group",
@@ -1806,46 +1866,6 @@
         "headline": "Streamline onboarding and move household management to Settings",
         "date": "2026-11-27T15:37:47Z",
         "url": "https://github.com/jetzlstorfer/splitty/commit/a6918a31ec82cef1770d55ae147fdd49c0939bb3",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "b7c0acdbbf795557df02d851633622e9d15f41be",
-        "sha": "b7c0acd",
-        "headline": "Let one account belong to several households and switch between them",
-        "date": "2026-11-27T12:23:44Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/b7c0acdbbf795557df02d851633622e9d15f41be",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 122
-      },
-      {
-        "oid": "850cebd5b621e7eae935cadf48579897f1b3ffb9",
-        "sha": "850cebd",
-        "headline": "Keep household transitions and queued data tied to their originating …",
-        "date": "2026-11-27T12:09:26Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/850cebd5b621e7eae935cadf48579897f1b3ffb9",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "efa6729115d623b5fba5fcc04b60c8084e111603",
-        "sha": "efa6729",
-        "headline": "Confirm sign-out and align settings action buttons",
-        "date": "2026-11-27T11:25:01Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/efa6729115d623b5fba5fcc04b60c8084e111603",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 123
-      },
-      {
-        "oid": "92ab142e127a8712204b3e715abc1537369759f9",
-        "sha": "92ab142",
-        "headline": "Wait for sync popover toggle state in browser helpers",
-        "date": "2026-11-27T11:17:12Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/92ab142e127a8712204b3e715abc1537369759f9",
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": null
@@ -1899,30 +1919,10 @@
         "repo": "CloudNativeLinz/cloudnativelinz.github.io",
         "repoId": "cloudnativelinz-cloudnativelinz-github-io",
         "pr": null
-      },
-      {
-        "oid": "83990f07483657fc1ed38bf414e3a9a64c91c14b",
-        "sha": "83990f0",
-        "headline": "Bump fast-xml-parser from 5.11.2 to 5.12.1",
-        "date": "2026-11-18T08:44:53Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/83990f07483657fc1ed38bf414e3a9a64c91c14b",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": 13
-      },
-      {
-        "oid": "7ebee5e10186f08a4739b8e91696529d1499009f",
-        "sha": "7ebee5e",
-        "headline": "Add structured JSON logging",
-        "date": "2026-11-17T06:17:12Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/7ebee5e10186f08a4739b8e91696529d1499009f",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 357
       }
     ],
     "calendar": {
-      "total": 2312,
+      "total": 2307,
       "days": [
         {
           "date": "2025-11-30",
@@ -3383,6 +3383,10 @@
         {
           "date": "2026-11-29",
           "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 8
         }
       ],
       "source": "github.com public profile"
