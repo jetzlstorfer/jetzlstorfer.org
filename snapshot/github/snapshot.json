@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-01T20:25:39.748Z",
+  "lastSuccessAt": "2026-12-02T10:34:08.141Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,152 @@
       }
     },
     "projects": [
+      {
+        "key": "podcaster",
+        "id": "jetzlstorfer-podcaster",
+        "name": "podcaster",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/podcaster",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/podcaster",
+        "sourceUrl": "https://github.com/jetzlstorfer/podcaster",
+        "title": "podcaster",
+        "subtitle": null,
+        "description": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 plus AI-generated episode cover art 🎙️",
+        "summary": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 (with embedded cover art when available) plus AI-generated episode cover art 🎙️",
+        "homepage": null,
+        "pinned": false,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 0,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 169939,
+            "share": 0.7799338195136055
+          },
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 19186,
+            "share": 0.08805400915144868
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 12437,
+            "share": 0.057079522142008086
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 7206,
+            "share": 0.03307188522596368
+          },
+          {
+            "name": "Shell",
+            "color": "#89e051",
+            "bytes": 5634,
+            "share": 0.025857202520549454
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 2009,
+            "share": 0.009220291065634337
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "bytes": 1182,
+            "share": 0.005424780507506116
+          }
+        ],
+        "createdAt": "2026-06-29T14:30:06Z",
+        "pushedAt": "2026-12-02T09:45:49Z",
+        "commitCount": 124,
+        "lastCommitAt": "2026-12-02T09:45:07Z",
+        "activeAt": "2026-12-02T09:45:07Z",
+        "image": null,
+        "tags": [
+          "ai",
+          "music",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true
+      },
+      {
+        "key": "plattentests-go",
+        "id": "jetzlstorfer-plattentests-go",
+        "name": "plattentests-go",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/plattentests-go",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/plattentests-go",
+        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
+        "title": "plattentests",
+        "subtitle": "Plattentests.de - Highlights der Woche",
+        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
+        "summary": "This project is a Go-based application for crawling and displaying music album reviews from Plattentests.de. It consists of multiple components, including a web crawler, playlist creator, token manager, and a modern web UI for browsing the data. The project…",
+        "homepage": "https://plattentests.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": "Apache-2.0",
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 143434,
+            "share": 0.7750424172997742
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 23176,
+            "share": 0.1252309986707445
+          },
+          {
+            "name": "Go Template",
+            "color": "#00ADD8",
+            "bytes": 17292,
+            "share": 0.09343693601201733
+          }
+        ],
+        "createdAt": "2019-05-30T12:18:07Z",
+        "pushedAt": "2026-12-02T06:40:08Z",
+        "commitCount": 825,
+        "lastCommitAt": "2026-12-02T06:40:07Z",
+        "activeAt": "2026-12-02T06:40:07Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
+          "width": 1537,
+          "height": 1310,
+          "alt": "Project Structure",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
+        },
+        "tags": [
+          "live",
+          "music"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 3
+      },
       {
         "key": "CloudNativeLinz/asset-generator",
         "id": "cloudnativelinz-asset-generator",
@@ -189,7 +335,7 @@
           }
         ],
         "createdAt": "2022-07-10T17:52:48Z",
-        "pushedAt": "2026-12-01T06:25:50Z",
+        "pushedAt": "2026-12-02T08:14:11Z",
         "commitCount": 453,
         "lastCommitAt": "2026-12-01T06:25:15Z",
         "activeAt": "2026-12-01T06:25:15Z",
@@ -468,70 +614,6 @@
         "recent": true
       },
       {
-        "key": "plattentests-go",
-        "id": "jetzlstorfer-plattentests-go",
-        "name": "plattentests-go",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/plattentests-go",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/plattentests-go",
-        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
-        "title": "plattentests",
-        "subtitle": "Plattentests.de - Highlights der Woche",
-        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
-        "summary": "This project is a Go-based application for crawling and displaying music album reviews from Plattentests.de. It consists of multiple components, including a web crawler, playlist creator, token manager, and a modern web UI for browsing the data. The project…",
-        "homepage": "https://plattentests.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": "Apache-2.0",
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 143434,
-            "share": 0.7750424172997742
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 23176,
-            "share": 0.1252309986707445
-          },
-          {
-            "name": "Go Template",
-            "color": "#00ADD8",
-            "bytes": 17292,
-            "share": 0.09343693601201733
-          }
-        ],
-        "createdAt": "2019-05-30T12:18:07Z",
-        "pushedAt": "2026-11-17T06:17:12Z",
-        "commitCount": 821,
-        "lastCommitAt": "2026-11-17T06:17:12Z",
-        "activeAt": "2026-11-17T06:17:12Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
-          "width": 1537,
-          "height": 1310,
-          "alt": "Project Structure",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
-        },
-        "tags": [
-          "live",
-          "music"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 3
-      },
-      {
         "key": "wattpilot-exporter",
         "id": "jetzlstorfer-wattpilot-exporter",
         "name": "wattpilot-exporter",
@@ -688,88 +770,6 @@
         "source": "own",
         "recent": true,
         "run": 8
-      },
-      {
-        "key": "podcaster",
-        "id": "jetzlstorfer-podcaster",
-        "name": "podcaster",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/podcaster",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/podcaster",
-        "sourceUrl": "https://github.com/jetzlstorfer/podcaster",
-        "title": "podcaster",
-        "subtitle": null,
-        "description": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 plus AI-generated episode cover art 🎙️",
-        "summary": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 (with embedded cover art when available) plus AI-generated episode cover art 🎙️",
-        "homepage": null,
-        "pinned": false,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 0,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 169939,
-            "share": 0.7799338195136055
-          },
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 19186,
-            "share": 0.08805400915144868
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 12437,
-            "share": 0.057079522142008086
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 7206,
-            "share": 0.03307188522596368
-          },
-          {
-            "name": "Shell",
-            "color": "#89e051",
-            "bytes": 5634,
-            "share": 0.025857202520549454
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 2009,
-            "share": 0.009220291065634337
-          },
-          {
-            "name": "Dockerfile",
-            "color": "#384d54",
-            "bytes": 1182,
-            "share": 0.005424780507506116
-          }
-        ],
-        "createdAt": "2026-06-29T14:30:06Z",
-        "pushedAt": "2026-12-01T16:53:20Z",
-        "commitCount": 122,
-        "lastCommitAt": "2026-11-01T20:42:19Z",
-        "activeAt": "2026-11-01T20:42:19Z",
-        "image": null,
-        "tags": [
-          "ai",
-          "music",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true
       },
       {
         "key": "technologieplauscherl/technologieplauscherl.github.io",
@@ -1813,6 +1813,11 @@
       }
     ],
     "ownerAvatars": {
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
+        "width": 240,
+        "height": 240
+      },
       "CloudNativeLinz": {
         "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
@@ -1827,14 +1832,39 @@
         "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
-      },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
-        "width": 240,
-        "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "9d52433df9de66d944c9157e5a2911b4d31fb9f2",
+        "sha": "9d52433",
+        "headline": "chore(deps): bump the frontend group in /frontend with 6 updates",
+        "date": "2026-12-02T09:45:07Z",
+        "url": "https://github.com/jetzlstorfer/podcaster/commit/9d52433df9de66d944c9157e5a2911b4d31fb9f2",
+        "repo": "podcaster",
+        "repoId": "jetzlstorfer-podcaster",
+        "pr": 52
+      },
+      {
+        "oid": "3b82ce5f4596433f6a6f71b87e08ef5728c62204",
+        "sha": "3b82ce5",
+        "headline": "chore(deps): bump the gomod group with 5 updates",
+        "date": "2026-12-02T06:40:07Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/3b82ce5f4596433f6a6f71b87e08ef5728c62204",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 359
+      },
+      {
+        "oid": "847cebe04941ec04a0f1541f5d259c1768d11e58",
+        "sha": "847cebe",
+        "headline": "chore(deps): bump the github-actions group with 2 updates",
+        "date": "2026-12-02T06:39:46Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/847cebe04941ec04a0f1541f5d259c1768d11e58",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 358
+      },
       {
         "oid": "92fe1d6f6d5325c30136142d6efa520f7364ba37",
         "sha": "92fe1d6",
@@ -1944,40 +1974,10 @@
         "repo": "music-timetraveler",
         "repoId": "jetzlstorfer-music-timetraveler",
         "pr": 83
-      },
-      {
-        "oid": "32a70bbee91dfd73ebf731ff3c840c34fd29827d",
-        "sha": "32a70bb",
-        "headline": "build(deps): bump the pip group with 2 updates",
-        "date": "2026-11-22T06:06:14Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/32a70bbee91dfd73ebf731ff3c840c34fd29827d",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 82
-      },
-      {
-        "oid": "74208e3f27c5d454596c400b428bb72a52c2a796",
-        "sha": "74208e3",
-        "headline": "Use local photo for Katharina's event",
-        "date": "2026-11-19T10:20:46Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/74208e3f27c5d454596c400b428bb72a52c2a796",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": 240
-      },
-      {
-        "oid": "e4e5e40fc98916339170cd51f66ce89c110ed05d",
-        "sha": "e4e5e40",
-        "headline": "Add LinkedIn links to November meetup speakers",
-        "date": "2026-11-19T10:20:22Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/e4e5e40fc98916339170cd51f66ce89c110ed05d",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": 239
       }
     ],
     "calendar": {
-      "total": 2317,
+      "total": 2322,
       "days": [
         {
           "date": "2025-11-30",
@@ -3446,6 +3446,10 @@
         {
           "date": "2026-12-01",
           "count": 3
+        },
+        {
+          "date": "2026-12-02",
+          "count": 5
         }
       ],
       "source": "github.com public profile"
