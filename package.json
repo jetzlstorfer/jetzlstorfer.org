@@ -21,16 +21,16 @@
     "@fontsource-variable/mona-sans": "^5.3.0",
     "@fontsource/anton": "^5.3.0",
     "@fontsource/monaspace-neon": "^5.3.0",
-    "astro": "^7.4.5",
-    "sanitize-html": "^2.18.1"
+    "astro": "^7.4.13",
+    "sanitize-html": "^2.18.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
     "@types/sanitize-html": "^2.16.2",
-    "@typescript-eslint/parser": "^8.72.1",
-    "eslint": "^10.14.0",
-    "eslint-plugin-astro": "^3.2.1",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
     "globals": "^17.14.0",
     "typescript": "^6.0.3"
   }
