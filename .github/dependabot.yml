@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    ignore:
+      # Remove once @astrojs/check and @typescript-eslint/parser support TypeScript 7.
+      - dependency-name: "typescript"
+        versions: [">=7"]
     groups:
       npm-minor-and-patch:
         patterns: ["*"]

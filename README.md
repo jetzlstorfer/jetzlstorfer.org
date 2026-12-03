@@ -70,6 +70,8 @@ Image ideas for the current posts: a small data-flow diagram for the portfolio b
 
 Dependabot opens grouped pull requests once a month: one for npm minor and patch updates, one for npm major updates (Astro and its integrations move together) and one for GitHub Actions. `.npmrc` keeps registry URLs out of `package-lock.json`, so installing through a package mirror stays portable.
 
+TypeScript stays on 6.x while `@astrojs/check` and `@typescript-eslint/parser` do not support 7.x. Dependabot ignores TypeScript versions >=7 for now; remove that ignore rule once both tools declare compatible peer dependencies. Do not bypass their compatibility checks with `--force` or `--legacy-peer-deps`.
+
 ## Publish
 
 The workflow builds and deploys to GitHub Pages on every push to `main`, on manual dispatch against `main`, and daily at 05:17 UTC (scheduled runs may be delayed by GitHub). Other branches can be checked manually without publishing. Deployments use `PORTFOLIO_TOKEN` when configured, otherwise the built-in `GITHUB_TOKEN`; if GitHub rejects a public profile query, add a token as the repository secret `PORTFOLIO_TOKEN`.
