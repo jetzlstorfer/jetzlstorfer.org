@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-03T12:46:15.472Z",
+  "lastSuccessAt": "2026-12-04T03:54:11.582Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -12,7 +12,7 @@
       "url": "https://github.com/jetzlstorfer",
       "createdAt": "2014-05-23T07:40:23Z",
       "followers": 78,
-      "publicRepos": 63,
+      "publicRepos": 64,
       "avatar": {
         "file": "src/assets/fetched/avatar.webp",
         "width": 460,
@@ -694,6 +694,63 @@
         "source": "own",
         "recent": true,
         "run": 5
+      },
+      {
+        "key": "mk-maddin/wattpilot-HA",
+        "id": "mk-maddin-wattpilot-ha",
+        "name": "wattpilot-HA",
+        "owner": "mk-maddin",
+        "nameWithOwner": "mk-maddin/wattpilot-HA",
+        "own": false,
+        "url": "https://github.com/mk-maddin/wattpilot-HA",
+        "sourceUrl": "https://github.com/mk-maddin/wattpilot-HA",
+        "title": "wattpilot-HA",
+        "subtitle": "What This Is:",
+        "description": "This is a custom component to allow control of Fronius Wattpilot wallbox/electro vehicle charging devices in Homeassistant.",
+        "summary": "[][latest_release] [][community_forum] [][paypal_me]",
+        "homepage": null,
+        "pinned": false,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 126,
+        "forks": 22,
+        "license": "Apache-2.0",
+        "topics": [
+          "ev-charging",
+          "fronius",
+          "homeassistant",
+          "homeassistant-integration",
+          "integration",
+          "wattpilot"
+        ],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 274870,
+            "share": 1
+          }
+        ],
+        "createdAt": "2022-04-11T11:04:42Z",
+        "pushedAt": "2026-11-13T16:40:24Z",
+        "commitCount": 0,
+        "lastCommitAt": null,
+        "activeAt": "2026-11-13T16:40:24Z",
+        "image": {
+          "file": "src/assets/fetched/projects/mk-maddin-wattpilot-ha.webp",
+          "width": 1112,
+          "height": 867,
+          "alt": "screenshot of Wattpilot Device",
+          "source": "https://raw.githubusercontent.com/mk-maddin/wattpilot-HA/master/doc/device_view1.jpg"
+        },
+        "tags": [
+          "home"
+        ],
+        "source": "community",
+        "recent": true
       },
       {
         "key": "spotify-yearly-discoveries",
@@ -1813,13 +1870,13 @@
       }
     ],
     "ownerAvatars": {
-      "technologieplauscherl": {
-        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       },
@@ -1828,8 +1885,13 @@
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "technologieplauscherl": {
+        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
+        "width": 240,
+        "height": 240
+      },
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       }
@@ -1977,7 +2039,7 @@
       }
     ],
     "calendar": {
-      "total": 2338,
+      "total": 2340,
       "days": [
         {
           "date": "2025-11-30",
@@ -3453,7 +3515,11 @@
         },
         {
           "date": "2026-12-03",
-          "count": 6
+          "count": 8
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0
         }
       ],
       "source": "github.com public profile"
