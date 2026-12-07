@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-06T11:23:54.112Z",
+  "lastSuccessAt": "2026-12-07T09:33:14.069Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -44,7 +44,7 @@
     "tags": {
       "live": {
         "label": "Live sites",
-        "count": 5
+        "count": 6
       },
       "ai": {
         "label": "AI & agents",
@@ -72,6 +72,89 @@
       }
     },
     "projects": [
+      {
+        "key": "wattpilot-exporter",
+        "id": "jetzlstorfer-wattpilot-exporter",
+        "name": "wattpilot-exporter",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "title": "wattpilot-exporter",
+        "subtitle": "Wattpilot Data Exporter ⚡",
+        "description": "A lightweight Go web application that fetches EV charging session data from Fronius Wattpilot and calculates monthly charging costs based on the official Austrian government electricity rates (BMF Sachbezug).",
+        "summary": null,
+        "homepage": "https://wattpilot.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 1,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 170782,
+            "share": 0.42264403088497327
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 122662,
+            "share": 0.30355870124727774
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 53096,
+            "share": 0.13139972282716295
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 33830,
+            "share": 0.08372104533755692
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 18788,
+            "share": 0.04649574341714512
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 3728,
+            "share": 0.009225895862205504
+          }
+        ],
+        "createdAt": "2024-09-03T13:23:08Z",
+        "pushedAt": "2026-12-07T09:15:48Z",
+        "commitCount": 338,
+        "lastCommitAt": "2026-12-07T09:15:48Z",
+        "activeAt": "2026-12-07T09:15:48Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
+          "width": 1365,
+          "height": 1000,
+          "alt": "Dashboard Screenshot",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/mobile-nav-desktop.png"
+        },
+        "tags": [
+          "live",
+          "home",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 5
+      },
       {
         "key": "music-timetraveler",
         "id": "jetzlstorfer-music-timetraveler",
@@ -612,88 +695,6 @@
         ],
         "source": "community",
         "recent": true
-      },
-      {
-        "key": "wattpilot-exporter",
-        "id": "jetzlstorfer-wattpilot-exporter",
-        "name": "wattpilot-exporter",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "title": "wattpilot-exporter",
-        "subtitle": "Wattpilot Data Exporter ⚡",
-        "description": "A lightweight Go web application that fetches EV charging session data from Fronius Wattpilot and calculates monthly charging costs based on the official Austrian government electricity rates (BMF Sachbezug).",
-        "summary": null,
-        "homepage": null,
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 1,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 143408,
-            "share": 0.5266118785849105
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 76319,
-            "share": 0.2802527889777543
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 23702,
-            "share": 0.08703666982469282
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 15028,
-            "share": 0.05518467108790329
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 9024,
-            "share": 0.033137241941525106
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 3728,
-            "share": 0.013689676192154875
-          }
-        ],
-        "createdAt": "2024-09-03T13:23:08Z",
-        "pushedAt": "2026-11-14T13:31:07Z",
-        "commitCount": 319,
-        "lastCommitAt": "2026-11-14T13:31:07Z",
-        "activeAt": "2026-11-14T13:31:07Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
-          "width": 1183,
-          "height": 1143,
-          "alt": "Dashboard Screenshot",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/screenshot-dashboard.png"
-        },
-        "tags": [
-          "home",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 5
       },
       {
         "key": "mk-maddin/wattpilot-HA",
@@ -1885,18 +1886,98 @@
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
       },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "006042fa56d85433a5e4396ce24b878badeaf1b5",
+        "sha": "006042f",
+        "headline": "Remove dead code and stale technical debt",
+        "date": "2026-12-07T09:15:48Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/006042fa56d85433a5e4396ce24b878badeaf1b5",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 92
+      },
+      {
+        "oid": "4f319999d3003e8445bea59b01c43ceb16d7237c",
+        "sha": "4f31999",
+        "headline": "Remove dead code and stale technical debt",
+        "date": "2026-12-07T07:48:58Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/4f319999d3003e8445bea59b01c43ceb16d7237c",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
+      {
+        "oid": "d06600ffed07323677c968dc0aaa9b22f9e02561",
+        "sha": "d06600f",
+        "headline": "Update dependencies in go.mod and go.sum",
+        "date": "2026-12-07T07:40:42Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/d06600ffed07323677c968dc0aaa9b22f9e02561",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
+      {
+        "oid": "dbfa285f8d5dc801021bce61698b2a1ca943161f",
+        "sha": "dbfa285",
+        "headline": "Use splittY-style persistent navigation to stop screen flicker",
+        "date": "2026-12-07T07:22:57Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/dbfa285f8d5dc801021bce61698b2a1ca943161f",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 91
+      },
+      {
+        "oid": "86ff07c296f7c12399b5ae58fe51f23e9bcc657c",
+        "sha": "86ff07c",
+        "headline": "Keep the app shell mounted across screen changes",
+        "date": "2026-12-07T07:03:10Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/86ff07c296f7c12399b5ae58fe51f23e9bcc657c",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
+      {
+        "oid": "b8e92842fb61a757940387d32433c2a8c8a65e92",
+        "sha": "b8e9284",
+        "headline": "Prevent flicker when switching app screens",
+        "date": "2026-12-07T05:54:34Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/b8e92842fb61a757940387d32433c2a8c8a65e92",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 90
+      },
+      {
+        "oid": "2763f99ec805a243f94a9742d7c4a7c62ef5e941",
+        "sha": "2763f99",
+        "headline": "Prevent document navigation flicker",
+        "date": "2026-12-06T21:50:40Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/2763f99ec805a243f94a9742d7c4a7c62ef5e941",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
+      {
+        "oid": "4c93096665e178de91a68e6ce10763101aa65946",
+        "sha": "4c93096",
+        "headline": "Fix flicker when switching between app screens",
+        "date": "2026-12-06T21:26:01Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/4c93096665e178de91a68e6ce10763101aa65946",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 89
+      },
       {
         "oid": "92d571a6966b61dcdb373d12d4ef98f753c8df28",
         "sha": "92d571a",
@@ -1956,90 +2037,10 @@
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": null
-      },
-      {
-        "oid": "9d52433df9de66d944c9157e5a2911b4d31fb9f2",
-        "sha": "9d52433",
-        "headline": "chore(deps): bump the frontend group in /frontend with 6 updates",
-        "date": "2026-12-02T09:45:07Z",
-        "url": "https://github.com/jetzlstorfer/podcaster/commit/9d52433df9de66d944c9157e5a2911b4d31fb9f2",
-        "repo": "podcaster",
-        "repoId": "jetzlstorfer-podcaster",
-        "pr": 52
-      },
-      {
-        "oid": "3b82ce5f4596433f6a6f71b87e08ef5728c62204",
-        "sha": "3b82ce5",
-        "headline": "chore(deps): bump the gomod group with 5 updates",
-        "date": "2026-12-02T06:40:07Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/3b82ce5f4596433f6a6f71b87e08ef5728c62204",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 359
-      },
-      {
-        "oid": "847cebe04941ec04a0f1541f5d259c1768d11e58",
-        "sha": "847cebe",
-        "headline": "chore(deps): bump the github-actions group with 2 updates",
-        "date": "2026-12-02T06:39:46Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/847cebe04941ec04a0f1541f5d259c1768d11e58",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 358
-      },
-      {
-        "oid": "92fe1d6f6d5325c30136142d6efa520f7364ba37",
-        "sha": "92fe1d6",
-        "headline": "chore(deps): bump the python-dependencies group with 10 updates",
-        "date": "2026-12-01T15:19:30Z",
-        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/92fe1d6f6d5325c30136142d6efa520f7364ba37",
-        "repo": "CloudNativeLinz/asset-generator",
-        "repoId": "cloudnativelinz-asset-generator",
-        "pr": 42
-      },
-      {
-        "oid": "341db19526cb9fb167de8204ddfbc4d441a9e6d0",
-        "sha": "341db19",
-        "headline": "Update participants count for Dynatrace event (#241)",
-        "date": "2026-12-01T06:25:15Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/341db19526cb9fb167de8204ddfbc4d441a9e6d0",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": null
-      },
-      {
-        "oid": "cf72975dfde1ede8e753bdac1ebc516c7453a94d",
-        "sha": "cf72975",
-        "headline": "build(deps): bump ruff from 0.17.5 to 0.17.6 in the pip group",
-        "date": "2026-11-29T07:24:01Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/cf72975dfde1ede8e753bdac1ebc516c7453a94d",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 83
-      },
-      {
-        "oid": "32a70bbee91dfd73ebf731ff3c840c34fd29827d",
-        "sha": "32a70bb",
-        "headline": "build(deps): bump the pip group with 2 updates",
-        "date": "2026-11-22T06:06:14Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/32a70bbee91dfd73ebf731ff3c840c34fd29827d",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 82
-      },
-      {
-        "oid": "74208e3f27c5d454596c400b428bb72a52c2a796",
-        "sha": "74208e3",
-        "headline": "Use local photo for Katharina's event",
-        "date": "2026-11-19T10:20:46Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/74208e3f27c5d454596c400b428bb72a52c2a796",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": 240
       }
     ],
     "calendar": {
-      "total": 2344,
+      "total": 2364,
       "days": [
         {
           "date": "2025-12-07",
@@ -3499,7 +3500,11 @@
         },
         {
           "date": "2026-12-06",
-          "count": 1
+          "count": 21
+        },
+        {
+          "date": "2026-12-07",
+          "count": 9
         }
       ],
       "source": "github.com public profile"
