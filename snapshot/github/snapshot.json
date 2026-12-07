@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-07T09:33:14.069Z",
+  "lastSuccessAt": "2026-12-07T12:40:54.276Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -73,6 +73,70 @@
     },
     "projects": [
       {
+        "key": "plattentests-go",
+        "id": "jetzlstorfer-plattentests-go",
+        "name": "plattentests-go",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/plattentests-go",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/plattentests-go",
+        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
+        "title": "plattentests",
+        "subtitle": "Plattentests.de - Highlights der Woche",
+        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
+        "summary": "This project is a Go-based application for crawling and displaying music album reviews from Plattentests.de. It consists of multiple components, including a web crawler, playlist creator, token manager, and a modern web UI for browsing the data. The project…",
+        "homepage": "https://plattentests.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": "Apache-2.0",
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 143434,
+            "share": 0.7750424172997742
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 23176,
+            "share": 0.1252309986707445
+          },
+          {
+            "name": "Go Template",
+            "color": "#00ADD8",
+            "bytes": 17292,
+            "share": 0.09343693601201733
+          }
+        ],
+        "createdAt": "2019-05-30T12:18:07Z",
+        "pushedAt": "2026-12-07T10:20:09Z",
+        "commitCount": 826,
+        "lastCommitAt": "2026-12-07T10:20:02Z",
+        "activeAt": "2026-12-07T10:20:02Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
+          "width": 1537,
+          "height": 1310,
+          "alt": "Project Structure",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
+        },
+        "tags": [
+          "live",
+          "music"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 3
+      },
+      {
         "key": "wattpilot-exporter",
         "id": "jetzlstorfer-wattpilot-exporter",
         "name": "wattpilot-exporter",
@@ -100,45 +164,45 @@
           {
             "name": "Go",
             "color": "#00ADD8",
-            "bytes": 170782,
-            "share": 0.42264403088497327
+            "bytes": 167265,
+            "share": 0.4175747635203451
           },
           {
             "name": "JavaScript",
             "color": "#f1e05a",
             "bytes": 122662,
-            "share": 0.30355870124727774
+            "share": 0.30622398973444875
           },
           {
             "name": "HTML",
             "color": "#e34c26",
             "bytes": 53096,
-            "share": 0.13139972282716295
+            "share": 0.13255343104580303
           },
           {
             "name": "CSS",
             "color": "#663399",
             "bytes": 33830,
-            "share": 0.08372104533755692
+            "share": 0.08445612799984023
           },
           {
             "name": "Bicep",
             "color": "#519aba",
             "bytes": 18788,
-            "share": 0.04649574341714512
+            "share": 0.046903982644427966
           },
           {
             "name": "Makefile",
             "color": "#427819",
             "bytes": 3728,
-            "share": 0.009225895862205504
+            "share": 0.009306900537493478
           }
         ],
         "createdAt": "2024-09-03T13:23:08Z",
-        "pushedAt": "2026-12-07T09:15:48Z",
-        "commitCount": 338,
-        "lastCommitAt": "2026-12-07T09:15:48Z",
-        "activeAt": "2026-12-07T09:15:48Z",
+        "pushedAt": "2026-12-07T09:43:32Z",
+        "commitCount": 339,
+        "lastCommitAt": "2026-12-07T09:43:23Z",
+        "activeAt": "2026-12-07T09:43:23Z",
         "image": {
           "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
           "width": 1365,
@@ -364,70 +428,6 @@
         ],
         "source": "own",
         "recent": true
-      },
-      {
-        "key": "plattentests-go",
-        "id": "jetzlstorfer-plattentests-go",
-        "name": "plattentests-go",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/plattentests-go",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/plattentests-go",
-        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
-        "title": "plattentests",
-        "subtitle": "Plattentests.de - Highlights der Woche",
-        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
-        "summary": "This project is a Go-based application for crawling and displaying music album reviews from Plattentests.de. It consists of multiple components, including a web crawler, playlist creator, token manager, and a modern web UI for browsing the data. The project…",
-        "homepage": "https://plattentests.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": "Apache-2.0",
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 143434,
-            "share": 0.7750424172997742
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 23176,
-            "share": 0.1252309986707445
-          },
-          {
-            "name": "Go Template",
-            "color": "#00ADD8",
-            "bytes": 17292,
-            "share": 0.09343693601201733
-          }
-        ],
-        "createdAt": "2019-05-30T12:18:07Z",
-        "pushedAt": "2026-12-02T06:40:08Z",
-        "commitCount": 825,
-        "lastCommitAt": "2026-12-02T06:40:07Z",
-        "activeAt": "2026-12-02T06:40:07Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
-          "width": 1537,
-          "height": 1310,
-          "alt": "Project Structure",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
-        },
-        "tags": [
-          "live",
-          "music"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 3
       },
       {
         "key": "CloudNativeLinz/asset-generator",
@@ -1881,6 +1881,11 @@
         "width": 240,
         "height": 240
       },
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
+        "width": 240,
+        "height": 240
+      },
       "CloudNativeLinz": {
         "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
@@ -1890,14 +1895,29 @@
         "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
-      },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
-        "width": 240,
-        "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "a1e294ac090f71332a163c6470613662c9e2626c",
+        "sha": "a1e294a",
+        "headline": "chore: update devcontainer name and dependencies",
+        "date": "2026-12-07T10:20:02Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/a1e294ac090f71332a163c6470613662c9e2626c",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "fcb7802f3dd5dd43491d9f01856e479850bc6446",
+        "sha": "fcb7802",
+        "headline": "Update Docker-in-Docker feature to version 4.1.3 and streamline mount…",
+        "date": "2026-12-07T09:43:23Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/fcb7802f3dd5dd43491d9f01856e479850bc6446",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
       {
         "oid": "006042fa56d85433a5e4396ce24b878badeaf1b5",
         "sha": "006042f",
@@ -1969,16 +1989,6 @@
         "pr": null
       },
       {
-        "oid": "4c93096665e178de91a68e6ce10763101aa65946",
-        "sha": "4c93096",
-        "headline": "Fix flicker when switching between app screens",
-        "date": "2026-12-06T21:26:01Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/4c93096665e178de91a68e6ce10763101aa65946",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 89
-      },
-      {
         "oid": "92d571a6966b61dcdb373d12d4ef98f753c8df28",
         "sha": "92d571a",
         "headline": "build(deps): bump cryptography from 50.0.2 to 51.0.0 in the pip group",
@@ -2027,20 +2037,10 @@
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": 129
-      },
-      {
-        "oid": "702311a5767517dbb24334d3290bff50269afc29",
-        "sha": "702311a",
-        "headline": "Keep TypeScript 5.7 until typescript-eslint supports 7",
-        "date": "2026-12-02T10:40:55Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/702311a5767517dbb24334d3290bff50269afc29",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
       }
     ],
     "calendar": {
-      "total": 2364,
+      "total": 2370,
       "days": [
         {
           "date": "2025-12-07",
@@ -3504,7 +3504,7 @@
         },
         {
           "date": "2026-12-07",
-          "count": 9
+          "count": 15
         }
       ],
       "source": "github.com public profile"
