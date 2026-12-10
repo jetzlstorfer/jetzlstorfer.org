@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-09T15:56:29.848Z",
+  "lastSuccessAt": "2026-12-10T17:43:24.881Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -73,6 +73,82 @@
     },
     "projects": [
       {
+        "key": "spotify-yearly-discoveries",
+        "id": "jetzlstorfer-spotify-yearly-discoveries",
+        "name": "spotify-yearly-discoveries",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/spotify-yearly-discoveries",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
+        "sourceUrl": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
+        "title": "Spotify Yearly Discoveries",
+        "subtitle": null,
+        "description": "I wanted to know which songs I've discovered in a given year and added to my playlists that are actually from that year. Therefore I made this small program.",
+        "summary": null,
+        "homepage": null,
+        "pinned": true,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 36303,
+            "share": 0.48770100890686086
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 32231,
+            "share": 0.4329970310463882
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 5083,
+            "share": 0.06828593307091903
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "bytes": 417,
+            "share": 0.005602052742587692
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 403,
+            "share": 0.00541397423324422
+          }
+        ],
+        "createdAt": "2021-01-05T12:03:37Z",
+        "pushedAt": "2026-12-10T17:14:24Z",
+        "commitCount": 133,
+        "lastCommitAt": "2026-12-10T16:51:36Z",
+        "activeAt": "2026-12-10T16:51:36Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Web UI — initial state",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/spotify-yearly-discoveries/main/webui-screenshot-tailwind.png"
+        },
+        "tags": [
+          "music",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 8
+      },
+      {
         "key": "wattpilot-exporter",
         "id": "jetzlstorfer-wattpilot-exporter",
         "name": "wattpilot-exporter",
@@ -100,39 +176,39 @@
           {
             "name": "JavaScript",
             "color": "#f1e05a",
-            "bytes": 184202,
-            "share": 0.4037100595476831
+            "bytes": 212705,
+            "share": 0.43455033167648316
           },
           {
             "name": "Go",
             "color": "#00ADD8",
-            "bytes": 124072,
-            "share": 0.27192492214091124
+            "bytes": 124265,
+            "share": 0.25386989946535427
           },
           {
             "name": "HTML",
             "color": "#e34c26",
-            "bytes": 82933,
-            "share": 0.18176179611767515
+            "bytes": 85309,
+            "share": 0.17428388728515598
           },
           {
             "name": "CSS",
             "color": "#663399",
-            "bytes": 56913,
-            "share": 0.12473453393034434
+            "bytes": 59055,
+            "share": 0.12064770380176636
           },
           {
             "name": "Bicep",
             "color": "#519aba",
             "bytes": 6562,
-            "share": 0.014381740756082433
+            "share": 0.013405981413041924
           }
         ],
         "createdAt": "2024-09-03T13:23:08Z",
-        "pushedAt": "2026-12-09T11:10:39Z",
-        "commitCount": 369,
-        "lastCommitAt": "2026-12-09T11:08:56Z",
-        "activeAt": "2026-12-09T11:08:56Z",
+        "pushedAt": "2026-12-10T13:18:20Z",
+        "commitCount": 389,
+        "lastCommitAt": "2026-12-10T13:18:19Z",
+        "activeAt": "2026-12-10T13:18:19Z",
         "image": {
           "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
           "width": 1365,
@@ -148,6 +224,82 @@
         "source": "own",
         "recent": true,
         "run": 5
+      },
+      {
+        "key": "plattentests-go",
+        "id": "jetzlstorfer-plattentests-go",
+        "name": "plattentests-go",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/plattentests-go",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/plattentests-go",
+        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
+        "title": "plattentests",
+        "subtitle": "Plattentests.de Weekly Highlights",
+        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
+        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
+        "homepage": "https://plattentests.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": "Apache-2.0",
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 189784,
+            "share": 0.6590683363546073
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 59900,
+            "share": 0.20801644684294238
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 16526,
+            "share": 0.05739031386521645
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 16099,
+            "share": 0.055907458726619855
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 3936,
+            "share": 0.01366866001291855
+          }
+        ],
+        "createdAt": "2019-05-30T12:18:07Z",
+        "pushedAt": "2026-12-10T10:06:33Z",
+        "commitCount": 848,
+        "lastCommitAt": "2026-12-10T10:06:33Z",
+        "activeAt": "2026-12-10T10:06:33Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
+          "width": 1537,
+          "height": 1310,
+          "alt": "Project Structure",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
+        },
+        "tags": [
+          "live",
+          "music"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 3
       },
       {
         "key": "splitty",
@@ -211,82 +363,6 @@
         "source": "own",
         "recent": true,
         "run": 1
-      },
-      {
-        "key": "plattentests-go",
-        "id": "jetzlstorfer-plattentests-go",
-        "name": "plattentests-go",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/plattentests-go",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/plattentests-go",
-        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
-        "title": "plattentests",
-        "subtitle": "Plattentests.de Weekly Highlights",
-        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
-        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
-        "homepage": "https://plattentests.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": "Apache-2.0",
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 195276,
-            "share": 0.6615488854258419
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 60221,
-            "share": 0.20401449962734602
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 17671,
-            "share": 0.059865167016735554
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 16099,
-            "share": 0.054539602954129685
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 4138,
-            "share": 0.014018564943424352
-          }
-        ],
-        "createdAt": "2019-05-30T12:18:07Z",
-        "pushedAt": "2026-12-09T11:16:51Z",
-        "commitCount": 841,
-        "lastCommitAt": "2026-12-09T09:39:37Z",
-        "activeAt": "2026-12-09T09:39:37Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
-          "width": 1537,
-          "height": 1310,
-          "alt": "Project Structure",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
-        },
-        "tags": [
-          "live",
-          "music"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 3
       },
       {
         "key": "music-timetraveler",
@@ -760,82 +836,6 @@
         "recent": true
       },
       {
-        "key": "spotify-yearly-discoveries",
-        "id": "jetzlstorfer-spotify-yearly-discoveries",
-        "name": "spotify-yearly-discoveries",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/spotify-yearly-discoveries",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
-        "sourceUrl": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
-        "title": "Spotify Yearly Discoveries",
-        "subtitle": null,
-        "description": "I wanted to know which songs I've discovered in a given year and added to my playlists that are actually from that year. Therefore I made this small program.",
-        "summary": null,
-        "homepage": null,
-        "pinned": true,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 36303,
-            "share": 0.48770100890686086
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 32231,
-            "share": 0.4329970310463882
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 5083,
-            "share": 0.06828593307091903
-          },
-          {
-            "name": "Dockerfile",
-            "color": "#384d54",
-            "bytes": 417,
-            "share": 0.005602052742587692
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 403,
-            "share": 0.00541397423324422
-          }
-        ],
-        "createdAt": "2021-01-05T12:03:37Z",
-        "pushedAt": "2026-11-12T05:47:03Z",
-        "commitCount": 127,
-        "lastCommitAt": "2026-11-12T05:47:03Z",
-        "activeAt": "2026-11-12T05:47:03Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
-          "width": 1440,
-          "height": 1800,
-          "alt": "Web UI — initial state",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/spotify-yearly-discoveries/main/webui-screenshot-tailwind.png"
-        },
-        "tags": [
-          "music",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 8
-      },
-      {
         "key": "technologieplauscherl/technologieplauscherl.github.io",
         "id": "technologieplauscherl-technologieplauscherl-github-io",
         "name": "technologieplauscherl.github.io",
@@ -882,7 +882,7 @@
           }
         ],
         "createdAt": "2013-08-12T13:15:54Z",
-        "pushedAt": "2026-12-09T07:17:01Z",
+        "pushedAt": "2026-12-09T16:05:04Z",
         "commitCount": 14,
         "lastCommitAt": "2026-09-15T12:55:25Z",
         "activeAt": "2026-09-15T12:55:25Z",
@@ -998,7 +998,7 @@
           }
         ],
         "createdAt": "2026-04-24T19:26:24Z",
-        "pushedAt": "2026-12-05T17:35:02Z",
+        "pushedAt": "2026-12-10T05:51:45Z",
         "commitCount": 69,
         "lastCommitAt": "2026-06-05T13:57:22Z",
         "activeAt": "2026-06-05T13:57:22Z",
@@ -1882,8 +1882,8 @@
         "width": 240,
         "height": 240
       },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
@@ -1892,8 +1892,8 @@
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
@@ -1905,148 +1905,148 @@
     },
     "ledger": [
       {
-        "oid": "24f78637dac6e60a1583987524f358ce04782c16",
-        "sha": "24f7863",
-        "headline": "Fix post-deploy public host check for the Sun Almanac shell",
-        "date": "2026-12-09T11:08:56Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/24f78637dac6e60a1583987524f358ce04782c16",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 105
+        "oid": "b050bf6ce7e81330b64f05621bce0b5de509b6b3",
+        "sha": "b050bf6",
+        "headline": "Add yearly mixtapes and revocable website sharing",
+        "date": "2026-12-10T16:51:36Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/b050bf6ce7e81330b64f05621bce0b5de509b6b3",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 41
       },
       {
-        "oid": "5c3c667255af3fb3d1a72faec6a9010b87dd8173",
-        "sha": "5c3c667",
-        "headline": "Fix post-deploy public host check for the Sun Almanac shell",
-        "date": "2026-12-09T11:04:30Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/5c3c667255af3fb3d1a72faec6a9010b87dd8173",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "oid": "4ee6f5b9fd5b4ccc44131567650c86946d00dbae",
+        "sha": "4ee6f5b",
+        "headline": "Add yearly mixtapes and revocable tape sharing",
+        "date": "2026-12-10T16:05:09Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/4ee6f5b9fd5b4ccc44131567650c86946d00dbae",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
         "pr": null
       },
       {
-        "oid": "30b03191649fff58c324975e5bc92da2be3655a9",
-        "sha": "30b0319",
-        "headline": "Redesign the app as the Sun Almanac",
-        "date": "2026-12-09T10:53:40Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/30b03191649fff58c324975e5bc92da2be3655a9",
+        "oid": "80ff8adc7f8594a949225b3f26361fed1c05a01e",
+        "sha": "80ff8ad",
+        "headline": "Remove outdated Tailwind web UI screenshots",
+        "date": "2026-12-10T15:03:46Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/80ff8adc7f8594a949225b3f26361fed1c05a01e",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
+      {
+        "oid": "4fff7470fb1124cd18cee46e67f9bc8c39a2b578",
+        "sha": "4fff747",
+        "headline": "Add web UI screenshots for Tailwind design",
+        "date": "2026-12-10T15:03:33Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/4fff7470fb1124cd18cee46e67f9bc8c39a2b578",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
+      {
+        "oid": "706540e2a3146cded1ac1d55f1863be3245612d5",
+        "sha": "706540e",
+        "headline": "Fix iPhone header overlap after safe-area changes",
+        "date": "2026-12-10T13:18:19Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/706540e2a3146cded1ac1d55f1863be3245612d5",
         "repo": "wattpilot-exporter",
         "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 104
+        "pr": 117
       },
       {
-        "oid": "4dcdd23bea8c44dafa6bbbb316c116feb756e123",
-        "sha": "4dcdd23",
-        "headline": "Animate changes to the household balance and spending total",
-        "date": "2026-12-09T10:23:04Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/4dcdd23bea8c44dafa6bbbb316c116feb756e123",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 133
+        "oid": "34d7ecdf223f5b6d97288189afa6b7a330a8d1d0",
+        "sha": "34d7ecd",
+        "headline": "Add an Apply update button to the app notification",
+        "date": "2026-12-10T12:50:16Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/34d7ecdf223f5b6d97288189afa6b7a330a8d1d0",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 118
       },
       {
-        "oid": "e66eec3ddda4d3cf10bcc8743c225f9131bfb618",
-        "sha": "e66eec3",
-        "headline": "Animate household balance and spending total changes",
-        "date": "2026-12-09T10:13:24Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/e66eec3ddda4d3cf10bcc8743c225f9131bfb618",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "69b16d2c0e24177d27aba31977f058a7db45248b",
-        "sha": "69b16d2",
-        "headline": "Deploy PWA automatically when changes merge to main",
-        "date": "2026-12-09T09:39:37Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/69b16d2c0e24177d27aba31977f058a7db45248b",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 364
-      },
-      {
-        "oid": "2fe00da74cac816eb6bc4772bce3df6bd8d6c174",
-        "sha": "2fe00da",
-        "headline": "Deploy PWA automatically on pushes to main",
-        "date": "2026-12-09T09:38:26Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/2fe00da74cac816eb6bc4772bce3df6bd8d6c174",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "700774659f648f47901135168b00687cf59623fe",
-        "sha": "7007746",
-        "headline": "Redesign the app as the Sun Almanac",
-        "date": "2026-12-09T09:35:16Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/700774659f648f47901135168b00687cf59623fe",
+        "oid": "8845f7359c7f2aa82d4dbbe3b1143347eee3b0f0",
+        "sha": "8845f73",
+        "headline": "Add an explicit apply-update action to the app notification",
+        "date": "2026-12-10T12:46:31Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/8845f7359c7f2aa82d4dbbe3b1143347eee3b0f0",
         "repo": "wattpilot-exporter",
         "repoId": "jetzlstorfer-wattpilot-exporter",
         "pr": null
       },
       {
-        "oid": "dda0438aa8fc86dc0935bb08111cc65b70bd90fe",
-        "sha": "dda0438",
-        "headline": "Implement Listening Crate PWA with real cover art",
-        "date": "2026-12-09T09:28:07Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/dda0438aa8fc86dc0935bb08111cc65b70bd90fe",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 362
-      },
-      {
-        "oid": "9320609f95b566c1304e2756e5146873105d8348",
-        "sha": "9320609",
-        "headline": "Preserve archive results and restore required build check",
-        "date": "2026-12-09T09:25:25Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/9320609f95b566c1304e2756e5146873105d8348",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "fe6735994ba511502d5b59a719f86430995ea94b",
-        "sha": "fe67359",
-        "headline": "Remove retired legacy web UI",
-        "date": "2026-12-09T09:05:22Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/fe6735994ba511502d5b59a719f86430995ea94b",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 363
-      },
-      {
-        "oid": "9221967dc57b43769df0d4ba2dc0ce589be070c6",
-        "sha": "9221967",
-        "headline": "Remove retired legacy web UI",
-        "date": "2026-12-09T09:02:52Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/9221967dc57b43769df0d4ba2dc0ce589be070c6",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "8acc71f15d5d1dd46acaf0f4eb57707d8a63cea1",
-        "sha": "8acc71f",
-        "headline": "Implement Listening Crate PWA with real cover art",
-        "date": "2026-12-09T08:47:25Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/8acc71f15d5d1dd46acaf0f4eb57707d8a63cea1",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "58ab03c3dc4307ab4f679496aa7801b82cfaa702",
-        "sha": "58ab03c",
-        "headline": "Simplify charging dashboard with progressive disclosure",
-        "date": "2026-12-07T23:14:49Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/58ab03c3dc4307ab4f679496aa7801b82cfaa702",
+        "oid": "9db3f21c67cc80beffc1a9894758c986c51a8011",
+        "sha": "9db3f21",
+        "headline": "Fix iPhone header overlap after safe-area changes",
+        "date": "2026-12-10T12:43:21Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/9db3f21c67cc80beffc1a9894758c986c51a8011",
         "repo": "wattpilot-exporter",
         "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 103
+        "pr": null
+      },
+      {
+        "oid": "bdd827e0a6eb0fb64814cf29b46b81f6de70d761",
+        "sha": "bdd827e",
+        "headline": "Connect another device with a private Wattpilot QR code",
+        "date": "2026-12-10T12:26:39Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/bdd827e0a6eb0fb64814cf29b46b81f6de70d761",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 116
+      },
+      {
+        "oid": "341f89cc7d1d7ce7859efa3741d47dad831ee679",
+        "sha": "341f89c",
+        "headline": "Share the Wattpilot connection with a private setup QR code",
+        "date": "2026-12-10T10:56:53Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/341f89cc7d1d7ce7859efa3741d47dad831ee679",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
+      {
+        "oid": "15513f66ae0f1bcd558cd06c4ff26d03238f08a7",
+        "sha": "15513f6",
+        "headline": "Clean up template names, Go types, and environment loading",
+        "date": "2026-12-10T10:42:19Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/15513f66ae0f1bcd558cd06c4ff26d03238f08a7",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 115
+      },
+      {
+        "oid": "5d8da75c0866745571e7edcd14e19088a572b677",
+        "sha": "5d8da75",
+        "headline": "Simplify the weekly highlights layout",
+        "date": "2026-12-10T10:06:33Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/5d8da75c0866745571e7edcd14e19088a572b677",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 368
+      },
+      {
+        "oid": "e34c94f67a9491f0a335148450d58b959fd1bca4",
+        "sha": "e34c94f",
+        "headline": "Refactor tech debt: shared auth, run paths, config, and search errors",
+        "date": "2026-12-10T10:04:14Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/e34c94f67a9491f0a335148450d58b959fd1bca4",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 366
+      },
+      {
+        "oid": "a0d3b02ee19dc76bafded0f91ab6161f0b131e05",
+        "sha": "a0d3b02",
+        "headline": "Refactor tech debt: shared auth, run paths, config, and search errors",
+        "date": "2026-12-10T10:03:45Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/a0d3b02ee19dc76bafded0f91ab6161f0b131e05",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
       }
     ],
     "calendar": {
-      "total": 2440,
+      "total": 2611,
       "days": [
         {
           "date": "2025-12-07",
@@ -2642,15 +2642,15 @@
         },
         {
           "date": "2026-05-04",
-          "count": 23
+          "count": 24
         },
         {
           "date": "2026-05-05",
-          "count": 10
+          "count": 19
         },
         {
           "date": "2026-05-06",
-          "count": 5
+          "count": 7
         },
         {
           "date": "2026-05-07",
@@ -2670,7 +2670,7 @@
         },
         {
           "date": "2026-05-11",
-          "count": 13
+          "count": 22
         },
         {
           "date": "2026-05-12",
@@ -2706,7 +2706,7 @@
         },
         {
           "date": "2026-05-20",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-05-21",
@@ -2750,7 +2750,7 @@
         },
         {
           "date": "2026-05-31",
-          "count": 6
+          "count": 7
         },
         {
           "date": "2026-06-01",
@@ -2842,7 +2842,7 @@
         },
         {
           "date": "2026-06-23",
-          "count": 6
+          "count": 7
         },
         {
           "date": "2026-06-24",
@@ -2854,7 +2854,7 @@
         },
         {
           "date": "2026-06-26",
-          "count": 2
+          "count": 3
         },
         {
           "date": "2026-06-27",
@@ -2906,7 +2906,7 @@
         },
         {
           "date": "2026-07-09",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-07-10",
@@ -2914,7 +2914,7 @@
         },
         {
           "date": "2026-07-11",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2026-07-12",
@@ -2954,7 +2954,7 @@
         },
         {
           "date": "2026-07-21",
-          "count": 16
+          "count": 17
         },
         {
           "date": "2026-07-22",
@@ -2970,7 +2970,7 @@
         },
         {
           "date": "2026-07-25",
-          "count": 2
+          "count": 4
         },
         {
           "date": "2026-07-26",
@@ -2994,7 +2994,7 @@
         },
         {
           "date": "2026-07-31",
-          "count": 4
+          "count": 5
         },
         {
           "date": "2026-08-01",
@@ -3042,7 +3042,7 @@
         },
         {
           "date": "2026-08-12",
-          "count": 21
+          "count": 24
         },
         {
           "date": "2026-08-13",
@@ -3058,11 +3058,11 @@
         },
         {
           "date": "2026-08-16",
-          "count": 4
+          "count": 6
         },
         {
           "date": "2026-08-17",
-          "count": 4
+          "count": 6
         },
         {
           "date": "2026-08-18",
@@ -3126,7 +3126,7 @@
         },
         {
           "date": "2026-09-02",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-09-03",
@@ -3154,7 +3154,7 @@
         },
         {
           "date": "2026-09-09",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-09-10",
@@ -3162,7 +3162,7 @@
         },
         {
           "date": "2026-09-11",
-          "count": 28
+          "count": 32
         },
         {
           "date": "2026-09-12",
@@ -3174,7 +3174,7 @@
         },
         {
           "date": "2026-09-14",
-          "count": 49
+          "count": 50
         },
         {
           "date": "2026-09-15",
@@ -3214,7 +3214,7 @@
         },
         {
           "date": "2026-09-24",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-09-25",
@@ -3238,7 +3238,7 @@
         },
         {
           "date": "2026-09-30",
-          "count": 12
+          "count": 13
         },
         {
           "date": "2026-10-01",
@@ -3322,11 +3322,11 @@
         },
         {
           "date": "2026-10-21",
-          "count": 36
+          "count": 39
         },
         {
           "date": "2026-10-22",
-          "count": 15
+          "count": 20
         },
         {
           "date": "2026-10-23",
@@ -3350,7 +3350,7 @@
         },
         {
           "date": "2026-10-28",
-          "count": 54
+          "count": 60
         },
         {
           "date": "2026-10-29",
@@ -3370,7 +3370,7 @@
         },
         {
           "date": "2026-11-02",
-          "count": 22
+          "count": 25
         },
         {
           "date": "2026-11-03",
@@ -3398,7 +3398,7 @@
         },
         {
           "date": "2026-11-09",
-          "count": 6
+          "count": 9
         },
         {
           "date": "2026-11-10",
@@ -3418,7 +3418,7 @@
         },
         {
           "date": "2026-11-14",
-          "count": 36
+          "count": 38
         },
         {
           "date": "2026-11-15",
@@ -3506,19 +3506,23 @@
         },
         {
           "date": "2026-12-06",
-          "count": 21
+          "count": 34
         },
         {
           "date": "2026-12-07",
-          "count": 49
+          "count": 80
         },
         {
           "date": "2026-12-08",
-          "count": 12
+          "count": 14
         },
         {
           "date": "2026-12-09",
-          "count": 24
+          "count": 34
+        },
+        {
+          "date": "2026-12-10",
+          "count": 46
         }
       ],
       "source": "github.com public profile"
