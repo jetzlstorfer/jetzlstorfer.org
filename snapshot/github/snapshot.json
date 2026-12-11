@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-10T17:43:24.881Z",
+  "lastSuccessAt": "2026-12-11T19:00:19.752Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -100,39 +100,39 @@
           {
             "name": "Go",
             "color": "#00ADD8",
-            "bytes": 36303,
-            "share": 0.48770100890686086
+            "bytes": 142406,
+            "share": 0.506671125943742
           },
           {
             "name": "HTML",
             "color": "#e34c26",
-            "bytes": 32231,
-            "share": 0.4329970310463882
+            "bytes": 97690,
+            "share": 0.34757455650354724
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 28062,
+            "share": 0.09984273932441952
           },
           {
             "name": "Bicep",
             "color": "#519aba",
-            "bytes": 5083,
-            "share": 0.06828593307091903
+            "bytes": 10545,
+            "share": 0.03751841230760473
           },
           {
             "name": "Dockerfile",
             "color": "#384d54",
-            "bytes": 417,
-            "share": 0.005602052742587692
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 403,
-            "share": 0.00541397423324422
+            "bytes": 1797,
+            "share": 0.006393607104482285
           }
         ],
         "createdAt": "2021-01-05T12:03:37Z",
-        "pushedAt": "2026-12-10T17:14:24Z",
-        "commitCount": 133,
-        "lastCommitAt": "2026-12-10T16:51:36Z",
-        "activeAt": "2026-12-10T16:51:36Z",
+        "pushedAt": "2026-12-11T13:11:50Z",
+        "commitCount": 157,
+        "lastCommitAt": "2026-12-11T13:11:50Z",
+        "activeAt": "2026-12-11T13:11:50Z",
         "image": {
           "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
           "width": 1440,
@@ -998,7 +998,7 @@
           }
         ],
         "createdAt": "2026-04-24T19:26:24Z",
-        "pushedAt": "2026-12-10T05:51:45Z",
+        "pushedAt": "2026-12-11T15:43:07Z",
         "commitCount": 69,
         "lastCommitAt": "2026-06-05T13:57:22Z",
         "activeAt": "2026-06-05T13:57:22Z",
@@ -1882,11 +1882,6 @@
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
-        "width": 240,
-        "height": 240
-      },
       "microsoft": {
         "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
@@ -1901,45 +1896,90 @@
         "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
+      },
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
+        "width": 240,
+        "height": 240
       }
     },
     "ledger": [
       {
-        "oid": "b050bf6ce7e81330b64f05621bce0b5de509b6b3",
-        "sha": "b050bf6",
-        "headline": "Add yearly mixtapes and revocable website sharing",
-        "date": "2026-12-10T16:51:36Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/b050bf6ce7e81330b64f05621bce0b5de509b6b3",
+        "oid": "c9eea7eda889cc7a79aefff7bc51a5330353f4c6",
+        "sha": "c9eea7e",
+        "headline": "Keep songs added since a saved tape when it refreshes",
+        "date": "2026-12-11T13:11:50Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/c9eea7eda889cc7a79aefff7bc51a5330353f4c6",
         "repo": "spotify-yearly-discoveries",
         "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 41
+        "pr": 52
       },
       {
-        "oid": "4ee6f5b9fd5b4ccc44131567650c86946d00dbae",
-        "sha": "4ee6f5b",
-        "headline": "Add yearly mixtapes and revocable tape sharing",
-        "date": "2026-12-10T16:05:09Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/4ee6f5b9fd5b4ccc44131567650c86946d00dbae",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "80ff8adc7f8594a949225b3f26361fed1c05a01e",
-        "sha": "80ff8ad",
-        "headline": "Remove outdated Tailwind web UI screenshots",
-        "date": "2026-12-10T15:03:46Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/80ff8adc7f8594a949225b3f26361fed1c05a01e",
+        "oid": "f099773cf73ef715d6a942189bd95bdf026e18b3",
+        "sha": "f099773",
+        "headline": "Keep songs added since a saved tape when it refreshes",
+        "date": "2026-12-11T13:09:52Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/f099773cf73ef715d6a942189bd95bdf026e18b3",
         "repo": "spotify-yearly-discoveries",
         "repoId": "jetzlstorfer-spotify-yearly-discoveries",
         "pr": null
       },
       {
-        "oid": "4fff7470fb1124cd18cee46e67f9bc8c39a2b578",
-        "sha": "4fff747",
-        "headline": "Add web UI screenshots for Tailwind design",
-        "date": "2026-12-10T15:03:33Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/4fff7470fb1124cd18cee46e67f9bc8c39a2b578",
+        "oid": "93d44815eb55be0d0641922a017df6852afa81f2",
+        "sha": "93d4481",
+        "headline": "Include songs outside the library by default again",
+        "date": "2026-12-11T12:36:09Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/93d44815eb55be0d0641922a017df6852afa81f2",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 51
+      },
+      {
+        "oid": "0fe1b0b0f6b3d3d73e7409f4aa7a3881dfd50ea3",
+        "sha": "0fe1b0b",
+        "headline": "Include songs outside the library by default again",
+        "date": "2026-12-11T12:31:35Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/0fe1b0b0f6b3d3d73e7409f4aa7a3881dfd50ea3",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
+      {
+        "oid": "53f8f9256c2114115498fa3071fab821566aaa2f",
+        "sha": "53f8f92",
+        "headline": "Do not serve cached blank tapes; log scan details",
+        "date": "2026-12-11T12:21:45Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/53f8f9256c2114115498fa3071fab821566aaa2f",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 50
+      },
+      {
+        "oid": "232c982e2b67e19899246df8875a230f2c3525eb",
+        "sha": "232c982",
+        "headline": "Never serve an empty tape from the discovery cache and log scan details",
+        "date": "2026-12-11T12:19:59Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/232c982e2b67e19899246df8875a230f2c3525eb",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
+      {
+        "oid": "dca5ec1eaec822f0fb8941d47b7714b5df249068",
+        "sha": "dca5ec1",
+        "headline": "Add Application Insights to the Functions backend",
+        "date": "2026-12-11T12:07:21Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/dca5ec1eaec822f0fb8941d47b7714b5df249068",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 49
+      },
+      {
+        "oid": "cec9546406a3c89a2d5f2cb77b320bed6a166418",
+        "sha": "cec9546",
+        "headline": "Add Application Insights for the Functions app and log scan results",
+        "date": "2026-12-11T12:05:57Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/cec9546406a3c89a2d5f2cb77b320bed6a166418",
         "repo": "spotify-yearly-discoveries",
         "repoId": "jetzlstorfer-spotify-yearly-discoveries",
         "pr": null
@@ -2003,50 +2043,10 @@
         "repo": "wattpilot-exporter",
         "repoId": "jetzlstorfer-wattpilot-exporter",
         "pr": null
-      },
-      {
-        "oid": "15513f66ae0f1bcd558cd06c4ff26d03238f08a7",
-        "sha": "15513f6",
-        "headline": "Clean up template names, Go types, and environment loading",
-        "date": "2026-12-10T10:42:19Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/15513f66ae0f1bcd558cd06c4ff26d03238f08a7",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 115
-      },
-      {
-        "oid": "5d8da75c0866745571e7edcd14e19088a572b677",
-        "sha": "5d8da75",
-        "headline": "Simplify the weekly highlights layout",
-        "date": "2026-12-10T10:06:33Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/5d8da75c0866745571e7edcd14e19088a572b677",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 368
-      },
-      {
-        "oid": "e34c94f67a9491f0a335148450d58b959fd1bca4",
-        "sha": "e34c94f",
-        "headline": "Refactor tech debt: shared auth, run paths, config, and search errors",
-        "date": "2026-12-10T10:04:14Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/e34c94f67a9491f0a335148450d58b959fd1bca4",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 366
-      },
-      {
-        "oid": "a0d3b02ee19dc76bafded0f91ab6161f0b131e05",
-        "sha": "a0d3b02",
-        "headline": "Refactor tech debt: shared auth, run paths, config, and search errors",
-        "date": "2026-12-10T10:03:45Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/a0d3b02ee19dc76bafded0f91ab6161f0b131e05",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
       }
     ],
     "calendar": {
-      "total": 2611,
+      "total": 2647,
       "days": [
         {
           "date": "2025-12-07",
@@ -3522,7 +3522,11 @@
         },
         {
           "date": "2026-12-10",
-          "count": 46
+          "count": 55
+        },
+        {
+          "date": "2026-12-11",
+          "count": 27
         }
       ],
       "source": "github.com public profile"
