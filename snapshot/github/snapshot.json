@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-11T19:00:19.752Z",
+  "lastSuccessAt": "2026-12-12T17:43:53.013Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -101,38 +101,38 @@
             "name": "Go",
             "color": "#00ADD8",
             "bytes": 142406,
-            "share": 0.506671125943742
+            "share": 0.5210363209946106
           },
           {
             "name": "HTML",
             "color": "#e34c26",
-            "bytes": 97690,
-            "share": 0.34757455650354724
+            "bytes": 86235,
+            "share": 0.3155173738534208
           },
           {
             "name": "JavaScript",
             "color": "#f1e05a",
-            "bytes": 28062,
-            "share": 0.09984273932441952
+            "bytes": 31768,
+            "share": 0.11623303684786307
           },
           {
             "name": "Bicep",
             "color": "#519aba",
             "bytes": 10545,
-            "share": 0.03751841230760473
+            "share": 0.038582138427370814
           },
           {
             "name": "Dockerfile",
             "color": "#384d54",
             "bytes": 1797,
-            "share": 0.006393607104482285
+            "share": 0.0065748793507809725
           }
         ],
         "createdAt": "2021-01-05T12:03:37Z",
-        "pushedAt": "2026-12-11T13:11:50Z",
-        "commitCount": 157,
-        "lastCommitAt": "2026-12-11T13:11:50Z",
-        "activeAt": "2026-12-11T13:11:50Z",
+        "pushedAt": "2026-12-12T07:40:08Z",
+        "commitCount": 161,
+        "lastCommitAt": "2026-12-12T07:40:03Z",
+        "activeAt": "2026-12-12T07:40:03Z",
         "image": {
           "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
           "width": 1440,
@@ -1892,18 +1892,58 @@
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "9a9faaad74f7a04cb21181e736d2be9baf36d10e",
+        "sha": "9a9faaa",
+        "headline": "Redesign the FAQ as mixtape liner notes",
+        "date": "2026-12-12T07:40:03Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/9a9faaad74f7a04cb21181e736d2be9baf36d10e",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 54
+      },
+      {
+        "oid": "364540f39ec65dc8eb9dc8d20c585ec2be2bc59c",
+        "sha": "364540f",
+        "headline": "Redesign the FAQ as mixtape liner notes",
+        "date": "2026-12-12T07:37:16Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/364540f39ec65dc8eb9dc8d20c585ec2be2bc59c",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
+      {
+        "oid": "cf2f167aa7249dacfd28fe8702611e1745821c6d",
+        "sha": "cf2f167",
+        "headline": "Replace A/B sides with a complete searchable yearly tracklist",
+        "date": "2026-12-11T20:09:17Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/cf2f167aa7249dacfd28fe8702611e1745821c6d",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 53
+      },
+      {
+        "oid": "687083a6ee591a7c8dfe2a7ad5452186f0894d05",
+        "sha": "687083a",
+        "headline": "Replace tape sides with a complete searchable yearly tracklist",
+        "date": "2026-12-11T20:06:19Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/687083a6ee591a7c8dfe2a7ad5452186f0894d05",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
       {
         "oid": "c9eea7eda889cc7a79aefff7bc51a5330353f4c6",
         "sha": "c9eea7e",
@@ -1940,46 +1980,6 @@
         "headline": "Include songs outside the library by default again",
         "date": "2026-12-11T12:31:35Z",
         "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/0fe1b0b0f6b3d3d73e7409f4aa7a3881dfd50ea3",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "53f8f9256c2114115498fa3071fab821566aaa2f",
-        "sha": "53f8f92",
-        "headline": "Do not serve cached blank tapes; log scan details",
-        "date": "2026-12-11T12:21:45Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/53f8f9256c2114115498fa3071fab821566aaa2f",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 50
-      },
-      {
-        "oid": "232c982e2b67e19899246df8875a230f2c3525eb",
-        "sha": "232c982",
-        "headline": "Never serve an empty tape from the discovery cache and log scan details",
-        "date": "2026-12-11T12:19:59Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/232c982e2b67e19899246df8875a230f2c3525eb",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "dca5ec1eaec822f0fb8941d47b7714b5df249068",
-        "sha": "dca5ec1",
-        "headline": "Add Application Insights to the Functions backend",
-        "date": "2026-12-11T12:07:21Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/dca5ec1eaec822f0fb8941d47b7714b5df249068",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 49
-      },
-      {
-        "oid": "cec9546406a3c89a2d5f2cb77b320bed6a166418",
-        "sha": "cec9546",
-        "headline": "Add Application Insights for the Functions app and log scan results",
-        "date": "2026-12-11T12:05:57Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/cec9546406a3c89a2d5f2cb77b320bed6a166418",
         "repo": "spotify-yearly-discoveries",
         "repoId": "jetzlstorfer-spotify-yearly-discoveries",
         "pr": null
@@ -2046,7 +2046,7 @@
       }
     ],
     "calendar": {
-      "total": 2647,
+      "total": 2659,
       "days": [
         {
           "date": "2025-12-07",
@@ -3526,7 +3526,11 @@
         },
         {
           "date": "2026-12-11",
-          "count": 27
+          "count": 33
+        },
+        {
+          "date": "2026-12-12",
+          "count": 6
         }
       ],
       "source": "github.com public profile"
