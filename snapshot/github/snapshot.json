@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-13T17:00:45.550Z",
+  "lastSuccessAt": "2026-12-14T18:31:51.417Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -1877,13 +1877,8 @@
       }
     ],
     "ownerAvatars": {
-      "technologieplauscherl": {
-        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
-        "width": 240,
-        "height": 240
-      },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
@@ -1892,13 +1887,18 @@
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       },
       "microsoft": {
         "file": "src/assets/fetched/owners/microsoft.webp",
+        "width": 240,
+        "height": 240
+      },
+      "technologieplauscherl": {
+        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
         "width": 240,
         "height": 240
       }
@@ -2046,7 +2046,7 @@
       }
     ],
     "calendar": {
-      "total": 2662,
+      "total": 2658,
       "days": [
         {
           "date": "2025-12-14",
@@ -3507,6 +3507,10 @@
         {
           "date": "2026-12-13",
           "count": 3
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1
         }
       ],
       "source": "github.com public profile"
