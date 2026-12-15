@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-14T18:31:51.417Z",
+  "lastSuccessAt": "2026-12-15T22:38:28.208Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,295 @@
       }
     },
     "projects": [
+      {
+        "key": "wattpilot-exporter",
+        "id": "jetzlstorfer-wattpilot-exporter",
+        "name": "wattpilot-exporter",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "title": "wattpilot-exporter",
+        "subtitle": null,
+        "description": "A public, local-first PWA for Fronius Wattpilot charging history, Austrian reimbursement rates, charts, weather/PV planning and Excel reports. The existing lightweight Go host does upstream fetching, validation, pricing, aggregation and Excel generation. No…",
+        "summary": null,
+        "homepage": "https://wattpilot.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 1,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 244487,
+            "share": 0.4623080704939112
+          },
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 124293,
+            "share": 0.23502949852507374
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 90932,
+            "share": 0.17194614628242946
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 60979,
+            "share": 0.11530708720974207
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 6562,
+            "share": 0.012408289841918161
+          }
+        ],
+        "createdAt": "2024-09-03T13:23:08Z",
+        "pushedAt": "2026-12-15T20:45:03Z",
+        "commitCount": 395,
+        "lastCommitAt": "2026-12-15T20:45:03Z",
+        "activeAt": "2026-12-15T20:45:03Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
+          "width": 1365,
+          "height": 1000,
+          "alt": "Dashboard Screenshot",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/mobile-nav-desktop.png"
+        },
+        "tags": [
+          "live",
+          "home",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 5
+      },
+      {
+        "key": "plattentests-go",
+        "id": "jetzlstorfer-plattentests-go",
+        "name": "plattentests-go",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/plattentests-go",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/plattentests-go",
+        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
+        "title": "plattentests",
+        "subtitle": "Plattentests.de Weekly Highlights",
+        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
+        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
+        "homepage": "https://plattentests.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": "Apache-2.0",
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 189784,
+            "share": 0.6589516299837852
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 59900,
+            "share": 0.20797961174824398
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 16526,
+            "share": 0.05738015131471586
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 16099,
+            "share": 0.05589755875684441
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 3936,
+            "share": 0.01366623959667927
+          }
+        ],
+        "createdAt": "2019-05-30T12:18:07Z",
+        "pushedAt": "2026-12-15T16:20:06Z",
+        "commitCount": 853,
+        "lastCommitAt": "2026-12-15T16:20:06Z",
+        "activeAt": "2026-12-15T16:20:06Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
+          "width": 1537,
+          "height": 1310,
+          "alt": "Project Structure",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
+        },
+        "tags": [
+          "live",
+          "music"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 3
+      },
+      {
+        "key": "CloudNativeLinz/cloudnativelinz.github.io",
+        "id": "cloudnativelinz-cloudnativelinz-github-io",
+        "name": "cloudnativelinz.github.io",
+        "owner": "CloudNativeLinz",
+        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
+        "own": false,
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "title": "cloudnativelinz.at",
+        "subtitle": "Cloud Native Linz Website",
+        "description": "Website and main repo for Cloud Native Linz community",
+        "summary": "Official website for the Cloud Native Linz community.",
+        "homepage": "https://cloudnativelinz.at",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 4,
+        "forks": 18,
+        "license": "MIT",
+        "topics": [],
+        "primaryLanguage": "SCSS",
+        "languages": [
+          {
+            "name": "SCSS",
+            "color": "#c6538c",
+            "bytes": 121773,
+            "share": 0.5470411449980459
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 56225,
+            "share": 0.25257970467603763
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 31921,
+            "share": 0.14339878617988078
+          },
+          {
+            "name": "Ruby",
+            "color": "#701516",
+            "bytes": 6042,
+            "share": 0.02714249134108705
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 3336,
+            "share": 0.014986320939070902
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 2208,
+            "share": 0.009919003787010957
+          }
+        ],
+        "createdAt": "2022-07-10T17:52:48Z",
+        "pushedAt": "2026-12-15T14:45:38Z",
+        "commitCount": 456,
+        "lastCommitAt": "2026-12-15T14:45:18Z",
+        "activeAt": "2026-12-15T14:45:18Z",
+        "image": {
+          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
+          "width": 1212,
+          "height": 1081,
+          "alt": "Cloud Native Linz homepage",
+          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
+        },
+        "tags": [
+          "live",
+          "cloud-native"
+        ],
+        "source": "community",
+        "recent": true,
+        "run": 6
+      },
+      {
+        "key": "CloudNativeLinz/asset-generator",
+        "id": "cloudnativelinz-asset-generator",
+        "name": "asset-generator",
+        "owner": "CloudNativeLinz",
+        "nameWithOwner": "CloudNativeLinz/asset-generator",
+        "own": false,
+        "url": "https://github.com/CloudNativeLinz/asset-generator",
+        "sourceUrl": "https://github.com/CloudNativeLinz/asset-generator",
+        "title": "asset-generator",
+        "subtitle": "Cloud-Native Linz Social Media Asset Generation",
+        "description": "Tool for creating social media assets for our meetups",
+        "summary": "Template-driven event asset generation using Python, Pillow, and YAML. The project produces event and speaker images, social copy, PDF slide decks, and optional animated clips from the event data in _data/events.yml.",
+        "homepage": null,
+        "pinned": false,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 232486,
+            "share": 0.7912719995371206
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 53112,
+            "share": 0.18076803953535073
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 7483,
+            "share": 0.02546858035553226
+          }
+        ],
+        "createdAt": "2026-07-21T18:58:12Z",
+        "pushedAt": "2026-12-15T14:44:47Z",
+        "commitCount": 192,
+        "lastCommitAt": "2026-12-15T14:44:47Z",
+        "activeAt": "2026-12-15T14:44:47Z",
+        "image": null,
+        "tags": [],
+        "source": "community",
+        "recent": true
+      },
       {
         "key": "music-timetraveler",
         "id": "jetzlstorfer-music-timetraveler",
@@ -212,159 +501,6 @@
         "source": "own",
         "recent": true,
         "run": 8
-      },
-      {
-        "key": "wattpilot-exporter",
-        "id": "jetzlstorfer-wattpilot-exporter",
-        "name": "wattpilot-exporter",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "title": "wattpilot-exporter",
-        "subtitle": null,
-        "description": "A public, local-first PWA for Fronius Wattpilot charging history, Austrian reimbursement rates, charts, weather/PV planning and Excel reports. The existing lightweight Go host does upstream fetching, validation, pricing, aggregation and Excel generation. No…",
-        "summary": null,
-        "homepage": "https://wattpilot.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 1,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "JavaScript",
-        "languages": [
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 212705,
-            "share": 0.43455033167648316
-          },
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 124265,
-            "share": 0.25386989946535427
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 85309,
-            "share": 0.17428388728515598
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 59055,
-            "share": 0.12064770380176636
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 6562,
-            "share": 0.013405981413041924
-          }
-        ],
-        "createdAt": "2024-09-03T13:23:08Z",
-        "pushedAt": "2026-12-10T13:18:20Z",
-        "commitCount": 389,
-        "lastCommitAt": "2026-12-10T13:18:19Z",
-        "activeAt": "2026-12-10T13:18:19Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
-          "width": 1365,
-          "height": 1000,
-          "alt": "Dashboard Screenshot",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/mobile-nav-desktop.png"
-        },
-        "tags": [
-          "live",
-          "home",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 5
-      },
-      {
-        "key": "plattentests-go",
-        "id": "jetzlstorfer-plattentests-go",
-        "name": "plattentests-go",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/plattentests-go",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/plattentests-go",
-        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
-        "title": "plattentests",
-        "subtitle": "Plattentests.de Weekly Highlights",
-        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
-        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
-        "homepage": "https://plattentests.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": "Apache-2.0",
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 189784,
-            "share": 0.6590683363546073
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 59900,
-            "share": 0.20801644684294238
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 16526,
-            "share": 0.05739031386521645
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 16099,
-            "share": 0.055907458726619855
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 3936,
-            "share": 0.01366866001291855
-          }
-        ],
-        "createdAt": "2019-05-30T12:18:07Z",
-        "pushedAt": "2026-12-10T10:06:33Z",
-        "commitCount": 848,
-        "lastCommitAt": "2026-12-10T10:06:33Z",
-        "activeAt": "2026-12-10T10:06:33Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
-          "width": 1537,
-          "height": 1310,
-          "alt": "Project Structure",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
-        },
-        "tags": [
-          "live",
-          "music"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 3
       },
       {
         "key": "splitty",
@@ -510,142 +646,6 @@
         ],
         "source": "own",
         "recent": true
-      },
-      {
-        "key": "CloudNativeLinz/asset-generator",
-        "id": "cloudnativelinz-asset-generator",
-        "name": "asset-generator",
-        "owner": "CloudNativeLinz",
-        "nameWithOwner": "CloudNativeLinz/asset-generator",
-        "own": false,
-        "url": "https://github.com/CloudNativeLinz/asset-generator",
-        "sourceUrl": "https://github.com/CloudNativeLinz/asset-generator",
-        "title": "asset-generator",
-        "subtitle": "Cloud-Native Linz Social Media Asset Generation",
-        "description": "Tool for creating social media assets for our meetups",
-        "summary": "Template-driven event asset generation using Python, Pillow, and YAML. The project produces event and speaker images, social copy, PDF slide decks, and optional animated clips from the event data in _data/events.yml.",
-        "homepage": null,
-        "pinned": false,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 210295,
-            "share": 0.7752839641805132
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 53112,
-            "share": 0.1958053301578992
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 7192,
-            "share": 0.026514383463164842
-          }
-        ],
-        "createdAt": "2026-07-21T18:58:12Z",
-        "pushedAt": "2026-12-01T15:19:42Z",
-        "commitCount": 187,
-        "lastCommitAt": "2026-12-01T15:19:30Z",
-        "activeAt": "2026-12-01T15:19:30Z",
-        "image": null,
-        "tags": [],
-        "source": "community",
-        "recent": true
-      },
-      {
-        "key": "CloudNativeLinz/cloudnativelinz.github.io",
-        "id": "cloudnativelinz-cloudnativelinz-github-io",
-        "name": "cloudnativelinz.github.io",
-        "owner": "CloudNativeLinz",
-        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
-        "own": false,
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "title": "cloudnativelinz.at",
-        "subtitle": "Cloud Native Linz Website",
-        "description": "Website and main repo for Cloud Native Linz community",
-        "summary": "Official website for the Cloud Native Linz community.",
-        "homepage": "https://cloudnativelinz.at",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 4,
-        "forks": 18,
-        "license": "MIT",
-        "topics": [],
-        "primaryLanguage": "SCSS",
-        "languages": [
-          {
-            "name": "SCSS",
-            "color": "#c6538c",
-            "bytes": 121773,
-            "share": 0.5580183664491531
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 56150,
-            "share": 0.25730442114524527
-          },
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 29254,
-            "share": 0.13405491604956374
-          },
-          {
-            "name": "Ruby",
-            "color": "#701516",
-            "bytes": 4488,
-            "share": 0.020566023902045604
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 3336,
-            "share": 0.015287044504729086
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 2125,
-            "share": 0.009737700711195835
-          }
-        ],
-        "createdAt": "2022-07-10T17:52:48Z",
-        "pushedAt": "2026-12-02T08:14:11Z",
-        "commitCount": 453,
-        "lastCommitAt": "2026-12-01T06:25:15Z",
-        "activeAt": "2026-12-01T06:25:15Z",
-        "image": {
-          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
-          "width": 1212,
-          "height": 1081,
-          "alt": "Cloud Native Linz homepage",
-          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
-        },
-        "tags": [
-          "live",
-          "cloud-native"
-        ],
-        "source": "community",
-        "recent": true,
-        "run": 6
       },
       {
         "key": "wichteln",
@@ -798,7 +798,7 @@
         "fork": false,
         "template": false,
         "stars": 126,
-        "forks": 22,
+        "forks": 21,
         "license": "Apache-2.0",
         "topics": [
           "ev-charging",
@@ -1877,18 +1877,8 @@
       }
     ],
     "ownerAvatars": {
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
-        "width": 240,
-        "height": 240
-      },
       "CloudNativeLinz": {
         "file": "src/assets/fetched/owners/cloudnativelinz.webp",
-        "width": 240,
-        "height": 240
-      },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       },
@@ -1901,152 +1891,162 @@
         "file": "src/assets/fetched/owners/technologieplauscherl.webp",
         "width": 240,
         "height": 240
+      },
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
+        "width": 240,
+        "height": 240
+      },
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
+        "width": 240,
+        "height": 240
       }
     },
     "ledger": [
       {
-        "oid": "13446305045de99e8e08358a9f92797fa1f2eb63",
-        "sha": "1344630",
-        "headline": "build(deps): bump cryptography from 51.0.0 to 51.0.1 in the pip group",
-        "date": "2026-12-13T06:16:11Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/13446305045de99e8e08358a9f92797fa1f2eb63",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 85
-      },
-      {
-        "oid": "9a9faaad74f7a04cb21181e736d2be9baf36d10e",
-        "sha": "9a9faaa",
-        "headline": "Redesign the FAQ as mixtape liner notes",
-        "date": "2026-12-12T07:40:03Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/9a9faaad74f7a04cb21181e736d2be9baf36d10e",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 54
-      },
-      {
-        "oid": "364540f39ec65dc8eb9dc8d20c585ec2be2bc59c",
-        "sha": "364540f",
-        "headline": "Redesign the FAQ as mixtape liner notes",
-        "date": "2026-12-12T07:37:16Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/364540f39ec65dc8eb9dc8d20c585ec2be2bc59c",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "cf2f167aa7249dacfd28fe8702611e1745821c6d",
-        "sha": "cf2f167",
-        "headline": "Replace A/B sides with a complete searchable yearly tracklist",
-        "date": "2026-12-11T20:09:17Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/cf2f167aa7249dacfd28fe8702611e1745821c6d",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 53
-      },
-      {
-        "oid": "687083a6ee591a7c8dfe2a7ad5452186f0894d05",
-        "sha": "687083a",
-        "headline": "Replace tape sides with a complete searchable yearly tracklist",
-        "date": "2026-12-11T20:06:19Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/687083a6ee591a7c8dfe2a7ad5452186f0894d05",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "c9eea7eda889cc7a79aefff7bc51a5330353f4c6",
-        "sha": "c9eea7e",
-        "headline": "Keep songs added since a saved tape when it refreshes",
-        "date": "2026-12-11T13:11:50Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/c9eea7eda889cc7a79aefff7bc51a5330353f4c6",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 52
-      },
-      {
-        "oid": "f099773cf73ef715d6a942189bd95bdf026e18b3",
-        "sha": "f099773",
-        "headline": "Keep songs added since a saved tape when it refreshes",
-        "date": "2026-12-11T13:09:52Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/f099773cf73ef715d6a942189bd95bdf026e18b3",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "93d44815eb55be0d0641922a017df6852afa81f2",
-        "sha": "93d4481",
-        "headline": "Include songs outside the library by default again",
-        "date": "2026-12-11T12:36:09Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/93d44815eb55be0d0641922a017df6852afa81f2",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 51
-      },
-      {
-        "oid": "0fe1b0b0f6b3d3d73e7409f4aa7a3881dfd50ea3",
-        "sha": "0fe1b0b",
-        "headline": "Include songs outside the library by default again",
-        "date": "2026-12-11T12:31:35Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/0fe1b0b0f6b3d3d73e7409f4aa7a3881dfd50ea3",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "706540e2a3146cded1ac1d55f1863be3245612d5",
-        "sha": "706540e",
-        "headline": "Fix iPhone header overlap after safe-area changes",
-        "date": "2026-12-10T13:18:19Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/706540e2a3146cded1ac1d55f1863be3245612d5",
+        "oid": "b9b3d8bfb2363ee70c71112dfec58bbc1df36c2b",
+        "sha": "b9b3d8b",
+        "headline": "Remember the charger when reopening Live solar split",
+        "date": "2026-12-15T20:45:03Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/b9b3d8bfb2363ee70c71112dfec58bbc1df36c2b",
         "repo": "wattpilot-exporter",
         "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 117
+        "pr": 121
       },
       {
-        "oid": "34d7ecdf223f5b6d97288189afa6b7a330a8d1d0",
-        "sha": "34d7ecd",
-        "headline": "Add an Apply update button to the app notification",
-        "date": "2026-12-10T12:50:16Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/34d7ecdf223f5b6d97288189afa6b7a330a8d1d0",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 118
-      },
-      {
-        "oid": "8845f7359c7f2aa82d4dbbe3b1143347eee3b0f0",
-        "sha": "8845f73",
-        "headline": "Add an explicit apply-update action to the app notification",
-        "date": "2026-12-10T12:46:31Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/8845f7359c7f2aa82d4dbbe3b1143347eee3b0f0",
+        "oid": "c1407a8651511ee7fb697e4d4ab880fb929667bb",
+        "sha": "c1407a8",
+        "headline": "Remember the live charger on this device and reconnect on panel open",
+        "date": "2026-12-15T20:40:10Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/c1407a8651511ee7fb697e4d4ab880fb929667bb",
         "repo": "wattpilot-exporter",
         "repoId": "jetzlstorfer-wattpilot-exporter",
         "pr": null
       },
       {
-        "oid": "9db3f21c67cc80beffc1a9894758c986c51a8011",
-        "sha": "9db3f21",
-        "headline": "Fix iPhone header overlap after safe-area changes",
-        "date": "2026-12-10T12:43:21Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/9db3f21c67cc80beffc1a9894758c986c51a8011",
+        "oid": "e372a6392cfc3922642452ece4fea39222b19e1a",
+        "sha": "e372a63",
+        "headline": "Show the live Wattpilot V2 solar split outside Eco mode",
+        "date": "2026-12-15T20:27:25Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/e372a6392cfc3922642452ece4fea39222b19e1a",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 120
+      },
+      {
+        "oid": "e89104504e132d777631490bba21fa35628dec54",
+        "sha": "e891045",
+        "headline": "Show the Wattpilot V2 live solar split independently of Eco mode",
+        "date": "2026-12-15T19:20:23Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/e89104504e132d777631490bba21fa35628dec54",
         "repo": "wattpilot-exporter",
         "repoId": "jetzlstorfer-wattpilot-exporter",
         "pr": null
       },
       {
-        "oid": "bdd827e0a6eb0fb64814cf29b46b81f6de70d761",
-        "sha": "bdd827e",
-        "headline": "Connect another device with a private Wattpilot QR code",
-        "date": "2026-12-10T12:26:39Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/bdd827e0a6eb0fb64814cf29b46b81f6de70d761",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 116
+        "oid": "657e09b5658b3ed62f8ad5b66a6290ff9b1d72af",
+        "sha": "657e09b",
+        "headline": "fix: require Go 1.27.5 to resolve govulncheck findings",
+        "date": "2026-12-15T16:20:06Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/657e09b5658b3ed62f8ad5b66a6290ff9b1d72af",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 369
+      },
+      {
+        "oid": "dee25fb9a0112db09e2c72023b491ef103ca30b0",
+        "sha": "dee25fb",
+        "headline": "fix: update devcontainer configuration to manage node_modules and dis…",
+        "date": "2026-12-15T16:18:00Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/dee25fb9a0112db09e2c72023b491ef103ca30b0",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "1344568b03fc12228c4ecbda53a10dba5dde4496",
+        "sha": "1344568",
+        "headline": "feat: add Node.js support and update devcontainer configuration",
+        "date": "2026-12-15T16:14:32Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/1344568b03fc12228c4ecbda53a10dba5dde4496",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "dd72b0244861fd8fe266d6243fded4e7e4a1c9d5",
+        "sha": "dd72b02",
+        "headline": "fix: require Go 1.27.5 to resolve govulncheck findings",
+        "date": "2026-12-15T16:03:06Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/dd72b0244861fd8fe266d6243fded4e7e4a1c9d5",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "8ae8b40210994454dba89187daf041f38db98869",
+        "sha": "8ae8b40",
+        "headline": "update go.mod and go.sum",
+        "date": "2026-12-15T15:33:42Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/8ae8b40210994454dba89187daf041f38db98869",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "fcca96b4fc90394e3129d89c8ca1b077a6e7314c",
+        "sha": "fcca96b",
+        "headline": "Sanitize event Markdown and isolate image generator credentials",
+        "date": "2026-12-15T14:45:18Z",
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/fcca96b4fc90394e3129d89c8ca1b077a6e7314c",
+        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
+        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
+        "pr": 245
+      },
+      {
+        "oid": "3e6135a6ca0d0c91b11ea43e3b9c7d9dbb894e5d",
+        "sha": "3e6135a",
+        "headline": "Harden the web studio, align Python versions, remove dead code",
+        "date": "2026-12-15T14:44:47Z",
+        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/3e6135a6ca0d0c91b11ea43e3b9c7d9dbb894e5d",
+        "repo": "CloudNativeLinz/asset-generator",
+        "repoId": "cloudnativelinz-asset-generator",
+        "pr": 43
+      },
+      {
+        "oid": "b1c179be40ed4828513dce38dc9418549090083a",
+        "sha": "b1c179b",
+        "headline": "Fix editable installs on mounted dev-container workspaces",
+        "date": "2026-12-15T14:35:56Z",
+        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/b1c179be40ed4828513dce38dc9418549090083a",
+        "repo": "CloudNativeLinz/asset-generator",
+        "repoId": "cloudnativelinz-asset-generator",
+        "pr": null
+      },
+      {
+        "oid": "bba1b701fae57edcf0df5ba9494a7edbffe7bf90",
+        "sha": "bba1b70",
+        "headline": "Remove dead code",
+        "date": "2026-12-15T14:08:13Z",
+        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/bba1b701fae57edcf0df5ba9494a7edbffe7bf90",
+        "repo": "CloudNativeLinz/asset-generator",
+        "repoId": "cloudnativelinz-asset-generator",
+        "pr": null
+      },
+      {
+        "oid": "0b86caa80af34b7c3eb89180b9a244ee85036752",
+        "sha": "0b86caa",
+        "headline": "Align supported Python versions across lint, CI, Docker and docs",
+        "date": "2026-12-15T14:08:05Z",
+        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/0b86caa80af34b7c3eb89180b9a244ee85036752",
+        "repo": "CloudNativeLinz/asset-generator",
+        "repoId": "cloudnativelinz-asset-generator",
+        "pr": null
       }
     ],
     "calendar": {
-      "total": 2658,
+      "total": 2682,
       "days": [
         {
           "date": "2025-12-14",
@@ -3511,6 +3511,10 @@
         {
           "date": "2026-12-14",
           "count": 1
+        },
+        {
+          "date": "2026-12-15",
+          "count": 24
         }
       ],
       "source": "github.com public profile"
