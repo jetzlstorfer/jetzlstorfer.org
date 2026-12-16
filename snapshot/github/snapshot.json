@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-15T22:38:28.208Z",
+  "lastSuccessAt": "2026-12-16T13:57:35.366Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,69 @@
       }
     },
     "projects": [
+      {
+        "key": "splitty",
+        "id": "jetzlstorfer-splitty",
+        "name": "splitty",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/splitty",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/splitty",
+        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
+        "title": "splitty",
+        "subtitle": null,
+        "description": "Split expenses with your spouse 💸",
+        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
+        "homepage": "https://splitty.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 1026645,
+            "share": 0.9207339001945241
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 55510,
+            "share": 0.049783458546818066
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 30047,
+            "share": 0.02694728119178963
+          }
+        ],
+        "createdAt": "2026-10-16T05:31:57Z",
+        "pushedAt": "2026-12-16T11:11:34Z",
+        "commitCount": 323,
+        "lastCommitAt": "2026-12-16T11:11:33Z",
+        "activeAt": "2026-12-16T11:11:33Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
+          "width": 786,
+          "height": 1702,
+          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 1
+      },
       {
         "key": "wattpilot-exporter",
         "id": "jetzlstorfer-wattpilot-exporter",
@@ -503,69 +566,6 @@
         "run": 8
       },
       {
-        "key": "splitty",
-        "id": "jetzlstorfer-splitty",
-        "name": "splitty",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/splitty",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/splitty",
-        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
-        "title": "splitty",
-        "subtitle": null,
-        "description": "Split expenses with your spouse 💸",
-        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
-        "homepage": "https://splitty.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 992749,
-            "share": 0.9216895042879146
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 51474,
-            "share": 0.04778956769910231
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 30047,
-            "share": 0.027896280464990618
-          }
-        ],
-        "createdAt": "2026-10-16T05:31:57Z",
-        "pushedAt": "2026-12-09T10:23:04Z",
-        "commitCount": 319,
-        "lastCommitAt": "2026-12-09T10:23:04Z",
-        "activeAt": "2026-12-09T10:23:04Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
-          "width": 786,
-          "height": 1702,
-          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 1
-      },
-      {
         "key": "podcaster",
         "id": "jetzlstorfer-podcaster",
         "name": "podcaster",
@@ -882,7 +882,7 @@
           }
         ],
         "createdAt": "2013-08-12T13:15:54Z",
-        "pushedAt": "2026-12-09T16:05:04Z",
+        "pushedAt": "2026-12-16T06:41:07Z",
         "commitCount": 14,
         "lastCommitAt": "2026-09-15T12:55:25Z",
         "activeAt": "2026-09-15T12:55:25Z",
@@ -1877,8 +1877,8 @@
       }
     ],
     "ownerAvatars": {
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       },
@@ -1897,13 +1897,53 @@
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "98783983d1a419f025323bde36929af714c2d18c",
+        "sha": "9878398",
+        "headline": "Let the sort prompt on Expenses be hidden for 30 days",
+        "date": "2026-12-16T11:11:33Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/98783983d1a419f025323bde36929af714c2d18c",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 135
+      },
+      {
+        "oid": "7acb3e641a93b2a78d1b1102fdf54c226045c34a",
+        "sha": "7acb3e6",
+        "headline": "Let the sort prompt on Expenses be hidden for 30 days",
+        "date": "2026-12-16T11:02:10Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/7acb3e641a93b2a78d1b1102fdf54c226045c34a",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "ff5749f46838dcd3f4bf031126944fce83c14fdf",
+        "sha": "ff5749f",
+        "headline": "Add a fast triage screen for uncategorized expenses",
+        "date": "2026-12-16T10:25:41Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/ff5749f46838dcd3f4bf031126944fce83c14fdf",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 134
+      },
+      {
+        "oid": "c69a82f528a48419543367d325c5259d852b2e78",
+        "sha": "c69a82f",
+        "headline": "Add a fast triage screen for uncategorized expenses",
+        "date": "2026-12-16T10:14:21Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/c69a82f528a48419543367d325c5259d852b2e78",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
       {
         "oid": "b9b3d8bfb2363ee70c71112dfec58bbc1df36c2b",
         "sha": "b9b3d8b",
@@ -2003,50 +2043,10 @@
         "repo": "CloudNativeLinz/cloudnativelinz.github.io",
         "repoId": "cloudnativelinz-cloudnativelinz-github-io",
         "pr": 245
-      },
-      {
-        "oid": "3e6135a6ca0d0c91b11ea43e3b9c7d9dbb894e5d",
-        "sha": "3e6135a",
-        "headline": "Harden the web studio, align Python versions, remove dead code",
-        "date": "2026-12-15T14:44:47Z",
-        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/3e6135a6ca0d0c91b11ea43e3b9c7d9dbb894e5d",
-        "repo": "CloudNativeLinz/asset-generator",
-        "repoId": "cloudnativelinz-asset-generator",
-        "pr": 43
-      },
-      {
-        "oid": "b1c179be40ed4828513dce38dc9418549090083a",
-        "sha": "b1c179b",
-        "headline": "Fix editable installs on mounted dev-container workspaces",
-        "date": "2026-12-15T14:35:56Z",
-        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/b1c179be40ed4828513dce38dc9418549090083a",
-        "repo": "CloudNativeLinz/asset-generator",
-        "repoId": "cloudnativelinz-asset-generator",
-        "pr": null
-      },
-      {
-        "oid": "bba1b701fae57edcf0df5ba9494a7edbffe7bf90",
-        "sha": "bba1b70",
-        "headline": "Remove dead code",
-        "date": "2026-12-15T14:08:13Z",
-        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/bba1b701fae57edcf0df5ba9494a7edbffe7bf90",
-        "repo": "CloudNativeLinz/asset-generator",
-        "repoId": "cloudnativelinz-asset-generator",
-        "pr": null
-      },
-      {
-        "oid": "0b86caa80af34b7c3eb89180b9a244ee85036752",
-        "sha": "0b86caa",
-        "headline": "Align supported Python versions across lint, CI, Docker and docs",
-        "date": "2026-12-15T14:08:05Z",
-        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/0b86caa80af34b7c3eb89180b9a244ee85036752",
-        "repo": "CloudNativeLinz/asset-generator",
-        "repoId": "cloudnativelinz-asset-generator",
-        "pr": null
       }
     ],
     "calendar": {
-      "total": 2682,
+      "total": 2688,
       "days": [
         {
           "date": "2025-12-14",
@@ -3515,6 +3515,10 @@
         {
           "date": "2026-12-15",
           "count": 24
+        },
+        {
+          "date": "2026-12-16",
+          "count": 6
         }
       ],
       "source": "github.com public profile"
