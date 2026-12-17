@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-16T13:57:35.366Z",
+  "lastSuccessAt": "2026-12-17T09:15:58.938Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,164 @@
       }
     },
     "projects": [
+      {
+        "key": "CloudNativeLinz/cloudnativelinz.github.io",
+        "id": "cloudnativelinz-cloudnativelinz-github-io",
+        "name": "cloudnativelinz.github.io",
+        "owner": "CloudNativeLinz",
+        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
+        "own": false,
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "title": "cloudnativelinz.at",
+        "subtitle": "Cloud Native Linz Website",
+        "description": "Website and main repo for Cloud Native Linz community",
+        "summary": "Official website for the Cloud Native Linz community.",
+        "homepage": "https://cloudnativelinz.at",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 4,
+        "forks": 18,
+        "license": "MIT",
+        "topics": [],
+        "primaryLanguage": "SCSS",
+        "languages": [
+          {
+            "name": "SCSS",
+            "color": "#c6538c",
+            "bytes": 121773,
+            "share": 0.5470411449980459
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 56225,
+            "share": 0.25257970467603763
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 31921,
+            "share": 0.14339878617988078
+          },
+          {
+            "name": "Ruby",
+            "color": "#701516",
+            "bytes": 6042,
+            "share": 0.02714249134108705
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 3336,
+            "share": 0.014986320939070902
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 2208,
+            "share": 0.009919003787010957
+          }
+        ],
+        "createdAt": "2022-07-10T17:52:48Z",
+        "pushedAt": "2026-12-17T09:06:23Z",
+        "commitCount": 459,
+        "lastCommitAt": "2026-12-17T05:36:18Z",
+        "activeAt": "2026-12-17T05:36:18Z",
+        "image": {
+          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
+          "width": 1212,
+          "height": 1081,
+          "alt": "Cloud Native Linz homepage",
+          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
+        },
+        "tags": [
+          "live",
+          "cloud-native"
+        ],
+        "source": "community",
+        "recent": true,
+        "run": 6
+      },
+      {
+        "key": "spotify-yearly-discoveries",
+        "id": "jetzlstorfer-spotify-yearly-discoveries",
+        "name": "spotify-yearly-discoveries",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/spotify-yearly-discoveries",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
+        "sourceUrl": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
+        "title": "Spotify Yearly Discoveries",
+        "subtitle": null,
+        "description": "I wanted to know which songs I've discovered in a given year and added to my playlists that are actually from that year. Therefore I made this small program.",
+        "summary": null,
+        "homepage": null,
+        "pinned": true,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 142406,
+            "share": 0.5210363209946106
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 86235,
+            "share": 0.3155173738534208
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 31768,
+            "share": 0.11623303684786307
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 10545,
+            "share": 0.038582138427370814
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "bytes": 1797,
+            "share": 0.0065748793507809725
+          }
+        ],
+        "createdAt": "2021-01-05T12:03:37Z",
+        "pushedAt": "2026-12-17T05:36:03Z",
+        "commitCount": 165,
+        "lastCommitAt": "2026-12-17T05:35:13Z",
+        "activeAt": "2026-12-17T05:35:13Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Web UI — initial state",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/spotify-yearly-discoveries/main/webui-screenshot-tailwind.png"
+        },
+        "tags": [
+          "music",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 8
+      },
       {
         "key": "splitty",
         "id": "jetzlstorfer-splitty",
@@ -289,88 +447,6 @@
         "run": 3
       },
       {
-        "key": "CloudNativeLinz/cloudnativelinz.github.io",
-        "id": "cloudnativelinz-cloudnativelinz-github-io",
-        "name": "cloudnativelinz.github.io",
-        "owner": "CloudNativeLinz",
-        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
-        "own": false,
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "title": "cloudnativelinz.at",
-        "subtitle": "Cloud Native Linz Website",
-        "description": "Website and main repo for Cloud Native Linz community",
-        "summary": "Official website for the Cloud Native Linz community.",
-        "homepage": "https://cloudnativelinz.at",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 4,
-        "forks": 18,
-        "license": "MIT",
-        "topics": [],
-        "primaryLanguage": "SCSS",
-        "languages": [
-          {
-            "name": "SCSS",
-            "color": "#c6538c",
-            "bytes": 121773,
-            "share": 0.5470411449980459
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 56225,
-            "share": 0.25257970467603763
-          },
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 31921,
-            "share": 0.14339878617988078
-          },
-          {
-            "name": "Ruby",
-            "color": "#701516",
-            "bytes": 6042,
-            "share": 0.02714249134108705
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 3336,
-            "share": 0.014986320939070902
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 2208,
-            "share": 0.009919003787010957
-          }
-        ],
-        "createdAt": "2022-07-10T17:52:48Z",
-        "pushedAt": "2026-12-15T14:45:38Z",
-        "commitCount": 456,
-        "lastCommitAt": "2026-12-15T14:45:18Z",
-        "activeAt": "2026-12-15T14:45:18Z",
-        "image": {
-          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
-          "width": 1212,
-          "height": 1081,
-          "alt": "Cloud Native Linz homepage",
-          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
-        },
-        "tags": [
-          "live",
-          "cloud-native"
-        ],
-        "source": "community",
-        "recent": true,
-        "run": 6
-      },
-      {
         "key": "CloudNativeLinz/asset-generator",
         "id": "cloudnativelinz-asset-generator",
         "name": "asset-generator",
@@ -488,82 +564,6 @@
         "source": "own",
         "recent": true,
         "run": 4
-      },
-      {
-        "key": "spotify-yearly-discoveries",
-        "id": "jetzlstorfer-spotify-yearly-discoveries",
-        "name": "spotify-yearly-discoveries",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/spotify-yearly-discoveries",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
-        "sourceUrl": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
-        "title": "Spotify Yearly Discoveries",
-        "subtitle": null,
-        "description": "I wanted to know which songs I've discovered in a given year and added to my playlists that are actually from that year. Therefore I made this small program.",
-        "summary": null,
-        "homepage": null,
-        "pinned": true,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 142406,
-            "share": 0.5210363209946106
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 86235,
-            "share": 0.3155173738534208
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 31768,
-            "share": 0.11623303684786307
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 10545,
-            "share": 0.038582138427370814
-          },
-          {
-            "name": "Dockerfile",
-            "color": "#384d54",
-            "bytes": 1797,
-            "share": 0.0065748793507809725
-          }
-        ],
-        "createdAt": "2021-01-05T12:03:37Z",
-        "pushedAt": "2026-12-12T07:40:08Z",
-        "commitCount": 161,
-        "lastCommitAt": "2026-12-12T07:40:03Z",
-        "activeAt": "2026-12-12T07:40:03Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
-          "width": 1440,
-          "height": 1800,
-          "alt": "Web UI — initial state",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/spotify-yearly-discoveries/main/webui-screenshot-tailwind.png"
-        },
-        "tags": [
-          "music",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 8
       },
       {
         "key": "podcaster",
@@ -710,7 +710,7 @@
           }
         ],
         "createdAt": "2026-11-04T13:40:19Z",
-        "pushedAt": "2026-11-18T08:45:02Z",
+        "pushedAt": "2026-12-17T02:54:03Z",
         "commitCount": 34,
         "lastCommitAt": "2026-11-18T08:44:53Z",
         "activeAt": "2026-11-18T08:44:53Z",
@@ -1877,6 +1877,11 @@
       }
     ],
     "ownerAvatars": {
+      "technologieplauscherl": {
+        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
+        "width": 240,
+        "height": 240
+      },
       "dasMulli": {
         "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
@@ -1887,8 +1892,8 @@
         "width": 240,
         "height": 240
       },
-      "technologieplauscherl": {
-        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
@@ -1896,14 +1901,39 @@
         "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
-      },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
-        "width": 240,
-        "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "621e43cdccb1f7a4b5aa155485124bdaf00d7ebc",
+        "sha": "621e43c",
+        "headline": "Add save-the-date events for February and March 2027 meetups",
+        "date": "2026-12-17T05:36:18Z",
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/621e43cdccb1f7a4b5aa155485124bdaf00d7ebc",
+        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
+        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
+        "pr": 244
+      },
+      {
+        "oid": "cc0bef07afa1f6596c6e5a4d0cb8a2162b32663c",
+        "sha": "cc0bef0",
+        "headline": "Bump actions/setup-node from 6 to 7 in the github-actions group",
+        "date": "2026-12-17T05:35:13Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/cc0bef07afa1f6596c6e5a4d0cb8a2162b32663c",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 56
+      },
+      {
+        "oid": "69d8dd74b5c87f8b07cc9cc65462847b170c4eef",
+        "sha": "69d8dd7",
+        "headline": "Bump github.com/Azure/azure-sdk-for-go/sdk/azcore from 1.23.3 to 1.24.1 in the gomod group",
+        "date": "2026-12-17T05:35:03Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/69d8dd74b5c87f8b07cc9cc65462847b170c4eef",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 55
+      },
       {
         "oid": "98783983d1a419f025323bde36929af714c2d18c",
         "sha": "9878398",
@@ -2013,40 +2043,10 @@
         "repo": "plattentests-go",
         "repoId": "jetzlstorfer-plattentests-go",
         "pr": null
-      },
-      {
-        "oid": "dd72b0244861fd8fe266d6243fded4e7e4a1c9d5",
-        "sha": "dd72b02",
-        "headline": "fix: require Go 1.27.5 to resolve govulncheck findings",
-        "date": "2026-12-15T16:03:06Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/dd72b0244861fd8fe266d6243fded4e7e4a1c9d5",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "8ae8b40210994454dba89187daf041f38db98869",
-        "sha": "8ae8b40",
-        "headline": "update go.mod and go.sum",
-        "date": "2026-12-15T15:33:42Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/8ae8b40210994454dba89187daf041f38db98869",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "fcca96b4fc90394e3129d89c8ca1b077a6e7314c",
-        "sha": "fcca96b",
-        "headline": "Sanitize event Markdown and isolate image generator credentials",
-        "date": "2026-12-15T14:45:18Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/fcca96b4fc90394e3129d89c8ca1b077a6e7314c",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": 245
       }
     ],
     "calendar": {
-      "total": 2688,
+      "total": 2693,
       "days": [
         {
           "date": "2025-12-14",
@@ -3514,11 +3514,15 @@
         },
         {
           "date": "2026-12-15",
-          "count": 24
+          "count": 26
         },
         {
           "date": "2026-12-16",
           "count": 6
+        },
+        {
+          "date": "2026-12-17",
+          "count": 3
         }
       ],
       "source": "github.com public profile"
