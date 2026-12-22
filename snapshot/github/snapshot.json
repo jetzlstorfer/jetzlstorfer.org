@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-21T10:04:56.603Z",
+  "lastSuccessAt": "2026-12-22T09:50:09.655Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,222 @@
       }
     },
     "projects": [
+      {
+        "key": "plattentests-go",
+        "id": "jetzlstorfer-plattentests-go",
+        "name": "plattentests-go",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/plattentests-go",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/plattentests-go",
+        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
+        "title": "plattentests",
+        "subtitle": "Plattentests.de Weekly Highlights",
+        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
+        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
+        "homepage": "https://plattentests.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": "Apache-2.0",
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 192102,
+            "share": 0.6603667214388351
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 60468,
+            "share": 0.20786381668053158
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 16526,
+            "share": 0.05680950973179971
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 16099,
+            "share": 0.05534166145299792
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 3943,
+            "share": 0.013554392888326654
+          }
+        ],
+        "createdAt": "2019-05-30T12:18:07Z",
+        "pushedAt": "2026-12-22T08:38:07Z",
+        "commitCount": 862,
+        "lastCommitAt": "2026-12-22T08:38:06Z",
+        "activeAt": "2026-12-22T08:38:06Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
+          "width": 1537,
+          "height": 1310,
+          "alt": "Project Structure",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
+        },
+        "tags": [
+          "live",
+          "music"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 3
+      },
+      {
+        "key": "splitty",
+        "id": "jetzlstorfer-splitty",
+        "name": "splitty",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/splitty",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/splitty",
+        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
+        "title": "splitty",
+        "subtitle": null,
+        "description": "Split expenses with your spouse 💸",
+        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
+        "homepage": "https://splitty.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 1029225,
+            "share": 0.9205799906620465
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 56058,
+            "share": 0.05014051652120091
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 30047,
+            "share": 0.026875238144645257
+          }
+        ],
+        "createdAt": "2026-10-16T05:31:57Z",
+        "pushedAt": "2026-12-22T08:28:30Z",
+        "commitCount": 342,
+        "lastCommitAt": "2026-12-22T08:28:29Z",
+        "activeAt": "2026-12-22T08:28:29Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
+          "width": 786,
+          "height": 1702,
+          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 1
+      },
+      {
+        "key": "wattpilot-exporter",
+        "id": "jetzlstorfer-wattpilot-exporter",
+        "name": "wattpilot-exporter",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "title": "wattpilot-exporter",
+        "subtitle": null,
+        "description": "A public, local-first PWA for Fronius Wattpilot charging history, Austrian reimbursement rates, charts, weather/PV planning and Excel reports. The existing lightweight Go host does upstream fetching, validation, pricing, aggregation and Excel generation. No…",
+        "summary": null,
+        "homepage": "https://wattpilot.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 1,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 244487,
+            "share": 0.4623080704939112
+          },
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 124293,
+            "share": 0.23502949852507374
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 90932,
+            "share": 0.17194614628242946
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 60979,
+            "share": 0.11530708720974207
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 6562,
+            "share": 0.012408289841918161
+          }
+        ],
+        "createdAt": "2024-09-03T13:23:08Z",
+        "pushedAt": "2026-12-22T05:37:07Z",
+        "commitCount": 397,
+        "lastCommitAt": "2026-12-22T05:37:07Z",
+        "activeAt": "2026-12-22T05:37:07Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
+          "width": 1365,
+          "height": 1000,
+          "alt": "Dashboard Screenshot",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/mobile-nav-desktop.png"
+        },
+        "tags": [
+          "live",
+          "home",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 5
+      },
       {
         "key": "music-timetraveler",
         "id": "jetzlstorfer-music-timetraveler",
@@ -276,7 +492,7 @@
           }
         ],
         "createdAt": "2022-07-10T17:52:48Z",
-        "pushedAt": "2026-12-17T09:26:02Z",
+        "pushedAt": "2026-12-21T16:25:22Z",
         "commitCount": 459,
         "lastCommitAt": "2026-12-17T05:36:18Z",
         "activeAt": "2026-12-17T05:36:18Z",
@@ -294,222 +510,6 @@
         "source": "community",
         "recent": true,
         "run": 6
-      },
-      {
-        "key": "splitty",
-        "id": "jetzlstorfer-splitty",
-        "name": "splitty",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/splitty",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/splitty",
-        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
-        "title": "splitty",
-        "subtitle": null,
-        "description": "Split expenses with your spouse 💸",
-        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
-        "homepage": "https://splitty.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 1026645,
-            "share": 0.9207339001945241
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 55510,
-            "share": 0.049783458546818066
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 30047,
-            "share": 0.02694728119178963
-          }
-        ],
-        "createdAt": "2026-10-16T05:31:57Z",
-        "pushedAt": "2026-12-16T11:11:34Z",
-        "commitCount": 323,
-        "lastCommitAt": "2026-12-16T11:11:33Z",
-        "activeAt": "2026-12-16T11:11:33Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
-          "width": 786,
-          "height": 1702,
-          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 1
-      },
-      {
-        "key": "wattpilot-exporter",
-        "id": "jetzlstorfer-wattpilot-exporter",
-        "name": "wattpilot-exporter",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "title": "wattpilot-exporter",
-        "subtitle": null,
-        "description": "A public, local-first PWA for Fronius Wattpilot charging history, Austrian reimbursement rates, charts, weather/PV planning and Excel reports. The existing lightweight Go host does upstream fetching, validation, pricing, aggregation and Excel generation. No…",
-        "summary": null,
-        "homepage": "https://wattpilot.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 1,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "JavaScript",
-        "languages": [
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 244487,
-            "share": 0.4623080704939112
-          },
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 124293,
-            "share": 0.23502949852507374
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 90932,
-            "share": 0.17194614628242946
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 60979,
-            "share": 0.11530708720974207
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 6562,
-            "share": 0.012408289841918161
-          }
-        ],
-        "createdAt": "2024-09-03T13:23:08Z",
-        "pushedAt": "2026-12-15T20:45:03Z",
-        "commitCount": 395,
-        "lastCommitAt": "2026-12-15T20:45:03Z",
-        "activeAt": "2026-12-15T20:45:03Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
-          "width": 1365,
-          "height": 1000,
-          "alt": "Dashboard Screenshot",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/mobile-nav-desktop.png"
-        },
-        "tags": [
-          "live",
-          "home",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 5
-      },
-      {
-        "key": "plattentests-go",
-        "id": "jetzlstorfer-plattentests-go",
-        "name": "plattentests-go",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/plattentests-go",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/plattentests-go",
-        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
-        "title": "plattentests",
-        "subtitle": "Plattentests.de Weekly Highlights",
-        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
-        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
-        "homepage": "https://plattentests.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": "Apache-2.0",
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 189784,
-            "share": 0.6589516299837852
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 59900,
-            "share": 0.20797961174824398
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 16526,
-            "share": 0.05738015131471586
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 16099,
-            "share": 0.05589755875684441
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 3936,
-            "share": 0.01366623959667927
-          }
-        ],
-        "createdAt": "2019-05-30T12:18:07Z",
-        "pushedAt": "2026-12-15T16:20:06Z",
-        "commitCount": 853,
-        "lastCommitAt": "2026-12-15T16:20:06Z",
-        "activeAt": "2026-12-15T16:20:06Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
-          "width": 1537,
-          "height": 1310,
-          "alt": "Project Structure",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
-        },
-        "tags": [
-          "live",
-          "music"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 3
       },
       {
         "key": "CloudNativeLinz/asset-generator",
@@ -556,7 +556,7 @@
           }
         ],
         "createdAt": "2026-07-21T18:58:12Z",
-        "pushedAt": "2026-12-15T14:44:47Z",
+        "pushedAt": "2026-12-21T16:27:34Z",
         "commitCount": 192,
         "lastCommitAt": "2026-12-15T14:44:47Z",
         "activeAt": "2026-12-15T14:44:47Z",
@@ -710,7 +710,7 @@
           }
         ],
         "createdAt": "2026-11-04T13:40:19Z",
-        "pushedAt": "2026-12-17T02:54:03Z",
+        "pushedAt": "2026-12-22T06:15:50Z",
         "commitCount": 34,
         "lastCommitAt": "2026-11-18T08:44:53Z",
         "activeAt": "2026-11-18T08:44:53Z",
@@ -1887,13 +1887,13 @@
         "width": 240,
         "height": 240
       },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
       },
@@ -1904,6 +1904,126 @@
       }
     },
     "ledger": [
+      {
+        "oid": "423410b80eb3f97d8cd4fa13a5261db51ea7e048",
+        "sha": "423410b",
+        "headline": "Move refresh action into sync status",
+        "date": "2026-12-22T08:38:06Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/423410b80eb3f97d8cd4fa13a5261db51ea7e048",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 372
+      },
+      {
+        "oid": "d442431a1903ec4dc899bc983eec0c051b06b65e",
+        "sha": "d442431",
+        "headline": "Move refresh action into sync status",
+        "date": "2026-12-22T08:33:26Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/d442431a1903ec4dc899bc983eec0c051b06b65e",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "fb3897e539d423a614871523a495662b045a3864",
+        "sha": "fb3897e",
+        "headline": "Bump the npm-security group across 2 directories with 2 updates",
+        "date": "2026-12-22T08:28:29Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/fb3897e539d423a614871523a495662b045a3864",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 141
+      },
+      {
+        "oid": "e0f48912ed2da80e71d2090c9de1d55d549a7dc8",
+        "sha": "e0f4891",
+        "headline": "Let Splitty scroll through the iPhone notch like Wattpilot",
+        "date": "2026-12-22T08:23:35Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/e0f48912ed2da80e71d2090c9de1d55d549a7dc8",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 142
+      },
+      {
+        "oid": "43a499f55ddad078092cfe8f3d09a2fb112248f5",
+        "sha": "43a499f",
+        "headline": "Let the iOS Home Screen header scroll through the notch",
+        "date": "2026-12-22T08:12:23Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/43a499f55ddad078092cfe8f3d09a2fb112248f5",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "a9af26bedf2b97497e82076e3cff2b27fff3cb14",
+        "sha": "a9af26b",
+        "headline": "Bump the npm group across 3 directories with 11 updates",
+        "date": "2026-12-22T08:09:37Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/a9af26bedf2b97497e82076e3cff2b27fff3cb14",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 140
+      },
+      {
+        "oid": "280b652991b5601dd2644a7926994e6d23785222",
+        "sha": "280b652",
+        "headline": "Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group",
+        "date": "2026-12-22T08:09:25Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/280b652991b5601dd2644a7926994e6d23785222",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 139
+      },
+      {
+        "oid": "62cb60faecd5a2a0deb5cd0b487e7be32eb7ccc0",
+        "sha": "62cb60f",
+        "headline": "Explain when Spotify authorization must be renewed",
+        "date": "2026-12-22T07:54:18Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/62cb60faecd5a2a0deb5cd0b487e7be32eb7ccc0",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 371
+      },
+      {
+        "oid": "31a3f2416cfdca43de1f3740eca2f7f48b1dff87",
+        "sha": "31a3f24",
+        "headline": "Fix Spotify authorization error lint",
+        "date": "2026-12-22T07:50:39Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/31a3f2416cfdca43de1f3740eca2f7f48b1dff87",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "feef2de8e0558c024a51ab90d38eb2a89d39be13",
+        "sha": "feef2de",
+        "headline": "Add visible content refresh button",
+        "date": "2026-12-22T07:47:03Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/feef2de8e0558c024a51ab90d38eb2a89d39be13",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 370
+      },
+      {
+        "oid": "e1c741c160cdd3ad6f088a3d5dd09f779f272013",
+        "sha": "e1c741c",
+        "headline": "Report revoked Spotify authorization",
+        "date": "2026-12-22T07:43:41Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/e1c741c160cdd3ad6f088a3d5dd09f779f272013",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": null
+      },
+      {
+        "oid": "366ee007e64c3b345fe3c01d073a88a654c6b29e",
+        "sha": "366ee00",
+        "headline": "build(deps-dev): bump playwright from 1.66.0 to 1.66.1 in the npm-all group",
+        "date": "2026-12-22T05:37:07Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/366ee007e64c3b345fe3c01d073a88a654c6b29e",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 122
+      },
       {
         "oid": "91c91ccf74798e8845e23363f424264c5120b06e",
         "sha": "91c91cc",
@@ -1923,130 +2043,10 @@
         "repo": "spotify-yearly-discoveries",
         "repoId": "jetzlstorfer-spotify-yearly-discoveries",
         "pr": 57
-      },
-      {
-        "oid": "621e43cdccb1f7a4b5aa155485124bdaf00d7ebc",
-        "sha": "621e43c",
-        "headline": "Add save-the-date events for February and March 2027 meetups",
-        "date": "2026-12-17T05:36:18Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/621e43cdccb1f7a4b5aa155485124bdaf00d7ebc",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": 244
-      },
-      {
-        "oid": "cc0bef07afa1f6596c6e5a4d0cb8a2162b32663c",
-        "sha": "cc0bef0",
-        "headline": "Bump actions/setup-node from 6 to 7 in the github-actions group",
-        "date": "2026-12-17T05:35:13Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/cc0bef07afa1f6596c6e5a4d0cb8a2162b32663c",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 56
-      },
-      {
-        "oid": "69d8dd74b5c87f8b07cc9cc65462847b170c4eef",
-        "sha": "69d8dd7",
-        "headline": "Bump github.com/Azure/azure-sdk-for-go/sdk/azcore from 1.23.3 to 1.24.1 in the gomod group",
-        "date": "2026-12-17T05:35:03Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/69d8dd74b5c87f8b07cc9cc65462847b170c4eef",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 55
-      },
-      {
-        "oid": "98783983d1a419f025323bde36929af714c2d18c",
-        "sha": "9878398",
-        "headline": "Let the sort prompt on Expenses be hidden for 30 days",
-        "date": "2026-12-16T11:11:33Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/98783983d1a419f025323bde36929af714c2d18c",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 135
-      },
-      {
-        "oid": "7acb3e641a93b2a78d1b1102fdf54c226045c34a",
-        "sha": "7acb3e6",
-        "headline": "Let the sort prompt on Expenses be hidden for 30 days",
-        "date": "2026-12-16T11:02:10Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/7acb3e641a93b2a78d1b1102fdf54c226045c34a",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "ff5749f46838dcd3f4bf031126944fce83c14fdf",
-        "sha": "ff5749f",
-        "headline": "Add a fast triage screen for uncategorized expenses",
-        "date": "2026-12-16T10:25:41Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/ff5749f46838dcd3f4bf031126944fce83c14fdf",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 134
-      },
-      {
-        "oid": "c69a82f528a48419543367d325c5259d852b2e78",
-        "sha": "c69a82f",
-        "headline": "Add a fast triage screen for uncategorized expenses",
-        "date": "2026-12-16T10:14:21Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/c69a82f528a48419543367d325c5259d852b2e78",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "b9b3d8bfb2363ee70c71112dfec58bbc1df36c2b",
-        "sha": "b9b3d8b",
-        "headline": "Remember the charger when reopening Live solar split",
-        "date": "2026-12-15T20:45:03Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/b9b3d8bfb2363ee70c71112dfec58bbc1df36c2b",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 121
-      },
-      {
-        "oid": "c1407a8651511ee7fb697e4d4ab880fb929667bb",
-        "sha": "c1407a8",
-        "headline": "Remember the live charger on this device and reconnect on panel open",
-        "date": "2026-12-15T20:40:10Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/c1407a8651511ee7fb697e4d4ab880fb929667bb",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": null
-      },
-      {
-        "oid": "e372a6392cfc3922642452ece4fea39222b19e1a",
-        "sha": "e372a63",
-        "headline": "Show the live Wattpilot V2 solar split outside Eco mode",
-        "date": "2026-12-15T20:27:25Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/e372a6392cfc3922642452ece4fea39222b19e1a",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 120
-      },
-      {
-        "oid": "e89104504e132d777631490bba21fa35628dec54",
-        "sha": "e891045",
-        "headline": "Show the Wattpilot V2 live solar split independently of Eco mode",
-        "date": "2026-12-15T19:20:23Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/e89104504e132d777631490bba21fa35628dec54",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": null
-      },
-      {
-        "oid": "657e09b5658b3ed62f8ad5b66a6290ff9b1d72af",
-        "sha": "657e09b",
-        "headline": "fix: require Go 1.27.5 to resolve govulncheck findings",
-        "date": "2026-12-15T16:20:06Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/657e09b5658b3ed62f8ad5b66a6290ff9b1d72af",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 369
       }
     ],
     "calendar": {
-      "total": 2714,
+      "total": 2749,
       "days": [
         {
           "date": "2025-12-21",
@@ -3510,7 +3510,11 @@
         },
         {
           "date": "2026-12-21",
-          "count": 3
+          "count": 10
+        },
+        {
+          "date": "2026-12-22",
+          "count": 28
         }
       ],
       "source": "github.com public profile"
