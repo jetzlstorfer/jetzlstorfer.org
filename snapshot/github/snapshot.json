@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-22T09:50:09.655Z",
+  "lastSuccessAt": "2026-12-23T09:33:39.005Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -12,7 +12,7 @@
       "url": "https://github.com/jetzlstorfer",
       "createdAt": "2014-05-23T07:40:23Z",
       "followers": 78,
-      "publicRepos": 64,
+      "publicRepos": 63,
       "avatar": {
         "file": "src/assets/fetched/avatar.webp",
         "width": 460,
@@ -72,6 +72,223 @@
       }
     },
     "projects": [
+      {
+        "key": "wichteln",
+        "id": "jetzlstorfer-wichteln",
+        "name": "wichteln",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/wichteln",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/wichteln",
+        "sourceUrl": "https://github.com/jetzlstorfer/wichteln",
+        "title": "wichteln",
+        "subtitle": "🎄 Wichteln mit dem Christkind",
+        "description": "A little secret santa website 🧑‍🎄",
+        "summary": "Eine warme, familienfreundliche Wichtel-App (Secret Santa auf Österreichisch) – gemacht fürs Handy, ohne Passwörter, ohne Werbung, ohne Tracking. Das Christkind lost aus. Jede Person sieht nur die eigene Zuteilung; der Organisator-Link gewährt keinen Zugriff…",
+        "homepage": "https://wichteln.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 0,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 315925,
+            "share": 0.8782598542743323
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 13306,
+            "share": 0.0369901895100871
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 11851,
+            "share": 0.0329453431447499
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 11109,
+            "share": 0.030882610496584816
+          },
+          {
+            "name": "PowerShell",
+            "color": "#012456",
+            "bytes": 4513,
+            "share": 0.012545973640389528
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 2163,
+            "share": 0.006013060266820862
+          }
+        ],
+        "createdAt": "2026-11-04T13:40:19Z",
+        "pushedAt": "2026-12-23T08:46:33Z",
+        "commitCount": 44,
+        "lastCommitAt": "2026-12-23T08:46:24Z",
+        "activeAt": "2026-12-23T08:46:24Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-wichteln.webp",
+          "width": 1281,
+          "height": 807,
+          "alt": "Startseite von Wichteln mit dem Christkind",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/wichteln/main/docs/screenshot.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 2
+      },
+      {
+        "key": "CloudNativeLinz/cloudnativelinz.github.io",
+        "id": "cloudnativelinz-cloudnativelinz-github-io",
+        "name": "cloudnativelinz.github.io",
+        "owner": "CloudNativeLinz",
+        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
+        "own": false,
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "title": "cloudnativelinz.at",
+        "subtitle": "Cloud Native Linz Website",
+        "description": "Website and main repo for Cloud Native Linz community",
+        "summary": "Official website for the Cloud Native Linz community.",
+        "homepage": "https://cloudnativelinz.at",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 4,
+        "forks": 18,
+        "license": "MIT",
+        "topics": [],
+        "primaryLanguage": "SCSS",
+        "languages": [
+          {
+            "name": "SCSS",
+            "color": "#c6538c",
+            "bytes": 121773,
+            "share": 0.5470411449980459
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 56225,
+            "share": 0.25257970467603763
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 31921,
+            "share": 0.14339878617988078
+          },
+          {
+            "name": "Ruby",
+            "color": "#701516",
+            "bytes": 6042,
+            "share": 0.02714249134108705
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 3336,
+            "share": 0.014986320939070902
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 2208,
+            "share": 0.009919003787010957
+          }
+        ],
+        "createdAt": "2022-07-10T17:52:48Z",
+        "pushedAt": "2026-12-23T06:27:59Z",
+        "commitCount": 461,
+        "lastCommitAt": "2026-12-23T06:27:26Z",
+        "activeAt": "2026-12-23T06:27:26Z",
+        "image": {
+          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
+          "width": 1212,
+          "height": 1081,
+          "alt": "Cloud Native Linz homepage",
+          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
+        },
+        "tags": [
+          "live",
+          "cloud-native"
+        ],
+        "source": "community",
+        "recent": true,
+        "run": 6
+      },
+      {
+        "key": "CloudNativeLinz/asset-generator",
+        "id": "cloudnativelinz-asset-generator",
+        "name": "asset-generator",
+        "owner": "CloudNativeLinz",
+        "nameWithOwner": "CloudNativeLinz/asset-generator",
+        "own": false,
+        "url": "https://github.com/CloudNativeLinz/asset-generator",
+        "sourceUrl": "https://github.com/CloudNativeLinz/asset-generator",
+        "title": "asset-generator",
+        "subtitle": "Cloud-Native Linz Social Media Asset Generation",
+        "description": "Tool for creating social media assets for our meetups",
+        "summary": "Template-driven event asset generation using Python, Pillow, and YAML. The project produces event and speaker images, social copy, PDF slide decks, and optional animated clips from the event data in _data/events.yml.",
+        "homepage": null,
+        "pinned": false,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 234293,
+            "share": 0.7923763206666576
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 53112,
+            "share": 0.1796241933956521
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 7483,
+            "share": 0.02530742278919387
+          }
+        ],
+        "createdAt": "2026-07-21T18:58:12Z",
+        "pushedAt": "2026-12-22T14:06:26Z",
+        "commitCount": 196,
+        "lastCommitAt": "2026-12-22T14:06:26Z",
+        "activeAt": "2026-12-22T14:06:26Z",
+        "image": null,
+        "tags": [],
+        "source": "community",
+        "recent": true
+      },
       {
         "key": "plattentests-go",
         "id": "jetzlstorfer-plattentests-go",
@@ -430,142 +647,6 @@
         "run": 8
       },
       {
-        "key": "CloudNativeLinz/cloudnativelinz.github.io",
-        "id": "cloudnativelinz-cloudnativelinz-github-io",
-        "name": "cloudnativelinz.github.io",
-        "owner": "CloudNativeLinz",
-        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
-        "own": false,
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "title": "cloudnativelinz.at",
-        "subtitle": "Cloud Native Linz Website",
-        "description": "Website and main repo for Cloud Native Linz community",
-        "summary": "Official website for the Cloud Native Linz community.",
-        "homepage": "https://cloudnativelinz.at",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 4,
-        "forks": 18,
-        "license": "MIT",
-        "topics": [],
-        "primaryLanguage": "SCSS",
-        "languages": [
-          {
-            "name": "SCSS",
-            "color": "#c6538c",
-            "bytes": 121773,
-            "share": 0.5470411449980459
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 56225,
-            "share": 0.25257970467603763
-          },
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 31921,
-            "share": 0.14339878617988078
-          },
-          {
-            "name": "Ruby",
-            "color": "#701516",
-            "bytes": 6042,
-            "share": 0.02714249134108705
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 3336,
-            "share": 0.014986320939070902
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 2208,
-            "share": 0.009919003787010957
-          }
-        ],
-        "createdAt": "2022-07-10T17:52:48Z",
-        "pushedAt": "2026-12-21T16:25:22Z",
-        "commitCount": 459,
-        "lastCommitAt": "2026-12-17T05:36:18Z",
-        "activeAt": "2026-12-17T05:36:18Z",
-        "image": {
-          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
-          "width": 1212,
-          "height": 1081,
-          "alt": "Cloud Native Linz homepage",
-          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
-        },
-        "tags": [
-          "live",
-          "cloud-native"
-        ],
-        "source": "community",
-        "recent": true,
-        "run": 6
-      },
-      {
-        "key": "CloudNativeLinz/asset-generator",
-        "id": "cloudnativelinz-asset-generator",
-        "name": "asset-generator",
-        "owner": "CloudNativeLinz",
-        "nameWithOwner": "CloudNativeLinz/asset-generator",
-        "own": false,
-        "url": "https://github.com/CloudNativeLinz/asset-generator",
-        "sourceUrl": "https://github.com/CloudNativeLinz/asset-generator",
-        "title": "asset-generator",
-        "subtitle": "Cloud-Native Linz Social Media Asset Generation",
-        "description": "Tool for creating social media assets for our meetups",
-        "summary": "Template-driven event asset generation using Python, Pillow, and YAML. The project produces event and speaker images, social copy, PDF slide decks, and optional animated clips from the event data in _data/events.yml.",
-        "homepage": null,
-        "pinned": false,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 232486,
-            "share": 0.7912719995371206
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 53112,
-            "share": 0.18076803953535073
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 7483,
-            "share": 0.02546858035553226
-          }
-        ],
-        "createdAt": "2026-07-21T18:58:12Z",
-        "pushedAt": "2026-12-21T16:27:34Z",
-        "commitCount": 192,
-        "lastCommitAt": "2026-12-15T14:44:47Z",
-        "activeAt": "2026-12-15T14:44:47Z",
-        "image": null,
-        "tags": [],
-        "source": "community",
-        "recent": true
-      },
-      {
         "key": "podcaster",
         "id": "jetzlstorfer-podcaster",
         "name": "podcaster",
@@ -646,87 +727,6 @@
         ],
         "source": "own",
         "recent": true
-      },
-      {
-        "key": "wichteln",
-        "id": "jetzlstorfer-wichteln",
-        "name": "wichteln",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/wichteln",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/wichteln",
-        "sourceUrl": "https://github.com/jetzlstorfer/wichteln",
-        "title": "wichteln",
-        "subtitle": "🎄 Wichteln mit dem Christkind",
-        "description": "A little secret santa website 🧑‍🎄",
-        "summary": "Eine warme, familienfreundliche Wichtel-App (Secret Santa auf Österreichisch) – gemacht fürs Handy, ohne Passwörter, ohne Werbung, ohne Tracking. Das Christkind lost aus. Jede Person sieht nur die eigene Zuteilung; der Organisator-Link gewährt keinen Zugriff…",
-        "homepage": "https://wichteln.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 0,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 315925,
-            "share": 0.8782598542743323
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 13306,
-            "share": 0.0369901895100871
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 11851,
-            "share": 0.0329453431447499
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 11109,
-            "share": 0.030882610496584816
-          },
-          {
-            "name": "PowerShell",
-            "color": "#012456",
-            "bytes": 4513,
-            "share": 0.012545973640389528
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 2163,
-            "share": 0.006013060266820862
-          }
-        ],
-        "createdAt": "2026-11-04T13:40:19Z",
-        "pushedAt": "2026-12-22T06:15:50Z",
-        "commitCount": 34,
-        "lastCommitAt": "2026-11-18T08:44:53Z",
-        "activeAt": "2026-11-18T08:44:53Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-wichteln.webp",
-          "width": 1281,
-          "height": 807,
-          "alt": "Startseite von Wichteln mit dem Christkind",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/wichteln/main/docs/screenshot.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 2
       },
       {
         "key": "microsoft/ignite26-BRK240-build-and-scale-the-next-generation-of-ai-agents-in-microsoft-foundry",
@@ -998,7 +998,7 @@
           }
         ],
         "createdAt": "2026-04-24T19:26:24Z",
-        "pushedAt": "2026-12-11T15:43:07Z",
+        "pushedAt": "2026-12-23T03:00:42Z",
         "commitCount": 69,
         "lastCommitAt": "2026-06-05T13:57:22Z",
         "activeAt": "2026-06-05T13:57:22Z",
@@ -1887,8 +1887,8 @@
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       },
@@ -1897,13 +1897,93 @@
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "8dfce1750dbb835cd86b724e4e78d3a3842459ba",
+        "sha": "8dfce17",
+        "headline": "Bump hono from 4.13.16 to 4.13.28",
+        "date": "2026-12-23T08:46:24Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/8dfce1750dbb835cd86b724e4e78d3a3842459ba",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 18
+      },
+      {
+        "oid": "1997b11bb39f0b548c04323974912cfeb1b9dbf7",
+        "sha": "1997b11",
+        "headline": "Bump semver from 7.8.5 to 7.8.6",
+        "date": "2026-12-23T08:46:15Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/1997b11bb39f0b548c04323974912cfeb1b9dbf7",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 17
+      },
+      {
+        "oid": "4f35d6d2f3ef7fb55a431af257012d2602ac27ff",
+        "sha": "4f35d6d",
+        "headline": "Bump mysql2 from 3.24.6 to 3.27.0",
+        "date": "2026-12-23T08:43:54Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/4f35d6d2f3ef7fb55a431af257012d2602ac27ff",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 16
+      },
+      {
+        "oid": "4b9c150dfb7a714a08240c0aca3f15ead9c888e1",
+        "sha": "4b9c150",
+        "headline": "Bump vite from 8.3.5 to 8.4.5",
+        "date": "2026-12-23T08:43:42Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/4b9c150dfb7a714a08240c0aca3f15ead9c888e1",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 15
+      },
+      {
+        "oid": "be503ca45c5c0735e156c07ace6dd098ae001cac",
+        "sha": "be503ca",
+        "headline": "Bump tedious from 20.3.8 to 20.6.0",
+        "date": "2026-12-23T08:43:29Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/be503ca45c5c0735e156c07ace6dd098ae001cac",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 14
+      },
+      {
+        "oid": "a422e834de47dac55ccd97ed2511b23ab7194697",
+        "sha": "a422e83",
+        "headline": "Add Meetup links for February and March 2027",
+        "date": "2026-12-23T06:27:26Z",
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/a422e834de47dac55ccd97ed2511b23ab7194697",
+        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
+        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
+        "pr": 249
+      },
+      {
+        "oid": "06a842d2542aed35801f0796e623d50b8338af14",
+        "sha": "06a842d",
+        "headline": "Move to Python 3.14 only",
+        "date": "2026-12-22T14:06:26Z",
+        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/06a842d2542aed35801f0796e623d50b8338af14",
+        "repo": "CloudNativeLinz/asset-generator",
+        "repoId": "cloudnativelinz-asset-generator",
+        "pr": 45
+      },
+      {
+        "oid": "31a1014239d499dd9e8909cd4d1d411d7fbfa4fe",
+        "sha": "31a1014",
+        "headline": "Run the event image generator on Python 3.14 (#247)",
+        "date": "2026-12-22T11:48:35Z",
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/31a1014239d499dd9e8909cd4d1d411d7fbfa4fe",
+        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
+        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
+        "pr": null
+      },
       {
         "oid": "423410b80eb3f97d8cd4fa13a5261db51ea7e048",
         "sha": "423410b",
@@ -1963,90 +2043,10 @@
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": 140
-      },
-      {
-        "oid": "280b652991b5601dd2644a7926994e6d23785222",
-        "sha": "280b652",
-        "headline": "Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group",
-        "date": "2026-12-22T08:09:25Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/280b652991b5601dd2644a7926994e6d23785222",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 139
-      },
-      {
-        "oid": "62cb60faecd5a2a0deb5cd0b487e7be32eb7ccc0",
-        "sha": "62cb60f",
-        "headline": "Explain when Spotify authorization must be renewed",
-        "date": "2026-12-22T07:54:18Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/62cb60faecd5a2a0deb5cd0b487e7be32eb7ccc0",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 371
-      },
-      {
-        "oid": "31a3f2416cfdca43de1f3740eca2f7f48b1dff87",
-        "sha": "31a3f24",
-        "headline": "Fix Spotify authorization error lint",
-        "date": "2026-12-22T07:50:39Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/31a3f2416cfdca43de1f3740eca2f7f48b1dff87",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "feef2de8e0558c024a51ab90d38eb2a89d39be13",
-        "sha": "feef2de",
-        "headline": "Add visible content refresh button",
-        "date": "2026-12-22T07:47:03Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/feef2de8e0558c024a51ab90d38eb2a89d39be13",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": 370
-      },
-      {
-        "oid": "e1c741c160cdd3ad6f088a3d5dd09f779f272013",
-        "sha": "e1c741c",
-        "headline": "Report revoked Spotify authorization",
-        "date": "2026-12-22T07:43:41Z",
-        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/e1c741c160cdd3ad6f088a3d5dd09f779f272013",
-        "repo": "plattentests-go",
-        "repoId": "jetzlstorfer-plattentests-go",
-        "pr": null
-      },
-      {
-        "oid": "366ee007e64c3b345fe3c01d073a88a654c6b29e",
-        "sha": "366ee00",
-        "headline": "build(deps-dev): bump playwright from 1.66.0 to 1.66.1 in the npm-all group",
-        "date": "2026-12-22T05:37:07Z",
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/366ee007e64c3b345fe3c01d073a88a654c6b29e",
-        "repo": "wattpilot-exporter",
-        "repoId": "jetzlstorfer-wattpilot-exporter",
-        "pr": 122
-      },
-      {
-        "oid": "91c91ccf74798e8845e23363f424264c5120b06e",
-        "sha": "91c91cc",
-        "headline": "build(deps): bump the pip group with 2 updates",
-        "date": "2026-12-20T11:51:38Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/91c91ccf74798e8845e23363f424264c5120b06e",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 86
-      },
-      {
-        "oid": "fef1744d4d0d3314d4c571025406f0630166a89a",
-        "sha": "fef1744",
-        "headline": "Bump github.com/klauspost/compress from 1.19.2 to 1.20.2",
-        "date": "2026-12-17T16:10:56Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/fef1744d4d0d3314d4c571025406f0630166a89a",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 57
       }
     ],
     "calendar": {
-      "total": 2749,
+      "total": 2782,
       "days": [
         {
           "date": "2025-12-21",
@@ -3262,7 +3262,7 @@
         },
         {
           "date": "2026-10-20",
-          "count": 12
+          "count": 16
         },
         {
           "date": "2026-10-21",
@@ -3294,7 +3294,7 @@
         },
         {
           "date": "2026-10-28",
-          "count": 60
+          "count": 61
         },
         {
           "date": "2026-10-29",
@@ -3510,11 +3510,15 @@
         },
         {
           "date": "2026-12-21",
-          "count": 10
+          "count": 13
         },
         {
           "date": "2026-12-22",
-          "count": 28
+          "count": 43
+        },
+        {
+          "date": "2026-12-23",
+          "count": 10
         }
       ],
       "source": "github.com public profile"
