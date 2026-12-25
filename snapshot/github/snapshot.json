@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-24T09:50:37.328Z",
+  "lastSuccessAt": "2026-12-25T09:53:26.857Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,126 @@
       }
     },
     "projects": [
+      {
+        "key": "mk-maddin/wattpilot-HA",
+        "id": "mk-maddin-wattpilot-ha",
+        "name": "wattpilot-HA",
+        "owner": "mk-maddin",
+        "nameWithOwner": "mk-maddin/wattpilot-HA",
+        "own": false,
+        "url": "https://github.com/mk-maddin/wattpilot-HA",
+        "sourceUrl": "https://github.com/mk-maddin/wattpilot-HA",
+        "title": "wattpilot-HA",
+        "subtitle": "What This Is:",
+        "description": "This is a custom component to allow control of Fronius Wattpilot wallbox/electro vehicle charging devices in Homeassistant.",
+        "summary": "[][latest_release] [][community_forum] [][paypal_me]",
+        "homepage": null,
+        "pinned": false,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 126,
+        "forks": 21,
+        "license": "Apache-2.0",
+        "topics": [
+          "ev-charging",
+          "fronius",
+          "homeassistant",
+          "homeassistant-integration",
+          "integration",
+          "wattpilot"
+        ],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 276032,
+            "share": 1
+          }
+        ],
+        "createdAt": "2022-04-11T11:04:42Z",
+        "pushedAt": "2026-12-24T22:38:44Z",
+        "commitCount": 0,
+        "lastCommitAt": null,
+        "activeAt": "2026-12-24T22:38:44Z",
+        "image": {
+          "file": "src/assets/fetched/projects/mk-maddin-wattpilot-ha.webp",
+          "width": 1112,
+          "height": 867,
+          "alt": "screenshot of Wattpilot Device",
+          "source": "https://raw.githubusercontent.com/mk-maddin/wattpilot-HA/master/doc/device_view1.jpg"
+        },
+        "tags": [
+          "home"
+        ],
+        "source": "community",
+        "recent": true
+      },
+      {
+        "key": "splitty",
+        "id": "jetzlstorfer-splitty",
+        "name": "splitty",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/splitty",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/splitty",
+        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
+        "title": "splitty",
+        "subtitle": null,
+        "description": "Split expenses with your spouse 💸",
+        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
+        "homepage": "https://splitty.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 1029225,
+            "share": 0.9205799906620465
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 56058,
+            "share": 0.05014051652120091
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 30047,
+            "share": 0.026875238144645257
+          }
+        ],
+        "createdAt": "2026-10-16T05:31:57Z",
+        "pushedAt": "2026-12-24T13:28:53Z",
+        "commitCount": 344,
+        "lastCommitAt": "2026-12-24T13:28:52Z",
+        "activeAt": "2026-12-24T13:28:52Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
+          "width": 786,
+          "height": 1702,
+          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 1
+      },
       {
         "key": "wichteln",
         "id": "jetzlstorfer-wichteln",
@@ -364,69 +484,6 @@
         "source": "own",
         "recent": true,
         "run": 3
-      },
-      {
-        "key": "splitty",
-        "id": "jetzlstorfer-splitty",
-        "name": "splitty",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/splitty",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/splitty",
-        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
-        "title": "splitty",
-        "subtitle": null,
-        "description": "Split expenses with your spouse 💸",
-        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
-        "homepage": "https://splitty.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 1029225,
-            "share": 0.9205799906620465
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 56058,
-            "share": 0.05014051652120091
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 30047,
-            "share": 0.026875238144645257
-          }
-        ],
-        "createdAt": "2026-10-16T05:31:57Z",
-        "pushedAt": "2026-12-22T08:28:30Z",
-        "commitCount": 342,
-        "lastCommitAt": "2026-12-22T08:28:29Z",
-        "activeAt": "2026-12-22T08:28:29Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
-          "width": 786,
-          "height": 1702,
-          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 1
       },
       {
         "key": "wattpilot-exporter",
@@ -774,63 +831,6 @@
         },
         "tags": [
           "ai"
-        ],
-        "source": "community",
-        "recent": true
-      },
-      {
-        "key": "mk-maddin/wattpilot-HA",
-        "id": "mk-maddin-wattpilot-ha",
-        "name": "wattpilot-HA",
-        "owner": "mk-maddin",
-        "nameWithOwner": "mk-maddin/wattpilot-HA",
-        "own": false,
-        "url": "https://github.com/mk-maddin/wattpilot-HA",
-        "sourceUrl": "https://github.com/mk-maddin/wattpilot-HA",
-        "title": "wattpilot-HA",
-        "subtitle": "What This Is:",
-        "description": "This is a custom component to allow control of Fronius Wattpilot wallbox/electro vehicle charging devices in Homeassistant.",
-        "summary": "[][latest_release] [][community_forum] [][paypal_me]",
-        "homepage": null,
-        "pinned": false,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 126,
-        "forks": 21,
-        "license": "Apache-2.0",
-        "topics": [
-          "ev-charging",
-          "fronius",
-          "homeassistant",
-          "homeassistant-integration",
-          "integration",
-          "wattpilot"
-        ],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 274870,
-            "share": 1
-          }
-        ],
-        "createdAt": "2022-04-11T11:04:42Z",
-        "pushedAt": "2026-11-13T16:40:24Z",
-        "commitCount": 0,
-        "lastCommitAt": null,
-        "activeAt": "2026-11-13T16:40:24Z",
-        "image": {
-          "file": "src/assets/fetched/projects/mk-maddin-wattpilot-ha.webp",
-          "width": 1112,
-          "height": 867,
-          "alt": "screenshot of Wattpilot Device",
-          "source": "https://raw.githubusercontent.com/mk-maddin/wattpilot-HA/master/doc/device_view1.jpg"
-        },
-        "tags": [
-          "home"
         ],
         "source": "community",
         "recent": true
@@ -1877,13 +1877,8 @@
       }
     ],
     "ownerAvatars": {
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
-        "width": 240,
-        "height": 240
-      },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "technologieplauscherl": {
+        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
         "width": 240,
         "height": 240
       },
@@ -1897,13 +1892,28 @@
         "width": 240,
         "height": 240
       },
-      "technologieplauscherl": {
-        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
+        "width": 240,
+        "height": 240
+      },
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "f6ca49f7be36a51569e650a9d740a48e961cbb8b",
+        "sha": "f6ca49f",
+        "headline": "Bump axios from 1.20.0 to 1.23.0 in /api in the npm-security group across 1 directory",
+        "date": "2026-12-24T13:28:52Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/f6ca49f7be36a51569e650a9d740a48e961cbb8b",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 143
+      },
       {
         "oid": "8dfce1750dbb835cd86b724e4e78d3a3842459ba",
         "sha": "8dfce17",
@@ -2033,20 +2043,10 @@
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": null
-      },
-      {
-        "oid": "a9af26bedf2b97497e82076e3cff2b27fff3cb14",
-        "sha": "a9af26b",
-        "headline": "Bump the npm group across 3 directories with 11 updates",
-        "date": "2026-12-22T08:09:37Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/a9af26bedf2b97497e82076e3cff2b27fff3cb14",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 140
       }
     ],
     "calendar": {
-      "total": 2793,
+      "total": 2795,
       "days": [
         {
           "date": "2025-12-21",
@@ -3522,6 +3522,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 2
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ],
