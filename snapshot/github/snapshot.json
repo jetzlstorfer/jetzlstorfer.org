@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-25T09:53:26.857Z",
+  "lastSuccessAt": "2026-12-26T09:25:55.302Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -107,15 +107,15 @@
           {
             "name": "Python",
             "color": "#3572A5",
-            "bytes": 276032,
+            "bytes": 292048,
             "share": 1
           }
         ],
         "createdAt": "2022-04-11T11:04:42Z",
-        "pushedAt": "2026-12-24T22:38:44Z",
-        "commitCount": 0,
-        "lastCommitAt": null,
-        "activeAt": "2026-12-24T22:38:44Z",
+        "pushedAt": "2026-12-25T13:55:59Z",
+        "commitCount": 1,
+        "lastCommitAt": "2026-12-25T09:40:26Z",
+        "activeAt": "2026-12-25T09:40:26Z",
         "image": {
           "file": "src/assets/fetched/projects/mk-maddin-wattpilot-ha.webp",
           "width": 1112,
@@ -174,7 +174,7 @@
           }
         ],
         "createdAt": "2026-10-16T05:31:57Z",
-        "pushedAt": "2026-12-24T13:28:53Z",
+        "pushedAt": "2026-12-25T23:22:48Z",
         "commitCount": 344,
         "lastCommitAt": "2026-12-24T13:28:52Z",
         "activeAt": "2026-12-24T13:28:52Z",
@@ -1882,18 +1882,13 @@
         "width": 240,
         "height": 240
       },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
-        "width": 240,
-        "height": 240
-      },
       "mk-maddin": {
         "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
@@ -1901,9 +1896,24 @@
         "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
+      },
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
+        "width": 240,
+        "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "a45aaa0c29aa99408bad3ab54c337d07cbbd32f4",
+        "sha": "a45aaa0",
+        "headline": "Remove deprecated connection class from Wattpilot config flow",
+        "date": "2026-12-25T09:40:26Z",
+        "url": "https://github.com/mk-maddin/wattpilot-HA/commit/a45aaa0c29aa99408bad3ab54c337d07cbbd32f4",
+        "repo": "mk-maddin/wattpilot-HA",
+        "repoId": "mk-maddin-wattpilot-ha",
+        "pr": null
+      },
       {
         "oid": "f6ca49f7be36a51569e650a9d740a48e961cbb8b",
         "sha": "f6ca49f",
@@ -2033,20 +2043,10 @@
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": 142
-      },
-      {
-        "oid": "43a499f55ddad078092cfe8f3d09a2fb112248f5",
-        "sha": "43a499f",
-        "headline": "Let the iOS Home Screen header scroll through the notch",
-        "date": "2026-12-22T08:12:23Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/43a499f55ddad078092cfe8f3d09a2fb112248f5",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
       }
     ],
     "calendar": {
-      "total": 2795,
+      "total": 2798,
       "days": [
         {
           "date": "2025-12-21",
@@ -3438,7 +3438,7 @@
         },
         {
           "date": "2026-12-03",
-          "count": 8
+          "count": 9
         },
         {
           "date": "2026-12-04",
@@ -3526,6 +3526,10 @@
         },
         {
           "date": "2026-12-25",
+          "count": 2
+        },
+        {
+          "date": "2026-12-26",
           "count": 0
         }
       ],
