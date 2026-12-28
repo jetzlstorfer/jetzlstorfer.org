@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-27T09:48:36.095Z",
+  "lastSuccessAt": "2026-12-28T10:51:22.127Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -300,7 +300,7 @@
         "archived": false,
         "fork": false,
         "template": false,
-        "stars": 126,
+        "stars": 125,
         "forks": 21,
         "license": "Apache-2.0",
         "topics": [
@@ -316,12 +316,12 @@
           {
             "name": "Python",
             "color": "#3572A5",
-            "bytes": 292048,
+            "bytes": 294025,
             "share": 1
           }
         ],
         "createdAt": "2022-04-11T11:04:42Z",
-        "pushedAt": "2026-12-25T13:55:59Z",
+        "pushedAt": "2026-12-27T12:01:05Z",
         "commitCount": 1,
         "lastCommitAt": "2026-12-25T09:40:26Z",
         "activeAt": "2026-12-25T09:40:26Z",
@@ -1877,11 +1877,6 @@
       }
     ],
     "ownerAvatars": {
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
-        "width": 240,
-        "height": 240
-      },
       "technologieplauscherl": {
         "file": "src/assets/fetched/owners/technologieplauscherl.webp",
         "width": 240,
@@ -1894,6 +1889,11 @@
       },
       "microsoft": {
         "file": "src/assets/fetched/owners/microsoft.webp",
+        "width": 240,
+        "height": 240
+      },
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
@@ -2046,7 +2046,7 @@
       }
     ],
     "calendar": {
-      "total": 2814,
+      "total": 2812,
       "days": [
         {
           "date": "2025-12-28",
@@ -3507,6 +3507,10 @@
         {
           "date": "2026-12-27",
           "count": 6
+        },
+        {
+          "date": "2026-12-28",
+          "count": 0
         }
       ],
       "source": "github.com public profile"
