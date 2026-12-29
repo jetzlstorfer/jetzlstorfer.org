@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-28T10:51:22.127Z",
+  "lastSuccessAt": "2026-12-29T10:25:34.741Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -73,6 +73,87 @@
     },
     "projects": [
       {
+        "key": "wichteln",
+        "id": "jetzlstorfer-wichteln",
+        "name": "wichteln",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/wichteln",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/wichteln",
+        "sourceUrl": "https://github.com/jetzlstorfer/wichteln",
+        "title": "wichteln",
+        "subtitle": "🎄 Wichteln mit dem Christkind",
+        "description": "A little secret santa website 🧑‍🎄",
+        "summary": "Eine warme, familienfreundliche Wichtel-App (Secret Santa auf Österreichisch) – gemacht fürs Handy, ohne Passwörter, ohne Werbung, ohne Tracking. Das Christkind lost aus. Jede Person sieht nur die eigene Zuteilung; der Organisator-Link gewährt keinen Zugriff…",
+        "homepage": "https://wichteln.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 0,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 318220,
+            "share": 0.8900213121815059
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 16722,
+            "share": 0.04676933059612577
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 11109,
+            "share": 0.031070475636428726
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 6990,
+            "share": 0.019550150751520102
+          },
+          {
+            "name": "PowerShell",
+            "color": "#012456",
+            "bytes": 2338,
+            "share": 0.0065390919108804
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 2163,
+            "share": 0.006049638923539053
+          }
+        ],
+        "createdAt": "2026-11-04T13:40:19Z",
+        "pushedAt": "2026-12-29T06:30:18Z",
+        "commitCount": 54,
+        "lastCommitAt": "2026-12-29T06:29:34Z",
+        "activeAt": "2026-12-29T06:29:34Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-wichteln.webp",
+          "width": 1281,
+          "height": 807,
+          "alt": "Startseite von Wichteln mit dem Christkind",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/wichteln/main/docs/screenshot.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 2
+      },
+      {
         "key": "splitty",
         "id": "jetzlstorfer-splitty",
         "name": "splitty",
@@ -134,87 +215,6 @@
         "source": "own",
         "recent": true,
         "run": 1
-      },
-      {
-        "key": "wichteln",
-        "id": "jetzlstorfer-wichteln",
-        "name": "wichteln",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/wichteln",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/wichteln",
-        "sourceUrl": "https://github.com/jetzlstorfer/wichteln",
-        "title": "wichteln",
-        "subtitle": "🎄 Wichteln mit dem Christkind",
-        "description": "A little secret santa website 🧑‍🎄",
-        "summary": "Eine warme, familienfreundliche Wichtel-App (Secret Santa auf Österreichisch) – gemacht fürs Handy, ohne Passwörter, ohne Werbung, ohne Tracking. Das Christkind lost aus. Jede Person sieht nur die eigene Zuteilung; der Organisator-Link gewährt keinen Zugriff…",
-        "homepage": "https://wichteln.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 0,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 315925,
-            "share": 0.8782598542743323
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 13306,
-            "share": 0.0369901895100871
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 11851,
-            "share": 0.0329453431447499
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 11109,
-            "share": 0.030882610496584816
-          },
-          {
-            "name": "PowerShell",
-            "color": "#012456",
-            "bytes": 4513,
-            "share": 0.012545973640389528
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 2163,
-            "share": 0.006013060266820862
-          }
-        ],
-        "createdAt": "2026-11-04T13:40:19Z",
-        "pushedAt": "2026-12-27T06:08:37Z",
-        "commitCount": 46,
-        "lastCommitAt": "2026-12-27T06:08:37Z",
-        "activeAt": "2026-12-27T06:08:37Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-wichteln.webp",
-          "width": 1281,
-          "height": 807,
-          "alt": "Startseite von Wichteln mit dem Christkind",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/wichteln/main/docs/screenshot.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 2
       },
       {
         "key": "music-timetraveler",
@@ -1877,23 +1877,23 @@
       }
     ],
     "ownerAvatars": {
-      "technologieplauscherl": {
-        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
-        "width": 240,
-        "height": 240
-      },
       "mk-maddin": {
         "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+      "technologieplauscherl": {
+        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
+        "width": 240,
+        "height": 240
+      },
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
       },
@@ -1905,6 +1905,56 @@
     },
     "ledger": [
       {
+        "oid": "c6550924c821f91d719c6594354ac96aaa69c4af",
+        "sha": "c655092",
+        "headline": "Document the production Functions architecture and operations",
+        "date": "2026-12-29T06:29:34Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/c6550924c821f91d719c6594354ac96aaa69c4af",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": null
+      },
+      {
+        "oid": "4742a2cd98edbd3ed3fc4c579805fd2693b80f7f",
+        "sha": "4742a2c",
+        "headline": "Bump the npm-dependencies group with 18 updates",
+        "date": "2026-12-29T05:46:43Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/4742a2cd98edbd3ed3fc4c579805fd2693b80f7f",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 21
+      },
+      {
+        "oid": "01d2d36e294a3041259ec37c007a07f1a9e97048",
+        "sha": "01d2d36",
+        "headline": "Bump the github-actions group with 2 updates",
+        "date": "2026-12-29T05:43:08Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/01d2d36e294a3041259ec37c007a07f1a9e97048",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 20
+      },
+      {
+        "oid": "92df177eb65f245b12d79902e45e23a2af05ba0f",
+        "sha": "92df177",
+        "headline": "Preserve static asset caching on Azure Functions",
+        "date": "2026-12-28T22:25:40Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/92df177eb65f245b12d79902e45e23a2af05ba0f",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": null
+      },
+      {
+        "oid": "e921e646c6e08e594a73e020ae2007e79caf51e2",
+        "sha": "e921e64",
+        "headline": "Move Wichteln to Azure Functions Flex Consumption",
+        "date": "2026-12-28T21:49:25Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/e921e646c6e08e594a73e020ae2007e79caf51e2",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": null
+      },
+      {
         "oid": "6732c86f88d71ed8b8c2e561779aab99ec364dca",
         "sha": "6732c86",
         "headline": "Add bank statement CSV import (preview and select)",
@@ -1913,16 +1963,6 @@
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": 144
-      },
-      {
-        "oid": "2d85f3a760c61bf862a408eab28e8ec008f2bd90",
-        "sha": "2d85f3a",
-        "headline": "Bump axios from 1.21.0 to 1.23.0",
-        "date": "2026-12-27T06:08:37Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/2d85f3a760c61bf862a408eab28e8ec008f2bd90",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": 19
       },
       {
         "oid": "0b0bad50129f2be7897976922f573f23be78890a",
@@ -2003,50 +2043,10 @@
         "repo": "mk-maddin/wattpilot-HA",
         "repoId": "mk-maddin-wattpilot-ha",
         "pr": null
-      },
-      {
-        "oid": "8dfce1750dbb835cd86b724e4e78d3a3842459ba",
-        "sha": "8dfce17",
-        "headline": "Bump hono from 4.13.16 to 4.13.28",
-        "date": "2026-12-23T08:46:24Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/8dfce1750dbb835cd86b724e4e78d3a3842459ba",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": 18
-      },
-      {
-        "oid": "1997b11bb39f0b548c04323974912cfeb1b9dbf7",
-        "sha": "1997b11",
-        "headline": "Bump semver from 7.8.5 to 7.8.6",
-        "date": "2026-12-23T08:46:15Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/1997b11bb39f0b548c04323974912cfeb1b9dbf7",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": 17
-      },
-      {
-        "oid": "4f35d6d2f3ef7fb55a431af257012d2602ac27ff",
-        "sha": "4f35d6d",
-        "headline": "Bump mysql2 from 3.24.6 to 3.27.0",
-        "date": "2026-12-23T08:43:54Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/4f35d6d2f3ef7fb55a431af257012d2602ac27ff",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": 16
-      },
-      {
-        "oid": "4b9c150dfb7a714a08240c0aca3f15ead9c888e1",
-        "sha": "4b9c150",
-        "headline": "Bump vite from 8.3.5 to 8.4.5",
-        "date": "2026-12-23T08:43:42Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/4b9c150dfb7a714a08240c0aca3f15ead9c888e1",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": 15
       }
     ],
     "calendar": {
-      "total": 2812,
+      "total": 2818,
       "days": [
         {
           "date": "2025-12-28",
@@ -3510,7 +3510,11 @@
         },
         {
           "date": "2026-12-28",
-          "count": 0
+          "count": 2
+        },
+        {
+          "date": "2026-12-29",
+          "count": 4
         }
       ],
       "source": "github.com public profile"
