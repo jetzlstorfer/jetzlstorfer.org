@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-29T10:25:34.741Z",
+  "lastSuccessAt": "2026-12-30T10:17:32.786Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -52,7 +52,7 @@
       },
       "azure": {
         "label": "Azure",
-        "count": 5
+        "count": 4
       },
       "cloud-native": {
         "label": "Cloud native",
@@ -72,6 +72,152 @@
       }
     },
     "projects": [
+      {
+        "key": "music-timetraveler",
+        "id": "jetzlstorfer-music-timetraveler",
+        "name": "music-timetraveler",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/music-timetraveler",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/music-timetraveler",
+        "sourceUrl": "https://github.com/jetzlstorfer/music-timetraveler",
+        "title": "Music Time Traveler",
+        "subtitle": null,
+        "description": "Find the very first time you listened to any song — powered by your Spotify Extended Streaming History (recommended), your Last.fm scrobbles, or both.",
+        "summary": null,
+        "homepage": "https://musictimetraveler.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 284360,
+            "share": 0.6904053181312731
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 117212,
+            "share": 0.28458217804474184
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 9925,
+            "share": 0.024097175349742882
+          }
+        ],
+        "createdAt": "2026-04-04T18:05:55Z",
+        "pushedAt": "2026-12-30T09:31:14Z",
+        "commitCount": 264,
+        "lastCommitAt": "2026-12-30T09:31:14Z",
+        "activeAt": "2026-12-30T09:31:14Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-music-timetraveler.webp",
+          "width": 1233,
+          "height": 879,
+          "alt": "Music Time Traveler app screenshot",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/music-timetraveler/main/docs/images/music-time-traveler.png"
+        },
+        "tags": [
+          "live",
+          "music",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 4
+      },
+      {
+        "key": "spotify-yearly-discoveries",
+        "id": "jetzlstorfer-spotify-yearly-discoveries",
+        "name": "spotify-yearly-discoveries",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/spotify-yearly-discoveries",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
+        "sourceUrl": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
+        "title": "Spotify Yearly Discoveries",
+        "subtitle": null,
+        "description": "I wanted to know which songs I've discovered in a given year and added to my playlists that are actually from that year. Therefore I made this small program.",
+        "summary": null,
+        "homepage": null,
+        "pinned": true,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 150430,
+            "share": 0.5242175766044863
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 86261,
+            "share": 0.3006018239412324
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 35916,
+            "share": 0.12515986492938064
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 10094,
+            "share": 0.03517551165489387
+          },
+          {
+            "name": "Shell",
+            "color": "#89e051",
+            "bytes": 1901,
+            "share": 0.006624593585887978
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "bytes": 1797,
+            "share": 0.0062621749993901615
+          }
+        ],
+        "createdAt": "2021-01-05T12:03:37Z",
+        "pushedAt": "2026-12-29T19:44:12Z",
+        "commitCount": 171,
+        "lastCommitAt": "2026-12-29T19:43:51Z",
+        "activeAt": "2026-12-29T19:43:51Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Web UI — initial state",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/spotify-yearly-discoveries/main/webui-screenshot-tailwind.png"
+        },
+        "tags": [
+          "music"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 8
+      },
       {
         "key": "wichteln",
         "id": "jetzlstorfer-wichteln",
@@ -215,71 +361,6 @@
         "source": "own",
         "recent": true,
         "run": 1
-      },
-      {
-        "key": "music-timetraveler",
-        "id": "jetzlstorfer-music-timetraveler",
-        "name": "music-timetraveler",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/music-timetraveler",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/music-timetraveler",
-        "sourceUrl": "https://github.com/jetzlstorfer/music-timetraveler",
-        "title": "Music Time Traveler",
-        "subtitle": null,
-        "description": "Find the very first time you listened to any song — powered by your Spotify Extended Streaming History (recommended), your Last.fm scrobbles, or both.",
-        "summary": null,
-        "homepage": "https://musictimetraveler.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 268184,
-            "share": 0.677417073343235
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 112512,
-            "share": 0.28419872086326575
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 14497,
-            "share": 0.03661857274206096
-          }
-        ],
-        "createdAt": "2026-04-04T18:05:55Z",
-        "pushedAt": "2026-12-27T06:08:18Z",
-        "commitCount": 248,
-        "lastCommitAt": "2026-12-27T06:08:18Z",
-        "activeAt": "2026-12-27T06:08:18Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-music-timetraveler.webp",
-          "width": 1233,
-          "height": 879,
-          "alt": "Music Time Traveler app screenshot",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/music-timetraveler/main/docs/images/music-time-traveler.png"
-        },
-        "tags": [
-          "live",
-          "music",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 4
       },
       {
         "key": "mk-maddin/wattpilot-HA",
@@ -626,82 +707,6 @@
         "source": "own",
         "recent": true,
         "run": 5
-      },
-      {
-        "key": "spotify-yearly-discoveries",
-        "id": "jetzlstorfer-spotify-yearly-discoveries",
-        "name": "spotify-yearly-discoveries",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/spotify-yearly-discoveries",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
-        "sourceUrl": "https://github.com/jetzlstorfer/spotify-yearly-discoveries",
-        "title": "Spotify Yearly Discoveries",
-        "subtitle": null,
-        "description": "I wanted to know which songs I've discovered in a given year and added to my playlists that are actually from that year. Therefore I made this small program.",
-        "summary": null,
-        "homepage": null,
-        "pinned": true,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 142406,
-            "share": 0.5210363209946106
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 86235,
-            "share": 0.3155173738534208
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 31768,
-            "share": 0.11623303684786307
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 10545,
-            "share": 0.038582138427370814
-          },
-          {
-            "name": "Dockerfile",
-            "color": "#384d54",
-            "bytes": 1797,
-            "share": 0.0065748793507809725
-          }
-        ],
-        "createdAt": "2021-01-05T12:03:37Z",
-        "pushedAt": "2026-12-17T16:11:07Z",
-        "commitCount": 167,
-        "lastCommitAt": "2026-12-17T16:10:56Z",
-        "activeAt": "2026-12-17T16:10:56Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-spotify-yearly-discoveries.webp",
-          "width": 1440,
-          "height": 1800,
-          "alt": "Web UI — initial state",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/spotify-yearly-discoveries/main/webui-screenshot-tailwind.png"
-        },
-        "tags": [
-          "music",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 8
       },
       {
         "key": "podcaster",
@@ -1882,8 +1887,8 @@
         "width": 240,
         "height": 240
       },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
       },
@@ -1892,8 +1897,8 @@
         "width": 240,
         "height": 240
       },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
@@ -1904,6 +1909,126 @@
       }
     },
     "ledger": [
+      {
+        "oid": "35b53782edc67881c6f53dc98771103f3168bce0",
+        "sha": "35b5378",
+        "headline": "docs: README reflects automatic deploy",
+        "date": "2026-12-30T09:31:14Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/35b53782edc67881c6f53dc98771103f3168bce0",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": 95
+      },
+      {
+        "oid": "2ad9bd2cd338a5bb693f530137b60400dda835d8",
+        "sha": "2ad9bd2",
+        "headline": "docs: README reflects automatic deploy without required reviewers",
+        "date": "2026-12-30T08:44:38Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/2ad9bd2cd338a5bb693f530137b60400dda835d8",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": null
+      },
+      {
+        "oid": "67b7eda6e4d2541f9d3d5ae00410e0654ca8f95d",
+        "sha": "67b7eda",
+        "headline": "ci: save verified ZIP artifact on push (fix auto-deploy)",
+        "date": "2026-12-30T08:01:28Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/67b7eda6e4d2541f9d3d5ae00410e0654ca8f95d",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": 94
+      },
+      {
+        "oid": "70e8f44d4bd08a42d3097c69d3f585be73c84c42",
+        "sha": "70e8f44",
+        "headline": "ci: also save the verified ZIP artifact on push so auto-deploy can do…",
+        "date": "2026-12-30T08:00:51Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/70e8f44d4bd08a42d3097c69d3f585be73c84c42",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": null
+      },
+      {
+        "oid": "2cf61e305740ef676ecb80973f7c4c16fd855f0d",
+        "sha": "2cf61e3",
+        "headline": "ci: deploy Functions automatically on push to main",
+        "date": "2026-12-30T07:34:35Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/2cf61e305740ef676ecb80973f7c4c16fd855f0d",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": 93
+      },
+      {
+        "oid": "ae01d0967771a0b36433dfdaf0f664f24c671f9a",
+        "sha": "ae01d09",
+        "headline": "ci: deploy Functions ZIP automatically on every push to main",
+        "date": "2026-12-30T07:32:47Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/ae01d0967771a0b36433dfdaf0f664f24c671f9a",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": null
+      },
+      {
+        "oid": "1a3129d87df418520a348b320383ee05e3b68049",
+        "sha": "1a3129d",
+        "headline": "build(deps): bump the pip group with 2 updates",
+        "date": "2026-12-30T07:24:07Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/1a3129d87df418520a348b320383ee05e3b68049",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": 92
+      },
+      {
+        "oid": "048b4d45115e56057ca0087e58a459d35c47c290",
+        "sha": "048b4d4",
+        "headline": "fix: keep azure-functions at 1.25.0 (2.4.0 does not exist on PyPI)",
+        "date": "2026-12-30T07:02:12Z",
+        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/048b4d45115e56057ca0087e58a459d35c47c290",
+        "repo": "music-timetraveler",
+        "repoId": "jetzlstorfer-music-timetraveler",
+        "pr": null
+      },
+      {
+        "oid": "678871d16de1ce478b95fbe3df338e1b96e68d4c",
+        "sha": "678871d",
+        "headline": "Remove leftover Static Web Apps and azd hosting artifacts",
+        "date": "2026-12-29T19:43:51Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/678871d16de1ce478b95fbe3df338e1b96e68d4c",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 60
+      },
+      {
+        "oid": "ec25829513d2f82f8dc513ef7acf4d2db9b93767",
+        "sha": "ec25829",
+        "headline": "chore: remove leftover Static Web Apps and azd hosting artifacts",
+        "date": "2026-12-29T19:41:30Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/ec25829513d2f82f8dc513ef7acf4d2db9b93767",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
+      {
+        "oid": "9d8aac7e8c1312e5538932f5d82c39c6f18539ce",
+        "sha": "9d8aac7",
+        "headline": "Serve the embedded site and API from one Go Flex Consumption app",
+        "date": "2026-12-29T19:01:55Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/9d8aac7e8c1312e5538932f5d82c39c6f18539ce",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": 59
+      },
+      {
+        "oid": "9027b9a02659eed0e64f683b003d011d76978506",
+        "sha": "9027b9a",
+        "headline": "Serve the embedded site and API from one Flex Consumption app",
+        "date": "2026-12-29T18:54:54Z",
+        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/9027b9a02659eed0e64f683b003d011d76978506",
+        "repo": "spotify-yearly-discoveries",
+        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
+        "pr": null
+      },
       {
         "oid": "c6550924c821f91d719c6594354ac96aaa69c4af",
         "sha": "c655092",
@@ -1923,130 +2048,10 @@
         "repo": "wichteln",
         "repoId": "jetzlstorfer-wichteln",
         "pr": 21
-      },
-      {
-        "oid": "01d2d36e294a3041259ec37c007a07f1a9e97048",
-        "sha": "01d2d36",
-        "headline": "Bump the github-actions group with 2 updates",
-        "date": "2026-12-29T05:43:08Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/01d2d36e294a3041259ec37c007a07f1a9e97048",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": 20
-      },
-      {
-        "oid": "92df177eb65f245b12d79902e45e23a2af05ba0f",
-        "sha": "92df177",
-        "headline": "Preserve static asset caching on Azure Functions",
-        "date": "2026-12-28T22:25:40Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/92df177eb65f245b12d79902e45e23a2af05ba0f",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": null
-      },
-      {
-        "oid": "e921e646c6e08e594a73e020ae2007e79caf51e2",
-        "sha": "e921e64",
-        "headline": "Move Wichteln to Azure Functions Flex Consumption",
-        "date": "2026-12-28T21:49:25Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/e921e646c6e08e594a73e020ae2007e79caf51e2",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": null
-      },
-      {
-        "oid": "6732c86f88d71ed8b8c2e561779aab99ec364dca",
-        "sha": "6732c86",
-        "headline": "Add bank statement CSV import (preview and select)",
-        "date": "2026-12-27T07:04:54Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/6732c86f88d71ed8b8c2e561779aab99ec364dca",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 144
-      },
-      {
-        "oid": "0b0bad50129f2be7897976922f573f23be78890a",
-        "sha": "0b0bad5",
-        "headline": "build(deps): bump ruff from 0.17.7 to 0.17.8 in the pip group",
-        "date": "2026-12-27T06:08:18Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/0b0bad50129f2be7897976922f573f23be78890a",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 87
-      },
-      {
-        "oid": "a15d505d10443bf62a884c1f8d12cdcf34e1d4d8",
-        "sha": "a15d505",
-        "headline": "Recognize everyday groceries like eggs, milk and rolls",
-        "date": "2026-12-26T11:41:53Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/a15d505d10443bf62a884c1f8d12cdcf34e1d4d8",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 145
-      },
-      {
-        "oid": "204d96db959821daf595f5ea77302466594173ac",
-        "sha": "204d96d",
-        "headline": "Treat everyday food words as lower-priority grocery fallbacks",
-        "date": "2026-12-26T11:22:09Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/204d96db959821daf595f5ea77302466594173ac",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "45b4e04d8227a7ed12bc0e6836c5f64ba149e0a9",
-        "sha": "45b4e04",
-        "headline": "Recognize everyday groceries like eggs, milk and rolls",
-        "date": "2026-12-26T11:09:24Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/45b4e04d8227a7ed12bc0e6836c5f64ba149e0a9",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "c396898ce4cce3cbff9725c415b8cb22ce4170c9",
-        "sha": "c396898",
-        "headline": "Add E2E coverage for bank statement preview, selection, save and re-i…",
-        "date": "2026-12-25T23:22:46Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/c396898ce4cce3cbff9725c415b8cb22ce4170c9",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "1dea7d725e68c82debc01ee41ef2c7b98502d61d",
-        "sha": "1dea7d7",
-        "headline": "Address Copilot review round 2: bank fees, strict amount grouping, pa…",
-        "date": "2026-12-25T23:17:13Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/1dea7d725e68c82debc01ee41ef2c7b98502d61d",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "ff9428acd9cde16cc47429511bd57b736477e8df",
-        "sha": "ff9428a",
-        "headline": "Address Copilot review: stale reads, settlement duplicates, English t…",
-        "date": "2026-12-25T22:48:51Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/ff9428acd9cde16cc47429511bd57b736477e8df",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "a45aaa0c29aa99408bad3ab54c337d07cbbd32f4",
-        "sha": "a45aaa0",
-        "headline": "Remove deprecated connection class from Wattpilot config flow",
-        "date": "2026-12-25T09:40:26Z",
-        "url": "https://github.com/mk-maddin/wattpilot-HA/commit/a45aaa0c29aa99408bad3ab54c337d07cbbd32f4",
-        "repo": "mk-maddin/wattpilot-HA",
-        "repoId": "mk-maddin-wattpilot-ha",
-        "pr": null
       }
     ],
     "calendar": {
-      "total": 2818,
+      "total": 2846,
       "days": [
         {
           "date": "2025-12-28",
@@ -3514,7 +3519,11 @@
         },
         {
           "date": "2026-12-29",
-          "count": 4
+          "count": 21
+        },
+        {
+          "date": "2026-12-30",
+          "count": 11
         }
       ],
       "source": "github.com public profile"
