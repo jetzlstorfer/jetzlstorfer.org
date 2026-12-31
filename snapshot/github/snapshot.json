@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-31T05:51:09.223Z",
+  "lastSuccessAt": "2026-12-31T10:11:08.025Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,69 @@
       }
     },
     "projects": [
+      {
+        "key": "splitty",
+        "id": "jetzlstorfer-splitty",
+        "name": "splitty",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/splitty",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/splitty",
+        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
+        "title": "splitty",
+        "subtitle": null,
+        "description": "Split expenses with your spouse 💸",
+        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
+        "homepage": "https://splitty.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 1058035,
+            "share": 0.9209265363427543
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 58111,
+            "share": 0.05058052139429584
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 30047,
+            "share": 0.026153274360007694
+          }
+        ],
+        "createdAt": "2026-10-16T05:31:57Z",
+        "pushedAt": "2026-12-31T08:20:45Z",
+        "commitCount": 359,
+        "lastCommitAt": "2026-12-31T08:20:45Z",
+        "activeAt": "2026-12-31T08:20:45Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
+          "width": 786,
+          "height": 1702,
+          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 1
+      },
       {
         "key": "spotify-yearly-discoveries",
         "id": "jetzlstorfer-spotify-yearly-discoveries",
@@ -298,69 +361,6 @@
         "source": "own",
         "recent": true,
         "run": 2
-      },
-      {
-        "key": "splitty",
-        "id": "jetzlstorfer-splitty",
-        "name": "splitty",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/splitty",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/splitty",
-        "sourceUrl": "https://github.com/jetzlstorfer/splitty",
-        "title": "splitty",
-        "subtitle": null,
-        "description": "Split expenses with your spouse 💸",
-        "summary": "A private, offline-first expense ledger for two people. Record shared expenses in EUR, see who owes whom, and keep both devices in sync when you sign in.",
-        "homepage": "https://splitty.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 1052503,
-            "share": 0.9218291139517673
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 56517,
-            "share": 0.04950011167019194
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 30047,
-            "share": 0.02631650397852429
-          }
-        ],
-        "createdAt": "2026-10-16T05:31:57Z",
-        "pushedAt": "2026-12-27T07:04:55Z",
-        "commitCount": 354,
-        "lastCommitAt": "2026-12-27T07:04:54Z",
-        "activeAt": "2026-12-27T07:04:54Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
-          "width": 786,
-          "height": 1702,
-          "alt": "Splitty expense ledger with a shared balance and recent expenses in the light theme",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/splitty/main/docs/screenshots/expenses.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 1
       },
       {
         "key": "mk-maddin/wattpilot-HA",
@@ -1882,6 +1882,16 @@
       }
     ],
     "ownerAvatars": {
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+        "width": 240,
+        "height": 240
+      },
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
+        "width": 240,
+        "height": 240
+      },
       "technologieplauscherl": {
         "file": "src/assets/fetched/owners/technologieplauscherl.webp",
         "width": 240,
@@ -1892,23 +1902,63 @@
         "width": 240,
         "height": 240
       },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
-        "width": 240,
-        "height": 240
-      },
       "dasMulli": {
         "file": "src/assets/fetched/owners/dasmulli.webp",
-        "width": 240,
-        "height": 240
-      },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "5386957f45eb1abac708ca5e3253fa3aa00ca2c3",
+        "sha": "5386957",
+        "headline": "Search: speed-dial FAB for the two imports",
+        "date": "2026-12-31T08:20:45Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/5386957f45eb1abac708ca5e3253fa3aa00ca2c3",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 148
+      },
+      {
+        "oid": "deb2750261bd663318e1ef272f17293c0628022b",
+        "sha": "deb2750",
+        "headline": "Speed dial: close when focus leaves the dial",
+        "date": "2026-12-31T07:38:45Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/deb2750261bd663318e1ef272f17293c0628022b",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "acacdb8ba8b15bd253aaeef7f23cd17f79a912cc",
+        "sha": "acacdb8",
+        "headline": "Speed dial: focus first action on open and return focus to the toggle…",
+        "date": "2026-12-31T07:20:40Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/acacdb8ba8b15bd253aaeef7f23cd17f79a912cc",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "05aa992f326a93f548added67e59e66a36c35dce",
+        "sha": "05aa992",
+        "headline": "Open the import speed dial in the remaining e2e tests",
+        "date": "2026-12-31T06:57:00Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/05aa992f326a93f548added67e59e66a36c35dce",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
+      {
+        "oid": "43336d4224b000835149ed1535b8ec5270a51d42",
+        "sha": "43336d4",
+        "headline": "Search: replace import pills with a speed-dial FAB",
+        "date": "2026-12-31T06:35:55Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/43336d4224b000835149ed1535b8ec5270a51d42",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": null
+      },
       {
         "oid": "4eacfc6442b18b837c43625826a0851bcf243379",
         "sha": "4eacfc6",
@@ -1998,60 +2048,10 @@
         "repo": "music-timetraveler",
         "repoId": "jetzlstorfer-music-timetraveler",
         "pr": null
-      },
-      {
-        "oid": "678871d16de1ce478b95fbe3df338e1b96e68d4c",
-        "sha": "678871d",
-        "headline": "Remove leftover Static Web Apps and azd hosting artifacts",
-        "date": "2026-12-29T19:43:51Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/678871d16de1ce478b95fbe3df338e1b96e68d4c",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 60
-      },
-      {
-        "oid": "ec25829513d2f82f8dc513ef7acf4d2db9b93767",
-        "sha": "ec25829",
-        "headline": "chore: remove leftover Static Web Apps and azd hosting artifacts",
-        "date": "2026-12-29T19:41:30Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/ec25829513d2f82f8dc513ef7acf4d2db9b93767",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "9d8aac7e8c1312e5538932f5d82c39c6f18539ce",
-        "sha": "9d8aac7",
-        "headline": "Serve the embedded site and API from one Go Flex Consumption app",
-        "date": "2026-12-29T19:01:55Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/9d8aac7e8c1312e5538932f5d82c39c6f18539ce",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 59
-      },
-      {
-        "oid": "9027b9a02659eed0e64f683b003d011d76978506",
-        "sha": "9027b9a",
-        "headline": "Serve the embedded site and API from one Flex Consumption app",
-        "date": "2026-12-29T18:54:54Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/9027b9a02659eed0e64f683b003d011d76978506",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": null
-      },
-      {
-        "oid": "c6550924c821f91d719c6594354ac96aaa69c4af",
-        "sha": "c655092",
-        "headline": "Document the production Functions architecture and operations",
-        "date": "2026-12-29T06:29:34Z",
-        "url": "https://github.com/jetzlstorfer/wichteln/commit/c6550924c821f91d719c6594354ac96aaa69c4af",
-        "repo": "wichteln",
-        "repoId": "jetzlstorfer-wichteln",
-        "pr": null
       }
     ],
     "calendar": {
-      "total": 2851,
+      "total": 2857,
       "days": [
         {
           "date": "2025-12-28",
@@ -3527,7 +3527,7 @@
         },
         {
           "date": "2026-12-31",
-          "count": 3
+          "count": 9
         }
       ],
       "source": "github.com public profile"
