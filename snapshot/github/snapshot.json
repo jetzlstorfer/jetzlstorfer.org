@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2027-01-01T16:13:05.492Z",
+  "lastSuccessAt": "2027-01-01T16:16:39.779Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -1888,8 +1888,8 @@
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
       },
@@ -1898,13 +1898,13 @@
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       }
@@ -2052,7 +2052,7 @@
       }
     ],
     "calendar": {
-      "total": 2874,
+      "total": 2875,
       "days": [
         {
           "date": "2025-12-28",
@@ -3532,7 +3532,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 17
+          "count": 18
         }
       ],
       "source": "github.com public profile"
