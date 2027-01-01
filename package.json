@@ -34,6 +34,7 @@
     "globals": "^17.15.1",
     "typescript": "^6.0.3"
   },
+  "//overrides": "Temporary: svgo 4.1.0 (via astro) still pulls vulnerable domutils 3.x and css-what 7.x (Dependabot alerts). Remove once svgo uses css-select >= 7 (css-what ^8, domutils ^4).",
   "overrides": {
     "domutils": "^4.1.0",
     "css-what": "^8.1.0"
