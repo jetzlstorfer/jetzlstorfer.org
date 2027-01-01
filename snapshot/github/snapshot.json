@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2026-12-31T10:11:08.025Z",
+  "lastSuccessAt": "2027-01-01T10:41:17.485Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -117,10 +117,10 @@
           }
         ],
         "createdAt": "2026-10-16T05:31:57Z",
-        "pushedAt": "2026-12-31T08:20:45Z",
-        "commitCount": 359,
-        "lastCommitAt": "2026-12-31T08:20:45Z",
-        "activeAt": "2026-12-31T08:20:45Z",
+        "pushedAt": "2027-01-01T09:12:54Z",
+        "commitCount": 364,
+        "lastCommitAt": "2027-01-01T09:12:54Z",
+        "activeAt": "2027-01-01T09:12:54Z",
         "image": {
           "file": "src/assets/fetched/projects/jetzlstorfer-splitty.webp",
           "width": 786,
@@ -134,6 +134,142 @@
         "source": "own",
         "recent": true,
         "run": 1
+      },
+      {
+        "key": "CloudNativeLinz/cloudnativelinz.github.io",
+        "id": "cloudnativelinz-cloudnativelinz-github-io",
+        "name": "cloudnativelinz.github.io",
+        "owner": "CloudNativeLinz",
+        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
+        "own": false,
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
+        "title": "cloudnativelinz.at",
+        "subtitle": "Cloud Native Linz Website",
+        "description": "Website and main repo for Cloud Native Linz community",
+        "summary": "Official website for the Cloud Native Linz community.",
+        "homepage": "https://cloudnativelinz.at",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 4,
+        "forks": 18,
+        "license": "MIT",
+        "topics": [],
+        "primaryLanguage": "SCSS",
+        "languages": [
+          {
+            "name": "SCSS",
+            "color": "#c6538c",
+            "bytes": 121773,
+            "share": 0.5470411449980459
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 56225,
+            "share": 0.25257970467603763
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 31921,
+            "share": 0.14339878617988078
+          },
+          {
+            "name": "Ruby",
+            "color": "#701516",
+            "bytes": 6042,
+            "share": 0.02714249134108705
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 3336,
+            "share": 0.014986320939070902
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 2208,
+            "share": 0.009919003787010957
+          }
+        ],
+        "createdAt": "2022-07-10T17:52:48Z",
+        "pushedAt": "2027-01-01T05:54:53Z",
+        "commitCount": 463,
+        "lastCommitAt": "2027-01-01T05:54:45Z",
+        "activeAt": "2027-01-01T05:54:45Z",
+        "image": {
+          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
+          "width": 1212,
+          "height": 1081,
+          "alt": "Cloud Native Linz homepage",
+          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
+        },
+        "tags": [
+          "live",
+          "cloud-native"
+        ],
+        "source": "community",
+        "recent": true,
+        "run": 6
+      },
+      {
+        "key": "CloudNativeLinz/asset-generator",
+        "id": "cloudnativelinz-asset-generator",
+        "name": "asset-generator",
+        "owner": "CloudNativeLinz",
+        "nameWithOwner": "CloudNativeLinz/asset-generator",
+        "own": false,
+        "url": "https://github.com/CloudNativeLinz/asset-generator",
+        "sourceUrl": "https://github.com/CloudNativeLinz/asset-generator",
+        "title": "asset-generator",
+        "subtitle": "Cloud-Native Linz Social Media Asset Generation",
+        "description": "Tool for creating social media assets for our meetups",
+        "summary": "Template-driven event asset generation using Python, Pillow, and YAML. The project produces event and speaker images, social copy, PDF slide decks, and optional animated clips from the event data in _data/events.yml.",
+        "homepage": null,
+        "pinned": false,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 234293,
+            "share": 0.7923763206666576
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 53112,
+            "share": 0.1796241933956521
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 7483,
+            "share": 0.02530742278919387
+          }
+        ],
+        "createdAt": "2026-07-21T18:58:12Z",
+        "pushedAt": "2027-01-01T05:50:40Z",
+        "commitCount": 197,
+        "lastCommitAt": "2027-01-01T05:50:40Z",
+        "activeAt": "2027-01-01T05:50:40Z",
+        "image": null,
+        "tags": [],
+        "source": "community",
+        "recent": true
       },
       {
         "key": "spotify-yearly-discoveries",
@@ -420,142 +556,6 @@
         "recent": true
       },
       {
-        "key": "CloudNativeLinz/cloudnativelinz.github.io",
-        "id": "cloudnativelinz-cloudnativelinz-github-io",
-        "name": "cloudnativelinz.github.io",
-        "owner": "CloudNativeLinz",
-        "nameWithOwner": "CloudNativeLinz/cloudnativelinz.github.io",
-        "own": false,
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "sourceUrl": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io",
-        "title": "cloudnativelinz.at",
-        "subtitle": "Cloud Native Linz Website",
-        "description": "Website and main repo for Cloud Native Linz community",
-        "summary": "Official website for the Cloud Native Linz community.",
-        "homepage": "https://cloudnativelinz.at",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 4,
-        "forks": 18,
-        "license": "MIT",
-        "topics": [],
-        "primaryLanguage": "SCSS",
-        "languages": [
-          {
-            "name": "SCSS",
-            "color": "#c6538c",
-            "bytes": 121773,
-            "share": 0.5470411449980459
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 56225,
-            "share": 0.25257970467603763
-          },
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 31921,
-            "share": 0.14339878617988078
-          },
-          {
-            "name": "Ruby",
-            "color": "#701516",
-            "bytes": 6042,
-            "share": 0.02714249134108705
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 3336,
-            "share": 0.014986320939070902
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 2208,
-            "share": 0.009919003787010957
-          }
-        ],
-        "createdAt": "2022-07-10T17:52:48Z",
-        "pushedAt": "2026-12-23T06:27:59Z",
-        "commitCount": 461,
-        "lastCommitAt": "2026-12-23T06:27:26Z",
-        "activeAt": "2026-12-23T06:27:26Z",
-        "image": {
-          "file": "src/assets/fetched/projects/cloudnativelinz-cloudnativelinz-github-io.webp",
-          "width": 1212,
-          "height": 1081,
-          "alt": "Cloud Native Linz homepage",
-          "source": "https://raw.githubusercontent.com/CloudNativeLinz/cloudnativelinz.github.io/main/images/homepage-preview.png"
-        },
-        "tags": [
-          "live",
-          "cloud-native"
-        ],
-        "source": "community",
-        "recent": true,
-        "run": 6
-      },
-      {
-        "key": "CloudNativeLinz/asset-generator",
-        "id": "cloudnativelinz-asset-generator",
-        "name": "asset-generator",
-        "owner": "CloudNativeLinz",
-        "nameWithOwner": "CloudNativeLinz/asset-generator",
-        "own": false,
-        "url": "https://github.com/CloudNativeLinz/asset-generator",
-        "sourceUrl": "https://github.com/CloudNativeLinz/asset-generator",
-        "title": "asset-generator",
-        "subtitle": "Cloud-Native Linz Social Media Asset Generation",
-        "description": "Tool for creating social media assets for our meetups",
-        "summary": "Template-driven event asset generation using Python, Pillow, and YAML. The project produces event and speaker images, social copy, PDF slide decks, and optional animated clips from the event data in _data/events.yml.",
-        "homepage": null,
-        "pinned": false,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 234293,
-            "share": 0.7923763206666576
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 53112,
-            "share": 0.1796241933956521
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 7483,
-            "share": 0.02530742278919387
-          }
-        ],
-        "createdAt": "2026-07-21T18:58:12Z",
-        "pushedAt": "2026-12-22T14:06:26Z",
-        "commitCount": 196,
-        "lastCommitAt": "2026-12-22T14:06:26Z",
-        "activeAt": "2026-12-22T14:06:26Z",
-        "image": null,
-        "tags": [],
-        "source": "community",
-        "recent": true
-      },
-      {
         "key": "plattentests-go",
         "id": "jetzlstorfer-plattentests-go",
         "name": "plattentests-go",
@@ -688,7 +688,7 @@
           }
         ],
         "createdAt": "2024-09-03T13:23:08Z",
-        "pushedAt": "2026-12-22T05:37:07Z",
+        "pushedAt": "2027-01-01T10:03:57Z",
         "commitCount": 397,
         "lastCommitAt": "2026-12-22T05:37:07Z",
         "activeAt": "2026-12-22T05:37:07Z",
@@ -1882,8 +1882,8 @@
       }
     ],
     "ownerAvatars": {
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       },
@@ -1897,18 +1897,68 @@
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "f90484b0eb2ebfddf8083bf9154c2514aa366847",
+        "sha": "f90484b",
+        "headline": "Bump the npm group across 3 directories with 11 updates",
+        "date": "2027-01-01T09:12:54Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/f90484b0eb2ebfddf8083bf9154c2514aa366847",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 150
+      },
+      {
+        "oid": "b077db6b794717c8be19f39219279c7c48d129c1",
+        "sha": "b077db6",
+        "headline": "Bump azure/login from 3.1.0 to 3.1.1 in the github-actions group",
+        "date": "2027-01-01T09:12:17Z",
+        "url": "https://github.com/jetzlstorfer/splitty/commit/b077db6b794717c8be19f39219279c7c48d129c1",
+        "repo": "splitty",
+        "repoId": "jetzlstorfer-splitty",
+        "pr": 149
+      },
+      {
+        "oid": "cb1596366ede439663918bd52c957c3aa791d6f4",
+        "sha": "cb15963",
+        "headline": "Bump bigdecimal from 4.1.3 to 4.1.4 in the bundler group",
+        "date": "2027-01-01T05:54:45Z",
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/cb1596366ede439663918bd52c957c3aa791d6f4",
+        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
+        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
+        "pr": 250
+      },
+      {
+        "oid": "0887171ff392a9b03b7baf0e8fec3ecba2fcd144",
+        "sha": "0887171",
+        "headline": "chore(deps): bump the python-dependencies group with 11 updates",
+        "date": "2027-01-01T05:50:40Z",
+        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/0887171ff392a9b03b7baf0e8fec3ecba2fcd144",
+        "repo": "CloudNativeLinz/asset-generator",
+        "repoId": "cloudnativelinz-asset-generator",
+        "pr": 47
+      },
+      {
+        "oid": "a358db320397972e8b847861fe4570d2e9183f44",
+        "sha": "a358db3",
+        "headline": "Bump the pip group with 3 updates",
+        "date": "2027-01-01T05:50:11Z",
+        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/a358db320397972e8b847861fe4570d2e9183f44",
+        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
+        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
+        "pr": 251
+      },
       {
         "oid": "5386957f45eb1abac708ca5e3253fa3aa00ca2c3",
         "sha": "5386957",
@@ -1935,26 +1985,6 @@
         "headline": "Speed dial: focus first action on open and return focus to the toggle…",
         "date": "2026-12-31T07:20:40Z",
         "url": "https://github.com/jetzlstorfer/splitty/commit/acacdb8ba8b15bd253aaeef7f23cd17f79a912cc",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "05aa992f326a93f548added67e59e66a36c35dce",
-        "sha": "05aa992",
-        "headline": "Open the import speed dial in the remaining e2e tests",
-        "date": "2026-12-31T06:57:00Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/05aa992f326a93f548added67e59e66a36c35dce",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "43336d4224b000835149ed1535b8ec5270a51d42",
-        "sha": "43336d4",
-        "headline": "Search: replace import pills with a speed-dial FAB",
-        "date": "2026-12-31T06:35:55Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/43336d4224b000835149ed1535b8ec5270a51d42",
         "repo": "splitty",
         "repoId": "jetzlstorfer-splitty",
         "pr": null
@@ -2018,40 +2048,10 @@
         "repo": "music-timetraveler",
         "repoId": "jetzlstorfer-music-timetraveler",
         "pr": 93
-      },
-      {
-        "oid": "ae01d0967771a0b36433dfdaf0f664f24c671f9a",
-        "sha": "ae01d09",
-        "headline": "ci: deploy Functions ZIP automatically on every push to main",
-        "date": "2026-12-30T07:32:47Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/ae01d0967771a0b36433dfdaf0f664f24c671f9a",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": null
-      },
-      {
-        "oid": "1a3129d87df418520a348b320383ee05e3b68049",
-        "sha": "1a3129d",
-        "headline": "build(deps): bump the pip group with 2 updates",
-        "date": "2026-12-30T07:24:07Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/1a3129d87df418520a348b320383ee05e3b68049",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 92
-      },
-      {
-        "oid": "048b4d45115e56057ca0087e58a459d35c47c290",
-        "sha": "048b4d4",
-        "headline": "fix: keep azure-functions at 1.25.0 (2.4.0 does not exist on PyPI)",
-        "date": "2026-12-30T07:02:12Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/048b4d45115e56057ca0087e58a459d35c47c290",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": null
       }
     ],
     "calendar": {
-      "total": 2857,
+      "total": 2869,
       "days": [
         {
           "date": "2025-12-28",
@@ -3528,6 +3528,10 @@
         {
           "date": "2026-12-31",
           "count": 9
+        },
+        {
+          "date": "2027-01-01",
+          "count": 12
         }
       ],
       "source": "github.com public profile"
