@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2027-01-01T10:41:17.485Z",
+  "lastSuccessAt": "2027-01-01T16:08:24.350Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -44,7 +44,7 @@
     "tags": {
       "live": {
         "label": "Live sites",
-        "count": 6
+        "count": 7
       },
       "ai": {
         "label": "AI & agents",
@@ -72,6 +72,83 @@
       }
     },
     "projects": [
+      {
+        "key": "wattpilot-exporter",
+        "id": "jetzlstorfer-wattpilot-exporter",
+        "name": "wattpilot-exporter",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
+        "title": "wattpilot-exporter",
+        "subtitle": null,
+        "description": "A public, local-first PWA for Fronius Wattpilot charging history, Austrian reimbursement rates, charts, weather/PV planning and Excel reports. The existing lightweight Go host does upstream fetching, validation, pricing, aggregation and Excel generation. No…",
+        "summary": null,
+        "homepage": "https://wattpilot.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 1,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 245749,
+            "share": 0.4635881396410502
+          },
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 124293,
+            "share": 0.2344699699303153
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 90932,
+            "share": 0.1715367985783868
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 60979,
+            "share": 0.1150325786358097
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 6562,
+            "share": 0.012378749750048103
+          }
+        ],
+        "createdAt": "2024-09-03T13:23:08Z",
+        "pushedAt": "2027-01-01T11:30:16Z",
+        "commitCount": 401,
+        "lastCommitAt": "2027-01-01T11:30:16Z",
+        "activeAt": "2027-01-01T11:30:16Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
+          "width": 1365,
+          "height": 1000,
+          "alt": "Dashboard Screenshot",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/mobile-nav-desktop.png"
+        },
+        "tags": [
+          "live",
+          "home",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 5
+      },
       {
         "key": "splitty",
         "id": "jetzlstorfer-splitty",
@@ -284,7 +361,7 @@
         "subtitle": null,
         "description": "I wanted to know which songs I've discovered in a given year and added to my playlists that are actually from that year. Therefore I made this small program.",
         "summary": null,
-        "homepage": null,
+        "homepage": "https://spotifydiscoveries.jetzlstorfer.org",
         "pinned": true,
         "featured": false,
         "archived": false,
@@ -346,6 +423,7 @@
           "source": "https://raw.githubusercontent.com/jetzlstorfer/spotify-yearly-discoveries/main/webui-screenshot-tailwind.png"
         },
         "tags": [
+          "live",
           "music"
         ],
         "source": "own",
@@ -518,7 +596,7 @@
         "fork": false,
         "template": false,
         "stars": 125,
-        "forks": 21,
+        "forks": 22,
         "license": "Apache-2.0",
         "topics": [
           "ev-charging",
@@ -630,83 +708,6 @@
         "source": "own",
         "recent": true,
         "run": 3
-      },
-      {
-        "key": "wattpilot-exporter",
-        "id": "jetzlstorfer-wattpilot-exporter",
-        "name": "wattpilot-exporter",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/wattpilot-exporter",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "sourceUrl": "https://github.com/jetzlstorfer/wattpilot-exporter",
-        "title": "wattpilot-exporter",
-        "subtitle": null,
-        "description": "A public, local-first PWA for Fronius Wattpilot charging history, Austrian reimbursement rates, charts, weather/PV planning and Excel reports. The existing lightweight Go host does upstream fetching, validation, pricing, aggregation and Excel generation. No…",
-        "summary": null,
-        "homepage": "https://wattpilot.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 1,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "JavaScript",
-        "languages": [
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 244487,
-            "share": 0.4623080704939112
-          },
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 124293,
-            "share": 0.23502949852507374
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 90932,
-            "share": 0.17194614628242946
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 60979,
-            "share": 0.11530708720974207
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 6562,
-            "share": 0.012408289841918161
-          }
-        ],
-        "createdAt": "2024-09-03T13:23:08Z",
-        "pushedAt": "2027-01-01T10:03:57Z",
-        "commitCount": 397,
-        "lastCommitAt": "2026-12-22T05:37:07Z",
-        "activeAt": "2026-12-22T05:37:07Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-wattpilot-exporter.webp",
-          "width": 1365,
-          "height": 1000,
-          "alt": "Dashboard Screenshot",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/wattpilot-exporter/main/assets/mobile-nav-desktop.png"
-        },
-        "tags": [
-          "live",
-          "home",
-          "azure"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 5
       },
       {
         "key": "podcaster",
@@ -1882,6 +1883,21 @@
       }
     ],
     "ownerAvatars": {
+      "technologieplauscherl": {
+        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
+        "width": 240,
+        "height": 240
+      },
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
+        "width": 240,
+        "height": 240
+      },
+      "CloudNativeLinz": {
+        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
+        "width": 240,
+        "height": 240
+      },
       "dasMulli": {
         "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
@@ -1891,24 +1907,49 @@
         "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
-      },
-      "technologieplauscherl": {
-        "file": "src/assets/fetched/owners/technologieplauscherl.webp",
-        "width": 240,
-        "height": 240
-      },
-      "CloudNativeLinz": {
-        "file": "src/assets/fetched/owners/cloudnativelinz.webp",
-        "width": 240,
-        "height": 240
-      },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
-        "width": 240,
-        "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "ef476a22ced33f57d4ffd79ce1259c5d8f60d310",
+        "sha": "ef476a2",
+        "headline": "Fully re-download history after a month rollover",
+        "date": "2027-01-01T11:30:16Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/ef476a22ced33f57d4ffd79ce1259c5d8f60d310",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": 123
+      },
+      {
+        "oid": "966789ba8aff1a68d5621598dc8ffbfd92fd9a00",
+        "sha": "966789b",
+        "headline": "Bump shell release marker so installed clients receive the rollover fix",
+        "date": "2027-01-01T10:45:19Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/966789ba8aff1a68d5621598dc8ffbfd92fd9a00",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
+      {
+        "oid": "4981f6d8e86512a8c6d3348519b40ebcf67c98a2",
+        "sha": "4981f6d",
+        "headline": "Use a fixed mid-month clock in local-app tests",
+        "date": "2027-01-01T10:03:55Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/4981f6d8e86512a8c6d3348519b40ebcf67c98a2",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
+      {
+        "oid": "51440e8812a5a5cb92b0313bf7bec160d4b7f221",
+        "sha": "51440e8",
+        "headline": "Fully re-download history after a month rollover",
+        "date": "2027-01-01T09:38:12Z",
+        "url": "https://github.com/jetzlstorfer/wattpilot-exporter/commit/51440e8812a5a5cb92b0313bf7bec160d4b7f221",
+        "repo": "wattpilot-exporter",
+        "repoId": "jetzlstorfer-wattpilot-exporter",
+        "pr": null
+      },
       {
         "oid": "f90484b0eb2ebfddf8083bf9154c2514aa366847",
         "sha": "f90484b",
@@ -2008,50 +2049,10 @@
         "repo": "music-timetraveler",
         "repoId": "jetzlstorfer-music-timetraveler",
         "pr": 95
-      },
-      {
-        "oid": "2ad9bd2cd338a5bb693f530137b60400dda835d8",
-        "sha": "2ad9bd2",
-        "headline": "docs: README reflects automatic deploy without required reviewers",
-        "date": "2026-12-30T08:44:38Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/2ad9bd2cd338a5bb693f530137b60400dda835d8",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": null
-      },
-      {
-        "oid": "67b7eda6e4d2541f9d3d5ae00410e0654ca8f95d",
-        "sha": "67b7eda",
-        "headline": "ci: save verified ZIP artifact on push (fix auto-deploy)",
-        "date": "2026-12-30T08:01:28Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/67b7eda6e4d2541f9d3d5ae00410e0654ca8f95d",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 94
-      },
-      {
-        "oid": "70e8f44d4bd08a42d3097c69d3f585be73c84c42",
-        "sha": "70e8f44",
-        "headline": "ci: also save the verified ZIP artifact on push so auto-deploy can do…",
-        "date": "2026-12-30T08:00:51Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/70e8f44d4bd08a42d3097c69d3f585be73c84c42",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": null
-      },
-      {
-        "oid": "2cf61e305740ef676ecb80973f7c4c16fd855f0d",
-        "sha": "2cf61e3",
-        "headline": "ci: deploy Functions automatically on push to main",
-        "date": "2026-12-30T07:34:35Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/2cf61e305740ef676ecb80973f7c4c16fd855f0d",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 93
       }
     ],
     "calendar": {
-      "total": 2869,
+      "total": 2873,
       "days": [
         {
           "date": "2025-12-28",
@@ -3531,7 +3532,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 12
+          "count": 16
         }
       ],
       "source": "github.com public profile"
