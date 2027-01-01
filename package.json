@@ -18,9 +18,9 @@
     "node": ">=22.23.4"
   },
   "dependencies": {
-    "@fontsource-variable/mona-sans": "^5.3.0",
-    "@fontsource/anton": "^5.3.0",
-    "@fontsource/monaspace-neon": "^5.3.0",
+    "@fontsource-variable/mona-sans": "^6.0.1",
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/monaspace-neon": "^6.0.1",
     "astro": "^7.5.4",
     "sanitize-html": "^2.19.0"
   },
