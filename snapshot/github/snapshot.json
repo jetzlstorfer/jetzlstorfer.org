@@ -1,6 +1,6 @@
 {
   "identity": "{\"login\":\"jetzlstorfer\",\"tagline\":\"Solution Engineer at Microsoft Austria, Cloud Native Linz organizer, tech & music aficionado.\",\"exclude\":[\"jetzlstorfer\",\"jetzlstorfer.github.io\",\"jetzlstorfer.org\"],\"include\":[],\"standaloneProjects\":[{\"name\":\"fokus\",\"title\":\"Fokus\",\"homepage\":\"https://fokus.jetzlstorfer.org\",\"image\":\"src/assets/curated/fokus.png\"}],\"featured\":[\"splitty\",\"wichteln\",\"plattentests-go\",\"music-timetraveler\",\"wattpilot-exporter\",\"cloudnativelinz/cloudnativelinz.github.io\",\"fokus\"],\"runSize\":8,\"includeForks\":false,\"recentMonths\":24,\"overrides\":{\"cloudnativelinz/cloudnativelinz.github.io\":{\"title\":\"cloudnativelinz.at\"},\"fokus\":{\"description\":\"A calm, mobile-first photography practice app with weekly assignments and coaching.\"},\"plattentests-go\":{\"title\":\"plattentests\"},\"music-timetraveler\":{\"title\":\"Music Time Traveler\"},\"spotify-yearly-discoveries\":{\"title\":\"Spotify Yearly Discoveries\"}},\"credly\":\"jetzlstorfer\",\"links\":[{\"label\":\"GitHub\",\"url\":\"https://github.com/jetzlstorfer\"},{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/juergenetzlstorfer/\"},{\"label\":\"Cloud Native Linz\",\"url\":\"https://www.meetup.com/cloud-native-linz/\"},{\"label\":\"Medium\",\"url\":\"https://medium.com/@jetzlstorfer\"},{\"label\":\"Credly\",\"url\":\"https://www.credly.com/users/jetzlstorfer\"}]}",
-  "lastSuccessAt": "2027-01-01T16:16:39.779Z",
+  "lastSuccessAt": "2027-01-02T09:53:56.884Z",
   "data": {
     "profile": {
       "login": "jetzlstorfer",
@@ -72,6 +72,245 @@
       }
     },
     "projects": [
+      {
+        "key": "plattentests-go",
+        "id": "jetzlstorfer-plattentests-go",
+        "name": "plattentests-go",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/plattentests-go",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/plattentests-go",
+        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
+        "title": "plattentests",
+        "subtitle": "Plattentests.de Weekly Highlights",
+        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
+        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
+        "homepage": "https://plattentests.jetzlstorfer.org",
+        "pinned": true,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 1,
+        "forks": 0,
+        "license": "Apache-2.0",
+        "topics": [],
+        "primaryLanguage": "Go",
+        "languages": [
+          {
+            "name": "Go",
+            "color": "#00ADD8",
+            "bytes": 192102,
+            "share": 0.6603667214388351
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 60468,
+            "share": 0.20786381668053158
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 16526,
+            "share": 0.05680950973179971
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 16099,
+            "share": 0.05534166145299792
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 3943,
+            "share": 0.013554392888326654
+          }
+        ],
+        "createdAt": "2019-05-30T12:18:07Z",
+        "pushedAt": "2027-01-02T06:19:08Z",
+        "commitCount": 866,
+        "lastCommitAt": "2027-01-02T06:18:59Z",
+        "activeAt": "2027-01-02T06:18:59Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
+          "width": 1537,
+          "height": 1310,
+          "alt": "Project Structure",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
+        },
+        "tags": [
+          "live",
+          "music"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 3
+      },
+      {
+        "key": "wichteln",
+        "id": "jetzlstorfer-wichteln",
+        "name": "wichteln",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/wichteln",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/wichteln",
+        "sourceUrl": "https://github.com/jetzlstorfer/wichteln",
+        "title": "wichteln",
+        "subtitle": "🎄 Wichteln mit dem Christkind",
+        "description": "A little secret santa website 🧑‍🎄",
+        "summary": "Eine warme, familienfreundliche Wichtel-App (Secret Santa auf Österreichisch) – gemacht fürs Handy, ohne Passwörter, ohne Werbung, ohne Tracking. Das Christkind lost aus. Jede Person sieht nur die eigene Zuteilung; der Organisator-Link gewährt keinen Zugriff…",
+        "homepage": "https://wichteln.jetzlstorfer.org",
+        "pinned": false,
+        "featured": true,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 0,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 318220,
+            "share": 0.8900213121815059
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "bytes": 16722,
+            "share": 0.04676933059612577
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 11109,
+            "share": 0.031070475636428726
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 6990,
+            "share": 0.019550150751520102
+          },
+          {
+            "name": "PowerShell",
+            "color": "#012456",
+            "bytes": 2338,
+            "share": 0.0065390919108804
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "bytes": 2163,
+            "share": 0.006049638923539053
+          }
+        ],
+        "createdAt": "2026-11-04T13:40:19Z",
+        "pushedAt": "2027-01-02T06:18:05Z",
+        "commitCount": 56,
+        "lastCommitAt": "2027-01-02T06:18:05Z",
+        "activeAt": "2027-01-02T06:18:05Z",
+        "image": {
+          "file": "src/assets/fetched/projects/jetzlstorfer-wichteln.webp",
+          "width": 1281,
+          "height": 807,
+          "alt": "Startseite von Wichteln mit dem Christkind",
+          "source": "https://raw.githubusercontent.com/jetzlstorfer/wichteln/main/docs/screenshot.png"
+        },
+        "tags": [
+          "live"
+        ],
+        "source": "own",
+        "recent": true,
+        "run": 2
+      },
+      {
+        "key": "podcaster",
+        "id": "jetzlstorfer-podcaster",
+        "name": "podcaster",
+        "owner": "jetzlstorfer",
+        "nameWithOwner": "jetzlstorfer/podcaster",
+        "own": true,
+        "url": "https://github.com/jetzlstorfer/podcaster",
+        "sourceUrl": "https://github.com/jetzlstorfer/podcaster",
+        "title": "podcaster",
+        "subtitle": null,
+        "description": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 plus AI-generated episode cover art 🎙️",
+        "summary": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 (with embedded cover art when available) plus AI-generated episode cover art 🎙️",
+        "homepage": null,
+        "pinned": false,
+        "featured": false,
+        "archived": false,
+        "fork": false,
+        "template": false,
+        "stars": 0,
+        "forks": 0,
+        "license": null,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "bytes": 169939,
+            "share": 0.7799338195136055
+          },
+          {
+            "name": "TypeScript",
+            "color": "#3178c6",
+            "bytes": 19186,
+            "share": 0.08805400915144868
+          },
+          {
+            "name": "Bicep",
+            "color": "#519aba",
+            "bytes": 12437,
+            "share": 0.057079522142008086
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "bytes": 7206,
+            "share": 0.03307188522596368
+          },
+          {
+            "name": "Shell",
+            "color": "#89e051",
+            "bytes": 5634,
+            "share": 0.025857202520549454
+          },
+          {
+            "name": "Makefile",
+            "color": "#427819",
+            "bytes": 2009,
+            "share": 0.009220291065634337
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "bytes": 1182,
+            "share": 0.005424780507506116
+          }
+        ],
+        "createdAt": "2026-06-29T14:30:06Z",
+        "pushedAt": "2027-01-01T20:11:22Z",
+        "commitCount": 132,
+        "lastCommitAt": "2027-01-01T20:11:14Z",
+        "activeAt": "2027-01-01T20:11:14Z",
+        "image": null,
+        "tags": [
+          "ai",
+          "music",
+          "azure"
+        ],
+        "source": "own",
+        "recent": true
+      },
       {
         "key": "wattpilot-exporter",
         "id": "jetzlstorfer-wattpilot-exporter",
@@ -496,87 +735,6 @@
         "run": 4
       },
       {
-        "key": "wichteln",
-        "id": "jetzlstorfer-wichteln",
-        "name": "wichteln",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/wichteln",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/wichteln",
-        "sourceUrl": "https://github.com/jetzlstorfer/wichteln",
-        "title": "wichteln",
-        "subtitle": "🎄 Wichteln mit dem Christkind",
-        "description": "A little secret santa website 🧑‍🎄",
-        "summary": "Eine warme, familienfreundliche Wichtel-App (Secret Santa auf Österreichisch) – gemacht fürs Handy, ohne Passwörter, ohne Werbung, ohne Tracking. Das Christkind lost aus. Jede Person sieht nur die eigene Zuteilung; der Organisator-Link gewährt keinen Zugriff…",
-        "homepage": "https://wichteln.jetzlstorfer.org",
-        "pinned": false,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 0,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "TypeScript",
-        "languages": [
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 318220,
-            "share": 0.8900213121815059
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 16722,
-            "share": 0.04676933059612577
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 11109,
-            "share": 0.031070475636428726
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 6990,
-            "share": 0.019550150751520102
-          },
-          {
-            "name": "PowerShell",
-            "color": "#012456",
-            "bytes": 2338,
-            "share": 0.0065390919108804
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 2163,
-            "share": 0.006049638923539053
-          }
-        ],
-        "createdAt": "2026-11-04T13:40:19Z",
-        "pushedAt": "2026-12-29T06:30:18Z",
-        "commitCount": 54,
-        "lastCommitAt": "2026-12-29T06:29:34Z",
-        "activeAt": "2026-12-29T06:29:34Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-wichteln.webp",
-          "width": 1281,
-          "height": 807,
-          "alt": "Startseite von Wichteln mit dem Christkind",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/wichteln/main/docs/screenshot.png"
-        },
-        "tags": [
-          "live"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 2
-      },
-      {
         "key": "mk-maddin/wattpilot-HA",
         "id": "mk-maddin-wattpilot-ha",
         "name": "wattpilot-HA",
@@ -631,164 +789,6 @@
           "home"
         ],
         "source": "community",
-        "recent": true
-      },
-      {
-        "key": "plattentests-go",
-        "id": "jetzlstorfer-plattentests-go",
-        "name": "plattentests-go",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/plattentests-go",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/plattentests-go",
-        "sourceUrl": "https://github.com/jetzlstorfer/plattentests-go",
-        "title": "plattentests",
-        "subtitle": "Plattentests.de Weekly Highlights",
-        "description": "creates a spotify playlist based on most recent record reviews from my favourite music website plattentests.de 💿",
-        "summary": "This Go application crawls weekly album highlights from Plattentests.de, finds their highlighted tracks on Spotify, and builds playlists. The phone-first PWA renders the last validated weekly snapshot from IndexedDB immediately, including offline. An…",
-        "homepage": "https://plattentests.jetzlstorfer.org",
-        "pinned": true,
-        "featured": true,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 1,
-        "forks": 0,
-        "license": "Apache-2.0",
-        "topics": [],
-        "primaryLanguage": "Go",
-        "languages": [
-          {
-            "name": "Go",
-            "color": "#00ADD8",
-            "bytes": 192102,
-            "share": 0.6603667214388351
-          },
-          {
-            "name": "JavaScript",
-            "color": "#f1e05a",
-            "bytes": 60468,
-            "share": 0.20786381668053158
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 16526,
-            "share": 0.05680950973179971
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 16099,
-            "share": 0.05534166145299792
-          },
-          {
-            "name": "HTML",
-            "color": "#e34c26",
-            "bytes": 3943,
-            "share": 0.013554392888326654
-          }
-        ],
-        "createdAt": "2019-05-30T12:18:07Z",
-        "pushedAt": "2026-12-22T08:38:07Z",
-        "commitCount": 862,
-        "lastCommitAt": "2026-12-22T08:38:06Z",
-        "activeAt": "2026-12-22T08:38:06Z",
-        "image": {
-          "file": "src/assets/fetched/projects/jetzlstorfer-plattentests-go.webp",
-          "width": 1537,
-          "height": 1310,
-          "alt": "Project Structure",
-          "source": "https://raw.githubusercontent.com/jetzlstorfer/plattentests-go/main/screenshots/screenshot-dark-mode.png"
-        },
-        "tags": [
-          "live",
-          "music"
-        ],
-        "source": "own",
-        "recent": true,
-        "run": 3
-      },
-      {
-        "key": "podcaster",
-        "id": "jetzlstorfer-podcaster",
-        "name": "podcaster",
-        "owner": "jetzlstorfer",
-        "nameWithOwner": "jetzlstorfer/podcaster",
-        "own": true,
-        "url": "https://github.com/jetzlstorfer/podcaster",
-        "sourceUrl": "https://github.com/jetzlstorfer/podcaster",
-        "title": "podcaster",
-        "subtitle": null,
-        "description": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 plus AI-generated episode cover art 🎙️",
-        "summary": "A multi-agent pipeline that turns a research question into a ready-to-play podcast — a two-host MP3 (with embedded cover art when available) plus AI-generated episode cover art 🎙️",
-        "homepage": null,
-        "pinned": false,
-        "featured": false,
-        "archived": false,
-        "fork": false,
-        "template": false,
-        "stars": 0,
-        "forks": 0,
-        "license": null,
-        "topics": [],
-        "primaryLanguage": "Python",
-        "languages": [
-          {
-            "name": "Python",
-            "color": "#3572A5",
-            "bytes": 169939,
-            "share": 0.7799338195136055
-          },
-          {
-            "name": "TypeScript",
-            "color": "#3178c6",
-            "bytes": 19186,
-            "share": 0.08805400915144868
-          },
-          {
-            "name": "Bicep",
-            "color": "#519aba",
-            "bytes": 12437,
-            "share": 0.057079522142008086
-          },
-          {
-            "name": "CSS",
-            "color": "#663399",
-            "bytes": 7206,
-            "share": 0.03307188522596368
-          },
-          {
-            "name": "Shell",
-            "color": "#89e051",
-            "bytes": 5634,
-            "share": 0.025857202520549454
-          },
-          {
-            "name": "Makefile",
-            "color": "#427819",
-            "bytes": 2009,
-            "share": 0.009220291065634337
-          },
-          {
-            "name": "Dockerfile",
-            "color": "#384d54",
-            "bytes": 1182,
-            "share": 0.005424780507506116
-          }
-        ],
-        "createdAt": "2026-06-29T14:30:06Z",
-        "pushedAt": "2026-12-02T09:45:49Z",
-        "commitCount": 124,
-        "lastCommitAt": "2026-12-02T09:45:07Z",
-        "activeAt": "2026-12-02T09:45:07Z",
-        "image": null,
-        "tags": [
-          "ai",
-          "music",
-          "azure"
-        ],
-        "source": "own",
         "recent": true
       },
       {
@@ -861,7 +861,7 @@
         "fork": false,
         "template": false,
         "stars": 35,
-        "forks": 100,
+        "forks": 101,
         "license": null,
         "topics": [
           "hacktoberfest"
@@ -888,7 +888,7 @@
           }
         ],
         "createdAt": "2013-08-12T13:15:54Z",
-        "pushedAt": "2026-12-18T18:21:39Z",
+        "pushedAt": "2027-01-01T18:20:18Z",
         "commitCount": 14,
         "lastCommitAt": "2026-09-15T12:55:25Z",
         "activeAt": "2026-09-15T12:55:25Z",
@@ -1888,8 +1888,8 @@
         "width": 240,
         "height": 240
       },
-      "microsoft": {
-        "file": "src/assets/fetched/owners/microsoft.webp",
+      "mk-maddin": {
+        "file": "src/assets/fetched/owners/mk-maddin.webp",
         "width": 240,
         "height": 240
       },
@@ -1898,18 +1898,88 @@
         "width": 240,
         "height": 240
       },
-      "mk-maddin": {
-        "file": "src/assets/fetched/owners/mk-maddin.webp",
+      "dasMulli": {
+        "file": "src/assets/fetched/owners/dasmulli.webp",
         "width": 240,
         "height": 240
       },
-      "dasMulli": {
-        "file": "src/assets/fetched/owners/dasmulli.webp",
+      "microsoft": {
+        "file": "src/assets/fetched/owners/microsoft.webp",
         "width": 240,
         "height": 240
       }
     },
     "ledger": [
+      {
+        "oid": "0e2fedd4b24d30f04b14f5d706061e02862479ed",
+        "sha": "0e2fedd",
+        "headline": "chore(deps): bump github.com/gin-gonic/gin from 1.12.0 to 1.13.0 in the gomod group",
+        "date": "2027-01-02T06:18:59Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/0e2fedd4b24d30f04b14f5d706061e02862479ed",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 373
+      },
+      {
+        "oid": "fbb28e403aaad8bf9eabb50137cdd9fe2bec5fc3",
+        "sha": "fbb28e4",
+        "headline": "chore(deps): bump the github-actions group with 4 updates",
+        "date": "2027-01-02T06:18:41Z",
+        "url": "https://github.com/jetzlstorfer/plattentests-go/commit/fbb28e403aaad8bf9eabb50137cdd9fe2bec5fc3",
+        "repo": "plattentests-go",
+        "repoId": "jetzlstorfer-plattentests-go",
+        "pr": 374
+      },
+      {
+        "oid": "0c78328864761ead0ed37f74b8f8331d8a54cf3b",
+        "sha": "0c78328",
+        "headline": "Bump the npm-dependencies group with 5 updates",
+        "date": "2027-01-02T06:18:05Z",
+        "url": "https://github.com/jetzlstorfer/wichteln/commit/0c78328864761ead0ed37f74b8f8331d8a54cf3b",
+        "repo": "wichteln",
+        "repoId": "jetzlstorfer-wichteln",
+        "pr": 22
+      },
+      {
+        "oid": "265136e85b86491df2d1c6923dcb1396f2f6b0f1",
+        "sha": "265136e",
+        "headline": "chore(deps): bump the hosted-agents group across 3 directories with 3 updates",
+        "date": "2027-01-01T20:11:14Z",
+        "url": "https://github.com/jetzlstorfer/podcaster/commit/265136e85b86491df2d1c6923dcb1396f2f6b0f1",
+        "repo": "podcaster",
+        "repoId": "jetzlstorfer-podcaster",
+        "pr": 58
+      },
+      {
+        "oid": "485875eb14475582b120cab3ad5b245e3cb9dfae",
+        "sha": "485875e",
+        "headline": "chore(deps): bump the python group with 2 updates",
+        "date": "2027-01-01T18:23:20Z",
+        "url": "https://github.com/jetzlstorfer/podcaster/commit/485875eb14475582b120cab3ad5b245e3cb9dfae",
+        "repo": "podcaster",
+        "repoId": "jetzlstorfer-podcaster",
+        "pr": 57
+      },
+      {
+        "oid": "129d39f66dc5a6f713b946cf1fa1295f8f6b7d76",
+        "sha": "129d39f",
+        "headline": "chore(deps): bump the frontend group in /frontend with 5 updates",
+        "date": "2027-01-01T18:23:12Z",
+        "url": "https://github.com/jetzlstorfer/podcaster/commit/129d39f66dc5a6f713b946cf1fa1295f8f6b7d76",
+        "repo": "podcaster",
+        "repoId": "jetzlstorfer-podcaster",
+        "pr": 56
+      },
+      {
+        "oid": "9954bbbf1db4e72ec48dd4d08b579c8383e3d635",
+        "sha": "9954bbb",
+        "headline": "chore(deps): bump the devcontainers group with 2 updates",
+        "date": "2027-01-01T18:22:57Z",
+        "url": "https://github.com/jetzlstorfer/podcaster/commit/9954bbbf1db4e72ec48dd4d08b579c8383e3d635",
+        "repo": "podcaster",
+        "repoId": "jetzlstorfer-podcaster",
+        "pr": 55
+      },
       {
         "oid": "ef476a22ced33f57d4ffd79ce1259c5d8f60d310",
         "sha": "ef476a2",
@@ -1979,80 +2049,10 @@
         "repo": "CloudNativeLinz/cloudnativelinz.github.io",
         "repoId": "cloudnativelinz-cloudnativelinz-github-io",
         "pr": 250
-      },
-      {
-        "oid": "0887171ff392a9b03b7baf0e8fec3ecba2fcd144",
-        "sha": "0887171",
-        "headline": "chore(deps): bump the python-dependencies group with 11 updates",
-        "date": "2027-01-01T05:50:40Z",
-        "url": "https://github.com/CloudNativeLinz/asset-generator/commit/0887171ff392a9b03b7baf0e8fec3ecba2fcd144",
-        "repo": "CloudNativeLinz/asset-generator",
-        "repoId": "cloudnativelinz-asset-generator",
-        "pr": 47
-      },
-      {
-        "oid": "a358db320397972e8b847861fe4570d2e9183f44",
-        "sha": "a358db3",
-        "headline": "Bump the pip group with 3 updates",
-        "date": "2027-01-01T05:50:11Z",
-        "url": "https://github.com/CloudNativeLinz/cloudnativelinz.github.io/commit/a358db320397972e8b847861fe4570d2e9183f44",
-        "repo": "CloudNativeLinz/cloudnativelinz.github.io",
-        "repoId": "cloudnativelinz-cloudnativelinz-github-io",
-        "pr": 251
-      },
-      {
-        "oid": "5386957f45eb1abac708ca5e3253fa3aa00ca2c3",
-        "sha": "5386957",
-        "headline": "Search: speed-dial FAB for the two imports",
-        "date": "2026-12-31T08:20:45Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/5386957f45eb1abac708ca5e3253fa3aa00ca2c3",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": 148
-      },
-      {
-        "oid": "deb2750261bd663318e1ef272f17293c0628022b",
-        "sha": "deb2750",
-        "headline": "Speed dial: close when focus leaves the dial",
-        "date": "2026-12-31T07:38:45Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/deb2750261bd663318e1ef272f17293c0628022b",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "acacdb8ba8b15bd253aaeef7f23cd17f79a912cc",
-        "sha": "acacdb8",
-        "headline": "Speed dial: focus first action on open and return focus to the toggle…",
-        "date": "2026-12-31T07:20:40Z",
-        "url": "https://github.com/jetzlstorfer/splitty/commit/acacdb8ba8b15bd253aaeef7f23cd17f79a912cc",
-        "repo": "splitty",
-        "repoId": "jetzlstorfer-splitty",
-        "pr": null
-      },
-      {
-        "oid": "4eacfc6442b18b837c43625826a0851bcf243379",
-        "sha": "4eacfc6",
-        "headline": "Bump golangci/golangci-lint-action from 9 to 10 in the github-actions group",
-        "date": "2026-12-31T05:50:17Z",
-        "url": "https://github.com/jetzlstorfer/spotify-yearly-discoveries/commit/4eacfc6442b18b837c43625826a0851bcf243379",
-        "repo": "spotify-yearly-discoveries",
-        "repoId": "jetzlstorfer-spotify-yearly-discoveries",
-        "pr": 61
-      },
-      {
-        "oid": "35b53782edc67881c6f53dc98771103f3168bce0",
-        "sha": "35b5378",
-        "headline": "docs: README reflects automatic deploy",
-        "date": "2026-12-30T09:31:14Z",
-        "url": "https://github.com/jetzlstorfer/music-timetraveler/commit/35b53782edc67881c6f53dc98771103f3168bce0",
-        "repo": "music-timetraveler",
-        "repoId": "jetzlstorfer-music-timetraveler",
-        "pr": 95
       }
     ],
     "calendar": {
-      "total": 2875,
+      "total": 2891,
       "days": [
         {
           "date": "2025-12-28",
@@ -3532,7 +3532,11 @@
         },
         {
           "date": "2027-01-01",
-          "count": 18
+          "count": 24
+        },
+        {
+          "date": "2027-01-02",
+          "count": 10
         }
       ],
       "source": "github.com public profile"
